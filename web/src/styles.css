@@ -325,6 +325,7 @@ h3 { font-size: 13px; line-height: 20px; font-weight: 600; }
 
 
 .foot { margin-top: 80px; background: var(--spruce); color: var(--mist); font-size: 12px; }
+.foot a { color: var(--paper); }
 .foot-in { display: flex; justify-content: space-between; gap: 24px; flex-wrap: wrap; padding-top: 22px; padding-bottom: 26px; }
 
 @media (max-width: 1080px) {
@@ -338,7 +339,9 @@ h3 { font-size: 13px; line-height: 20px; font-weight: 600; }
 @media (max-width: 900px) {
   .hero-img { inset: 0; opacity: 0.32; }
   .hero-img::after { background: linear-gradient(180deg, rgba(14, 42, 35, 0.2), var(--spruce)); }
-  .hero-nav nav { display: none; }
+  .hero-nav { flex-direction: column; align-items: flex-start; gap: 14px; }
+  .hero-nav nav { gap: 18px; overflow-x: auto; max-width: 100%; padding-bottom: 4px; }
+  .hero-nav a { white-space: nowrap; }
   .bar-in .logo { display: none; }
   .bar-links { gap: 18px; overflow-x: auto; }
   .bar-links a { white-space: nowrap; }
@@ -412,4 +415,53 @@ h3 { font-size: 13px; line-height: 20px; font-weight: 600; }
 .retro-sheet .tl-list small { display: block; color: var(--ink-3); font-size: 12px; }
 .retro-sheet .tl-list li.risk > span:last-child { color: var(--neg); }
 @media (max-width: 720px) { .retro-verdict { flex-direction: column; } }
-#rueckblick .table th:nth-child(4), #rueckblick .table td:nth-child(4) { padding-left: 32px; }
+#bereich-rueckblick .table th:nth-child(4), #bereich-rueckblick .table td:nth-child(4) { padding-left: 32px; }
+
+/* ---------- Bereiche als eigene Seiten, mit Übergang ----------
+   Auf der Startseite (Firma prüfen) der grosse Kopf mit Murmeltier. Wechselt man den Bereich,
+   zieht sich der Kopf zu einem schmalen Band zusammen und der Inhalt gleitet in Richtung der
+   Reihenfolge der Bereiche herein: vorwärts von rechts, zurück von links. */
+.hero-logo, .bar-logo { text-decoration: none; display: inline-flex; }
+.hero-nav a[aria-current="page"] { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 8px; }
+.bar-links a[aria-current="page"] { color: var(--ink); border-bottom-color: var(--spruce); }
+.hero { view-transition-name: masthead; }
+.hero.compact .wrap { padding-top: 28px; padding-bottom: 28px; }
+.hero.compact .hero-img { inset: 0 0 0 64%; opacity: 0.55; }
+.topbar { view-transition-name: topbar; }
+.chapter { view-transition-name: chapter; }
+.chapter > .part:first-child { padding-top: 56px; }
+
+.next { position: relative; display: grid; grid-template-columns: 1fr auto; column-gap: 32px; align-items: end;
+  margin-top: 72px; padding: 28px 0 8px; border-top: 2px solid var(--spruce); color: var(--ink); text-decoration: none; }
+.next-kicker { grid-column: 1; font-size: 14px; color: var(--ink-2); }
+.next-title { grid-column: 1; margin-top: 4px; font: 700 clamp(28px, 3.4vw, 40px) / 1.1 var(--display);
+  letter-spacing: -0.02em; color: var(--spruce); }
+.next-about { grid-column: 1; margin-top: 8px; color: var(--ink-2); font-size: 15px; max-width: 60ch; }
+.next-arrow { grid-column: 2; grid-row: 1 / span 3; align-self: center; width: 48px; height: 28px; color: var(--spruce);
+  transition: transform 0.25s cubic-bezier(0.2, 0.7, 0.2, 1); }
+.next:hover .next-title { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 6px; }
+.next:hover .next-arrow, .next:focus-visible .next-arrow { transform: translateX(8px); }
+
+@keyframes chapter-out { to { opacity: 0; transform: translateX(calc(var(--dir, 1) * -48px)); } }
+@keyframes chapter-in { from { opacity: 0; transform: translateX(calc(var(--dir, 1) * 72px)); } }
+@keyframes chapter-fade { from { opacity: 0; } }
+:root[data-dir="back"] { --dir: -1; }
+::view-transition-group(masthead) { animation-duration: 0.42s; animation-timing-function: cubic-bezier(0.3, 0.7, 0.2, 1); }
+::view-transition-old(masthead), ::view-transition-new(masthead) { height: 100%; object-fit: none; object-position: left top; overflow: hidden; }
+::view-transition-old(masthead) { animation: chapter-fade 0.16s ease-in reverse both; }
+::view-transition-new(masthead) { animation: chapter-fade 0.3s 0.06s ease-out both; }
+::view-transition-old(chapter) { animation: chapter-out 0.14s ease-in both; }
+::view-transition-new(chapter) { animation: chapter-in 0.42s 0.08s cubic-bezier(0.2, 0.7, 0.2, 1) both; }
+::view-transition-group(chapter) { animation: none; }
+@supports not (view-transition-name: a) {
+  .chapter { animation: chapter-fade 0.25s ease-out; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .chapter { animation: none; }
+  .next-arrow { transition: none; }
+}
+@media (max-width: 720px) {
+  .hero.compact .wrap { padding-top: 18px; padding-bottom: 18px; }
+  .next { margin-top: 48px; }
+  .next-arrow { width: 36px; }
+}
