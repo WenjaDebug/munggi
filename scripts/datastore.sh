@@ -49,7 +49,7 @@ push() {
   for f in "$WORK"/munggi-data-"$stamp".tar.zst.part-* "$WORK/manifest-$stamp.txt"; do
     echo "== Lade $(basename "$f") ($(du -h "$f" | cut -f1))"
     curl -fsS --retry 4 "${AUTH[@]}" -H "Content-Type: application/octet-stream" \
-      --data-binary @"$f" "https://uploads.github.com/repos/$DATA_REPO/releases/$rid/assets?name=$(basename "$f")" >/dev/null
+      -X POST -T "$f" "https://uploads.github.com/repos/$DATA_REPO/releases/$rid/assets?name=$(basename "$f")" >/dev/null
     rm -f "$f"
   done
   # Ältere Stände löschen, den vorherigen als Rückfall behalten
