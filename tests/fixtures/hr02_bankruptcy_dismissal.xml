@@ -1,0 +1,131 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<HR02:publication xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:HR02="https://shab.ch/shab/HR02-export" xsi:schemaLocation="https://shab.ch/shab/HR02-export https://amtsblattportal.ch/api/v1/schemas/shab/1.26/HR02-export.xsd">
+  <meta>
+    <id>00000000-0000-4000-8000-000000000001</id>
+    <rubric>HR</rubric>
+    <subRubric>HR02</subRubric>
+    <language>fr</language>
+    <registrationOffice>
+      <id>e15a629a-a08d-11e8-aa11-0050569d3c43</id>
+      <displayName>Bundesamt für Justiz (BJ), Eidgenössisches Amt für das Handelsregister</displayName>
+      <street>Bundesrain</street>
+      <streetNumber>20</streetNumber>
+      <swissZipCode>3003</swissZipCode>
+      <town>Bern</town>
+      <containsPostOfficeBox>false</containsPostOfficeBox>
+    </registrationOffice>
+    <publicationNumber>HR02-1000000001</publicationNumber>
+    <publicationState>PUBLISHED</publicationState>
+    <publicationDate>2026-11-26</publicationDate>
+    <primaryTenantCode>shab</primaryTenantCode>
+    <legalRemedy>La mutation de l'entité juridique mentionnée a été effectuée dans le registre du commerce. &lt;br />Publication selon les art. 9 et 35 ORC.</legalRemedy>
+    <cantons>NE</cantons>
+    <title>
+      <de>Mutation Beispiel Assurances Sàrl en liquidation, La Chaux-de-Fonds</de>
+      <en>Change Beispiel Assurances Sàrl en liquidation, La Chaux-de-Fonds</en>
+      <it>Cambiamenti Beispiel Assurances Sàrl en liquidation, La Chaux-de-Fonds</it>
+      <fr>Mutation Beispiel Assurances Sàrl en liquidation, La Chaux-de-Fonds</fr>
+    </title>
+  </meta>
+  <content>
+    <testImport>false</testImport>
+    <journalNumber>1</journalNumber>
+    <journalDate>2026-11-23</journalDate>
+    <publicationText>Beispiel Assurances Sàrl en liquidation, à La Chaux-de-Fonds, CHE-000.000.287 (FOSC du 10.09.2026, p. 0/1000000000). Par ordonnance du 18.11.2026, le Tribunal régional a prononcé la suspension de la liquidation de la faillite de la société faute d'actif.</publicationText>
+    <commonsNew>
+      <company>
+        <name>Beispiel Assurances Sàrl en liquidation</name>
+        <translations>(Beispiel Assurances GmbH in Liquidation) (Beispiel Assurances Sagl in liquidazione) (Beispiel Assurances Ltd liab Co in liquidation)</translations>
+        <uid>CHE-000.000.287</uid>
+        <uidOrganisationId>000000287</uidOrganisationId>
+        <uidOrganisationIdCategorie>CHE</uidOrganisationIdCategorie>
+        <code13>CH00000000000</code13>
+        <seat>La Chaux-de-Fonds</seat>
+        <legalForm>0107</legalForm>
+        <noAddress>false</noAddress>
+        <address>
+          <street>rue de l'Exemple</street>
+          <houseNumber>1</houseNumber>
+          <swissZipCode>2300</swissZipCode>
+          <town>La Chaux-de-Fonds</town>
+        </address>
+      </company>
+      <purpose>fourniture de services de conseil dans le domaine des assurances et de la finance; commerce et vente de produits et de services y relatifs; fourniture de services de conseil en matière de crédits, d'hypothèques et d'assurances; intermédiation en matière de contrat d'assurances, de crédits et autres produits financiers; location de matériel et de véhicules.</purpose>
+      <capital>
+        <nominal>20000.00</nominal>
+        <paid>20000.00</paid>
+      </capital>
+      <revision>
+        <optingOut>false</optingOut>
+      </revision>
+    </commonsNew>
+    <commonsActual>
+      <company>
+        <name>Beispiel Assurances Sàrl en liquidation</name>
+        <uid>CHE-000.000.287</uid>
+        <seat>La Chaux-de-Fonds</seat>
+        <legalForm>0107</legalForm>
+        <noAddress>false</noAddress>
+        <address>
+          <street>rue de l'Exemple</street>
+          <houseNumber>1</houseNumber>
+          <swissZipCode>2300</swissZipCode>
+          <town>La Chaux-de-Fonds</town>
+        </address>
+      </company>
+      <capital>
+        <nominal>20000.00</nominal>
+        <paid>20000.00</paid>
+      </capital>
+      <revision>
+        <optingOut>false</optingOut>
+      </revision>
+    </commonsActual>
+    <lastFosc>
+      <lastFoscDate>2026-09-10</lastFoscDate>
+      <lastFoscNumber>1</lastFoscNumber>
+      <lastFoscSequence>1000000000</lastFoscSequence>
+    </lastFosc>
+    <transaction>
+      <update>
+        <changements>
+          <others>false</others>
+          <nameChanged>false</nameChanged>
+          <uidChanged>false</uidChanged>
+          <legalStatusChanged>false</legalStatusChanged>
+          <seatChanged>false</seatChanged>
+          <addressChanged>false</addressChanged>
+          <purposeChanged>false</purposeChanged>
+          <capitalChanged>
+            <nominal>false</nominal>
+            <paid>false</paid>
+            <other>false</other>
+          </capitalChanged>
+          <statusChanged>
+            <bankruptcy>
+              <dissolution>false</dissolution>
+              <dismissal>true</dismissal>
+              <revocation>false</revocation>
+              <cancellation>false</cancellation>
+              <summary>false</summary>
+            </bankruptcy>
+            <liquidation>
+              <dissolution>
+                <nonExceptional>false</nonExceptional>
+                <or731b>false</or731b>
+                <hregv153b>false</hregv153b>
+              </dissolution>
+              <revocation>false</revocation>
+            </liquidation>
+            <suspension>false</suspension>
+            <reentry>false</reentry>
+            <reapplication>false</reapplication>
+          </statusChanged>
+        </changements>
+      </update>
+    </transaction>
+    <senderOffice>
+      <officeName>Registre du commerce du Canton de Neuchâtel</officeName>
+    </senderOffice>
+  </content>
+</HR02:publication>

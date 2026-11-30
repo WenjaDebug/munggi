@@ -1,0 +1,3482 @@
+{
+ "summary": {
+  "cases": 1169,
+  "withEarly": 1094,
+  "classShare": {
+   "A": 0.0686,
+   "B": 0.1435,
+   "C": 0.1938,
+   "D": 0.2431,
+   "E": 0.1755,
+   "F": 0.0987,
+   "G": 0.0768
+  },
+  "top10": 0.4278,
+  "top5": 0.2687,
+  "since": "2025-04-01",
+  "medianTop": 0.1282,
+  "auc": 0.7879,
+  "meanP": 0.05619,
+  "meanAll": 0.01553,
+  "byLead": [
+   {
+    "from": 1,
+    "to": 3,
+    "n": 994,
+    "top10": 0.4809,
+    "top25": 0.7294,
+    "medianTop": 0.1068
+   },
+   {
+    "from": 4,
+    "to": 6,
+    "n": 1056,
+    "top10": 0.4555,
+    "top25": 0.6951,
+    "medianTop": 0.1152
+   },
+   {
+    "from": 7,
+    "to": 9,
+    "n": 1089,
+    "top10": 0.4444,
+    "top25": 0.6887,
+    "medianTop": 0.1253
+   },
+   {
+    "from": 10,
+    "to": 12,
+    "n": 1084,
+    "top10": 0.429,
+    "top25": 0.6799,
+    "medianTop": 0.128
+   },
+   {
+    "from": 13,
+    "to": 18,
+    "n": 1092,
+    "top10": 0.3883,
+    "top25": 0.6538,
+    "medianTop": 0.1451
+   },
+   {
+    "from": 19,
+    "to": 24,
+    "n": 1051,
+    "top10": 0.334,
+    "top25": 0.607,
+    "medianTop": 0.1841
+   }
+  ]
+ },
+ "firms": [
+  {
+   "uid": "CHE-425.248.653",
+   "name": "Jet d'Ox Sàrl, en liquidation",
+   "seat": "Genève",
+   "canton": "GE",
+   "form": "GmbH",
+   "sector": "Gastronomie und Hotellerie",
+   "bankrupt": "2026-07-22",
+   "deleted": "2026-10-07",
+   "noAssets": true,
+   "early": {
+    "date": "2025-09-30",
+    "months": 10,
+    "p": 0.04964,
+    "rating": "E",
+    "label": "erhöht",
+    "top": 0.0604,
+    "reasons": [
+     "Branche Gastronomie und Hotellerie",
+     "Kapital CHF 20'000 (Mindestkapital GmbH)",
+     "Zweck ähnlich wie bei Firmen mit «organisation, exploitation, restaurants»"
+    ],
+    "protective": "An derselben Adresse bisher kein Konkurs"
+   },
+   "history": [
+    {
+     "date": "2024-09-30",
+     "months": 22,
+     "p": 0.05173,
+     "rating": "E"
+    },
+    {
+     "date": "2024-12-31",
+     "months": 19,
+     "p": 0.05279,
+     "rating": "E"
+    },
+    {
+     "date": "2025-03-31",
+     "months": 16,
+     "p": 0.05279,
+     "rating": "E"
+    },
+    {
+     "date": "2025-06-30",
+     "months": 13,
+     "p": 0.05163,
+     "rating": "E"
+    },
+    {
+     "date": "2025-09-30",
+     "months": 10,
+     "p": 0.04964,
+     "rating": "E"
+    },
+    {
+     "date": "2025-12-31",
+     "months": 7,
+     "p": 0.05018,
+     "rating": "E"
+    },
+    {
+     "date": "2026-03-31",
+     "months": 4,
+     "p": 0.04838,
+     "rating": "E"
+    },
+    {
+     "date": "2026-06-30",
+     "months": 1,
+     "p": 0.61644,
+     "rating": "G"
+    }
+   ],
+   "events": [
+    {
+     "date": "2026-06-18",
+     "kind": "Mutation",
+     "detail": "",
+     "id": "60caca74-5ebc-46e4-854b-f7a68d9c013f"
+    },
+    {
+     "date": "2026-07-22",
+     "kind": "Vorläufige Konkursanzeige",
+     "detail": "",
+     "id": "c2386bdc-27ab-453b-96af-6e606fb03810"
+    },
+    {
+     "date": "2026-08-18",
+     "kind": "Einstellung des Konkursverfahrens",
+     "detail": "",
+     "id": "545c7a93-1835-4b3a-90fd-5d4db6964ae2"
+    },
+    {
+     "date": "2026-08-25",
+     "kind": "Mutation",
+     "detail": "",
+     "id": "1916f6b6-6f76-47f4-b064-3c37b6ed0984"
+    },
+    {
+     "date": "2026-10-07",
+     "kind": "Löschung",
+     "detail": "",
+     "id": "3241d141-150b-4245-b958-73d1437d90eb"
+    }
+   ]
+  },
+  {
+   "uid": "CHE-295.190.012",
+   "name": "HI-TEC Services GmbH",
+   "seat": "Zürich",
+   "canton": "ZH",
+   "form": "GmbH",
+   "sector": "übrige Branchen",
+   "bankrupt": "2026-06-17",
+   "deleted": "2026-11-05",
+   "noAssets": false,
+   "early": {
+    "date": "2025-09-30",
+    "months": 9,
+    "p": 0.00125,
+    "rating": "A",
+    "label": "sehr tief",
+    "top": 0.924,
+    "reasons": [
+     "1 aktive Person eingetragen",
+     "3 Firmen an derselben Adresse gemeldet",
+     "3320 Konkurse in der Sitzgemeinde"
+    ],
+    "protective": "Vor weniger als einem Jahr gegründet"
+   },
+   "history": [
+    {
+     "date": "2025-09-30",
+     "months": 9,
+     "p": 0.00125,
+     "rating": "A"
+    },
+    {
+     "date": "2025-12-31",
+     "months": 6,
+     "p": 0.00177,
+     "rating": "A"
+    },
+    {
+     "date": "2026-03-31",
+     "months": 3,
+     "p": 0.00297,
+     "rating": "A"
+    }
+   ],
+   "events": [
+    {
+     "date": "2025-09-22",
+     "kind": "Neueintragung",
+     "detail": "",
+     "id": "424653ab-5358-48cc-9db4-0b6d51102058"
+    },
+    {
+     "date": "2026-06-17",
+     "kind": "Vorläufige Konkursanzeige",
+     "detail": "",
+     "id": "17752b82-99b7-4c06-9800-4b74c4aa8596"
+    },
+    {
+     "date": "2026-06-19",
+     "kind": "Mutation",
+     "detail": "",
+     "id": "ddd0dc0e-f9c6-4c04-9421-abcbcad95f1a"
+    },
+    {
+     "date": "2026-07-22",
+     "kind": "Konkurspublikation und Schuldenruf",
+     "detail": "",
+     "id": "03b6addf-76f8-464a-a581-bb713c8283f7"
+    },
+    {
+     "date": "2026-09-23",
+     "kind": "Kollokationsplan und Inventar",
+     "detail": "",
+     "id": "eb2aee4b-8839-4447-aa89-3a4addf703ca"
+    },
+    {
+     "date": "2026-11-03",
+     "kind": "Schluss des Konkursverfahrens",
+     "detail": "",
+     "id": "87916a1d-7b93-4ad4-824f-03dfabd666fa"
+    },
+    {
+     "date": "2026-11-05",
+     "kind": "Löschung",
+     "detail": "",
+     "id": "3b4fd065-a099-4d66-952e-3efe060f2253"
+    }
+   ]
+  },
+  {
+   "uid": "CHE-166.962.864",
+   "name": "BAT-Travaux Sàrl",
+   "seat": "Avry",
+   "canton": "FR",
+   "form": "GmbH",
+   "sector": "übrige Branchen",
+   "bankrupt": "2026-05-29",
+   "deleted": "2026-10-12",
+   "noAssets": true,
+   "early": {
+    "date": "2025-06-30",
+    "months": 11,
+    "p": 0.41474,
+    "rating": "G",
+    "label": "sehr hoch",
+    "top": 0.0013,
+    "reasons": [
+     "33% der Personen waren schon bei einer Firma, die in Konkurs ging",
+     "An derselben Adresse gingen bereits 2 Firmen in Konkurs",
+     "3 verbundene Firmen (gleiche Personen) in Konkurs in den letzten 24 Monaten"
+    ],
+    "protective": "Eine Person ist bei 5 Firmen eingetragen"
+   },
+   "history": [
+    {
+     "date": "2024-06-30",
+     "months": 23,
+     "p": 0.00561,
+     "rating": "B"
+    },
+    {
+     "date": "2024-09-30",
+     "months": 20,
+     "p": 0.01041,
+     "rating": "C"
+    },
+    {
+     "date": "2024-12-31",
+     "months": 17,
+     "p": 0.01912,
+     "rating": "C"
+    },
+    {
+     "date": "2025-03-31",
+     "months": 14,
+     "p": 0.02951,
+     "rating": "D"
+    },
+    {
+     "date": "2025-06-30",
+     "months": 11,
+     "p": 0.41474,
+     "rating": "G"
+    },
+    {
+     "date": "2025-09-30",
+     "months": 8,
+     "p": 0.43338,
+     "rating": "G"
+    },
+    {
+     "date": "2025-12-31",
+     "months": 5,
+     "p": 0.49627,
+     "rating": "G"
+    },
+    {
+     "date": "2026-03-31",
+     "months": 2,
+     "p": 0.57324,
+     "rating": "G"
+    }
+   ],
+   "events": [
+    {
+     "date": "2023-12-20",
+     "kind": "Neueintragung",
+     "detail": "",
+     "id": "a3a746b6-1d3d-4f8d-a58f-8b255cbe6f42"
+    },
+    {
+     "date": "2025-06-10",
+     "kind": "Mutation",
+     "detail": "Sitz, Adresse",
+     "id": "96407d2e-2eaf-4589-add4-966cc00084ea"
+    },
+    {
+     "date": "2025-06-10",
+     "kind": "Mutation",
+     "detail": "Sitz, Adresse",
+     "id": "e01de1ed-349f-46c7-a12b-36db9903c54e"
+    },
+    {
+     "date": "2026-05-29",
+     "kind": "Mutation",
+     "detail": "",
+     "id": "c8b3c51d-a522-453e-9f2b-4746abfb0eaa"
+    },
+    {
+     "date": "2026-05-29",
+     "kind": "Vorläufige Konkursanzeige",
+     "detail": "",
+     "id": "7fdb91fb-28cd-4602-89cd-88c1be44377d"
+    },
+    {
+     "date": "2026-08-14",
+     "kind": "Einstellung des Konkursverfahrens",
+     "detail": "",
+     "id": "836abc1b-1119-42d0-a4b7-3c32f55dfd7b"
+    },
+    {
+     "date": "2026-10-12",
+     "kind": "Löschung",
+     "detail": "",
+     "id": "1f6ec89d-6017-4a6f-bd62-e10ee9c37da0"
+    }
+   ]
+  },
+  {
+   "uid": "CHE-113.756.668",
+   "name": "ISTEEL SA",
+   "seat": "Genève",
+   "canton": "GE",
+   "form": "Aktiengesellschaft",
+   "sector": "Handel",
+   "bankrupt": "2026-05-21",
+   "deleted": "2026-10-08",
+   "noAssets": true,
+   "early": {
+    "date": "2025-06-30",
+    "months": 11,
+    "p": 0.03543,
+    "rating": "D",
+    "label": "mittel",
+    "top": 0.0951,
+    "reasons": [
+     "Keine eigene Geschäftsadresse",
+     "Keine aktive Person mehr eingetragen (seit Datenbeginn)",
+     "Keine Strassenadresse im Handelsregister"
+    ],
+    "protective": "Keine Strassenadresse im Handelsregister"
+   },
+   "history": [
+    {
+     "date": "2024-06-30",
+     "months": 23,
+     "p": 0.0328,
+     "rating": "D"
+    },
+    {
+     "date": "2024-09-30",
+     "months": 20,
+     "p": 0.0328,
+     "rating": "D"
+    },
+    {
+     "date": "2024-12-31",
+     "months": 17,
+     "p": 0.03389,
+     "rating": "D"
+    },
+    {
+     "date": "2025-03-31",
+     "months": 14,
+     "p": 0.03436,
+     "rating": "D"
+    },
+    {
+     "date": "2025-06-30",
+     "months": 11,
+     "p": 0.03543,
+     "rating": "D"
+    },
+    {
+     "date": "2025-09-30",
+     "months": 8,
+     "p": 0.03516,
+     "rating": "D"
+    },
+    {
+     "date": "2025-12-31",
+     "months": 5,
+     "p": 0.03591,
+     "rating": "D"
+    },
+    {
+     "date": "2026-03-31",
+     "months": 2,
+     "p": 0.03628,
+     "rating": "D"
+    }
+   ],
+   "events": [
+    {
+     "date": "2026-04-30",
+     "kind": "Mutation",
+     "detail": "",
+     "id": "531c920d-67b0-4082-955a-5ed505f94a2d"
+    },
+    {
+     "date": "2026-05-21",
+     "kind": "Vorläufige Konkursanzeige",
+     "detail": "",
+     "id": "ca5d6664-5bca-457b-be6e-51ef9c02a7c3"
+    },
+    {
+     "date": "2026-08-13",
+     "kind": "Einstellung des Konkursverfahrens",
+     "detail": "",
+     "id": "a5ebd929-1406-4258-a7ed-be0bd8ba5bb6"
+    },
+    {
+     "date": "2026-08-19",
+     "kind": "Mutation",
+     "detail": "",
+     "id": "edba6f4d-38d8-41ea-ad1a-27f4283afa18"
+    },
+    {
+     "date": "2026-10-08",
+     "kind": "Löschung",
+     "detail": "",
+     "id": "2a335293-5244-4daf-9d5c-fcbe93449718"
+    }
+   ]
+  },
+  {
+   "uid": "CHE-485.603.189",
+   "name": "Hispanos Gipser GmbH",
+   "seat": "Adliswil",
+   "canton": "ZH",
+   "form": "GmbH",
+   "sector": "Bau und Handwerk",
+   "bankrupt": "2026-04-10",
+   "deleted": "2026-09-21",
+   "noAssets": false,
+   "early": {
+    "date": "2025-06-30",
+    "months": 9,
+    "p": 0.04644,
+    "rating": "E",
+    "label": "erhöht",
+    "top": 0.0638,
+    "reasons": [
+     "Branche Bau und Handwerk",
+     "Kapital CHF 20'000 (Mindestkapital GmbH)",
+     "Zweck ähnlich wie bei Firmen mit «zweigniederlassungen, kann, tochtergesellschaften»"
+    ],
+    "protective": "2 aktive Personen eingetragen"
+   },
+   "history": [
+    {
+     "date": "2024-03-31",
+     "months": 24,
+     "p": 0.01086,
+     "rating": "C"
+    },
+    {
+     "date": "2024-06-30",
+     "months": 21,
+     "p": 0.01674,
+     "rating": "C"
+    },
+    {
+     "date": "2024-09-30",
+     "months": 18,
+     "p": 0.03118,
+     "rating": "D"
+    },
+    {
+     "date": "2024-12-31",
+     "months": 15,
+     "p": 0.03569,
+     "rating": "D"
+    },
+    {
+     "date": "2025-03-31",
+     "months": 12,
+     "p": 0.03743,
+     "rating": "D"
+    },
+    {
+     "date": "2025-06-30",
+     "months": 9,
+     "p": 0.04644,
+     "rating": "E"
+    },
+    {
+     "date": "2025-09-30",
+     "months": 6,
+     "p": 0.04846,
+     "rating": "E"
+    },
+    {
+     "date": "2025-12-31",
+     "months": 3,
+     "p": 0.04557,
+     "rating": "E"
+    }
+   ],
+   "events": [
+    {
+     "date": "2023-11-20",
+     "kind": "Neueintragung",
+     "detail": "",
+     "id": "22b22113-5de9-47ee-ba72-70d4d15fa335"
+    },
+    {
+     "date": "2026-03-09",
+     "kind": "Mutation",
+     "detail": "",
+     "id": "dfab995b-1cc4-4fbc-8269-e44a07c7ba39"
+    },
+    {
+     "date": "2026-04-10",
+     "kind": "Konkurspublikation und Schuldenruf",
+     "detail": "",
+     "id": "e7aa27eb-e697-4d36-9cee-0573ac1245af"
+    },
+    {
+     "date": "2026-07-03",
+     "kind": "Kollokationsplan und Inventar",
+     "detail": "",
+     "id": "86ff7360-2aa2-4af6-b7b2-b2638a17417d"
+    },
+    {
+     "date": "2026-09-21",
+     "kind": "Löschung",
+     "detail": "",
+     "id": "8d7222c7-b1a4-4bab-a332-0cda8286e5d2"
+    },
+    {
+     "date": "2026-10-02",
+     "kind": "Schluss des Konkursverfahrens",
+     "detail": "",
+     "id": "9628d650-b693-42b1-b4b0-d32935754e0e"
+    }
+   ]
+  },
+  {
+   "uid": "CHE-299.818.453",
+   "name": "Greencolor Sàrl",
+   "seat": "Genève",
+   "canton": "GE",
+   "form": "GmbH",
+   "sector": "Kosmetik und Coiffeur",
+   "bankrupt": "2026-02-27",
+   "deleted": "2026-08-21",
+   "noAssets": true,
+   "early": {
+    "date": "2025-03-31",
+    "months": 11,
+    "p": 0.03019,
+    "rating": "D",
+    "label": "mittel",
+    "top": 0.1151,
+    "reasons": [
+     "An derselben Adresse gingen bereits 2 Firmen in Konkurs",
+     "Zweck ähnlich wie bei Firmen mit «kosmetik, coiffure, salon»",
+     "Kapital CHF 20'000 (Mindestkapital GmbH)"
+    ],
+    "protective": "Ohne Revisionsstelle (Opting-out)"
+   },
+   "history": [
+    {
+     "date": "2024-03-31",
+     "months": 23,
+     "p": 0.01782,
+     "rating": "C"
+    },
+    {
+     "date": "2024-06-30",
+     "months": 20,
+     "p": 0.01952,
+     "rating": "C"
+    },
+    {
+     "date": "2024-09-30",
+     "months": 17,
+     "p": 0.02248,
+     "rating": "D"
+    },
+    {
+     "date": "2024-12-31",
+     "months": 14,
+     "p": 0.02645,
+     "rating": "D"
+    },
+    {
+     "date": "2025-03-31",
+     "months": 11,
+     "p": 0.03019,
+     "rating": "D"
+    },
+    {
+     "date": "2025-06-30",
+     "months": 8,
+     "p": 0.03705,
+     "rating": "D"
+    },
+    {
+     "date": "2025-09-30",
+     "months": 5,
+     "p": 0.03678,
+     "rating": "D"
+    },
+    {
+     "date": "2025-12-31",
+     "months": 2,
+     "p": 0.03485,
+     "rating": "D"
+    }
+   ],
+   "events": [
+    {
+     "date": "2026-02-24",
+     "kind": "Mutation",
+     "detail": "",
+     "id": "4e6dc0a2-5fab-460e-a6b0-7052e8f40e0a"
+    },
+    {
+     "date": "2026-02-27",
+     "kind": "Vorläufige Konkursanzeige",
+     "detail": "",
+     "id": "3ae82fe2-6d2e-42c8-916c-5264400ed07a"
+    },
+    {
+     "date": "2026-04-29",
+     "kind": "Einstellung des Konkursverfahrens",
+     "detail": "",
+     "id": "248d9be5-5f7a-4e53-8f92-8e8c9fc9da6a"
+    },
+    {
+     "date": "2026-05-04",
+     "kind": "Mutation",
+     "detail": "",
+     "id": "37a0238d-4762-47f7-9292-7bd2488c34f7"
+    },
+    {
+     "date": "2026-08-21",
+     "kind": "Löschung",
+     "detail": "",
+     "id": "c26272cc-174a-4385-aa6d-5858cc4824ae"
+    }
+   ]
+  },
+  {
+   "uid": "CHE-403.465.811",
+   "name": "Light Keys SA",
+   "seat": "Veyrier",
+   "canton": "GE",
+   "form": "Aktiengesellschaft",
+   "sector": "Immobilien",
+   "bankrupt": "2026-02-20",
+   "deleted": "2026-08-25",
+   "noAssets": true,
+   "early": {
+    "date": "2025-03-31",
+    "months": 11,
+    "p": 0.011,
+    "rating": "C",
+    "label": "eher tief",
+    "top": 0.3548,
+    "reasons": [
+     "Kapital zu 50% einbezahlt",
+     "Keine aktive Person mehr eingetragen (seit Datenbeginn)",
+     "Seit 3 Jahren im Handelsamtsblatt nachweisbar"
+    ],
+    "protective": "Branche Immobilien"
+   },
+   "history": [
+    {
+     "date": "2024-03-31",
+     "months": 23,
+     "p": 0.0381,
+     "rating": "D"
+    },
+    {
+     "date": "2024-06-30",
+     "months": 20,
+     "p": 0.03643,
+     "rating": "D"
+    },
+    {
+     "date": "2024-09-30",
+     "months": 17,
+     "p": 0.00914,
+     "rating": "B"
+    },
+    {
+     "date": "2024-12-31",
+     "months": 14,
+     "p": 0.00969,
+     "rating": "B"
+    },
+    {
+     "date": "2025-03-31",
+     "months": 11,
+     "p": 0.011,
+     "rating": "C"
+    },
+    {
+     "date": "2025-06-30",
+     "months": 8,
+     "p": 0.01112,
+     "rating": "C"
+    },
+    {
+     "date": "2025-09-30",
+     "months": 5,
+     "p": 0.0127,
+     "rating": "C"
+    },
+    {
+     "date": "2025-12-31",
+     "months": 2,
+     "p": 0.01185,
+     "rating": "C"
+    }
+   ],
+   "events": [
+    {
+     "date": "2023-09-01",
+     "kind": "Mutation",
+     "detail": "",
+     "id": "f99afe49-a82b-4e51-b60f-be3f5638588e"
+    },
+    {
+     "date": "2024-08-19",
+     "kind": "Mutation",
+     "detail": "Sitz, Adresse",
+     "id": "40b32c56-3fb6-4a83-8f1d-55335247555c"
+    },
+    {
+     "date": "2026-02-18",
+     "kind": "Mutation",
+     "detail": "",
+     "id": "5795d605-42bf-4aeb-9644-c8ee34b9ec65"
+    },
+    {
+     "date": "2026-02-20",
+     "kind": "Vorläufige Konkursanzeige",
+     "detail": "",
+     "id": "afd12c53-3fa3-4816-a53b-0c77cf2bfedd"
+    },
+    {
+     "date": "2026-02-24",
+     "kind": "Einstellung des Konkursverfahrens",
+     "detail": "",
+     "id": "334d0c56-17c3-4875-9a2b-d1bb5d72373c"
+    },
+    {
+     "date": "2026-06-10",
+     "kind": "Einstellung des Konkursverfahrens",
+     "detail": "",
+     "id": "95b77d2a-649a-4351-bc8d-310c75ab11d9"
+    },
+    {
+     "date": "2026-06-12",
+     "kind": "Mutation",
+     "detail": "",
+     "id": "32006035-0229-4e5d-9b79-59d3f0ed5e90"
+    },
+    {
+     "date": "2026-08-25",
+     "kind": "Löschung",
+     "detail": "",
+     "id": "fe729b3c-ebe8-4a0a-89f5-a6903ce6dd52"
+    }
+   ]
+  },
+  {
+   "uid": "CHE-282.103.624",
+   "name": "Fix Bautechnik GmbH",
+   "seat": "Kehrsatz",
+   "canton": "BE",
+   "form": "GmbH",
+   "sector": "übrige Branchen",
+   "bankrupt": "2026-02-18",
+   "deleted": "2026-08-18",
+   "noAssets": false,
+   "early": {
+    "date": "2025-03-31",
+    "months": 11,
+    "p": 0.01399,
+    "rating": "C",
+    "label": "eher tief",
+    "top": 0.2854,
+    "reasons": [
+     "Kapital CHF 20'000 (Mindestkapital GmbH)",
+     "Rechtsform GmbH",
+     "1 aktive Person eingetragen"
+    ],
+    "protective": "Ohne Revisionsstelle (Opting-out)"
+   },
+   "history": [
+    {
+     "date": "2024-03-31",
+     "months": 23,
+     "p": 0.00162,
+     "rating": "A"
+    },
+    {
+     "date": "2024-06-30",
+     "months": 20,
+     "p": 0.00404,
+     "rating": "A"
+    },
+    {
+     "date": "2024-09-30",
+     "months": 17,
+     "p": 0.00763,
+     "rating": "B"
+    },
+    {
+     "date": "2024-12-31",
+     "months": 14,
+     "p": 0.01238,
+     "rating": "C"
+    },
+    {
+     "date": "2025-03-31",
+     "months": 11,
+     "p": 0.01399,
+     "rating": "C"
+    },
+    {
+     "date": "2025-06-30",
+     "months": 8,
+     "p": 0.01606,
+     "rating": "C"
+    },
+    {
+     "date": "2025-09-30",
+     "months": 5,
+     "p": 0.01705,
+     "rating": "C"
+    },
+    {
+     "date": "2025-12-31",
+     "months": 2,
+     "p": 0.01758,
+     "rating": "C"
+    }
+   ],
+   "events": [
+    {
+     "date": "2023-12-15",
+     "kind": "Neueintragung",
+     "detail": "",
+     "id": "4126d04e-6f84-430a-8a20-d9e77e173507"
+    },
+    {
+     "date": "2026-02-17",
+     "kind": "Mutation",
+     "detail": "",
+     "id": "6f6fc49d-73eb-4766-8201-a943023d86ca"
+    },
+    {
+     "date": "2026-02-18",
+     "kind": "Vorläufige Konkursanzeige",
+     "detail": "",
+     "id": "24ce8f37-8874-4ec0-9e79-4042e51d9ea8"
+    },
+    {
+     "date": "2026-03-17",
+     "kind": "Mutation",
+     "detail": "",
+     "id": "64b05a4e-1314-4e88-9ea4-47d6c5c9ba68"
+    },
+    {
+     "date": "2026-04-15",
+     "kind": "Konkurspublikation und Schuldenruf",
+     "detail": "",
+     "id": "961f5723-be6e-4077-8faa-1b339b0a8a39"
+    },
+    {
+     "date": "2026-05-20",
+     "kind": "Kollokationsplan und Inventar",
+     "detail": "",
+     "id": "d9b9a941-017e-4dea-a180-d0afd7f308d4"
+    },
+    {
+     "date": "2026-08-18",
+     "kind": "Löschung",
+     "detail": "",
+     "id": "31af8b79-d12f-46fe-a19b-69466ebd6d6f"
+    },
+    {
+     "date": "2026-08-19",
+     "kind": "Schluss des Konkursverfahrens",
+     "detail": "",
+     "id": "a13ba1fd-fa92-4b43-a567-c103eaa71ee4"
+    }
+   ]
+  },
+  {
+   "uid": "CHE-231.556.010",
+   "name": "Sanitaire du Léman Sàrl",
+   "seat": "Onex",
+   "canton": "GE",
+   "form": "GmbH",
+   "sector": "übrige Branchen",
+   "bankrupt": "2026-02-13",
+   "deleted": "2026-08-28",
+   "noAssets": true,
+   "early": {
+    "date": "2025-03-31",
+    "months": 10,
+    "p": 0.13021,
+    "rating": "F",
+    "label": "hoch",
+    "top": 0.0119,
+    "reasons": [
+     "An derselben Adresse gingen bereits 3 Firmen in Konkurs",
+     "Zweck ähnlich wie bei Firmen mit «reinigung, nettoyage, entretien»",
+     "Kapital CHF 20'000 (Mindestkapital GmbH)"
+    ],
+    "protective": "Sitz im Kanton GE"
+   },
+   "history": [
+    {
+     "date": "2024-03-31",
+     "months": 22,
+     "p": 0.12282,
+     "rating": "F"
+    },
+    {
+     "date": "2024-06-30",
+     "months": 19,
+     "p": 0.12287,
+     "rating": "F"
+    },
+    {
+     "date": "2024-09-30",
+     "months": 16,
+     "p": 0.1286,
+     "rating": "F"
+    },
+    {
+     "date": "2024-12-31",
+     "months": 13,
+     "p": 0.13209,
+     "rating": "F"
+    },
+    {
+     "date": "2025-03-31",
+     "months": 10,
+     "p": 0.13021,
+     "rating": "F"
+    },
+    {
+     "date": "2025-06-30",
+     "months": 7,
+     "p": 0.13021,
+     "rating": "F"
+    },
+    {
+     "date": "2025-09-30",
+     "months": 4,
+     "p": 0.1178,
+     "rating": "F"
+    },
+    {
+     "date": "2025-12-31",
+     "months": 1,
+     "p": 0.09941,
+     "rating": "F"
+    }
+   ],
+   "events": [
+    {
+     "date": "2026-02-13",
+     "kind": "Vorläufige Konkursanzeige",
+     "detail": "",
+     "id": "4e796aab-1ae4-4a41-a853-242c5ba8f934"
+    },
+    {
+     "date": "2026-06-10",
+     "kind": "Einstellung des Konkursverfahrens",
+     "detail": "",
+     "id": "42319868-bba1-4170-87e3-6e218f6e0290"
+    },
+    {
+     "date": "2026-06-12",
+     "kind": "Mutation",
+     "detail": "",
+     "id": "7f831b50-0b1e-473b-a0ea-b1cf3f1f6f75"
+    },
+    {
+     "date": "2026-08-28",
+     "kind": "Löschung",
+     "detail": "",
+     "id": "953ab3ca-1eea-43fd-91aa-1628961cad1a"
+    }
+   ]
+  },
+  {
+   "uid": "CHE-359.483.625",
+   "name": "Ecotech Piscine SARL",
+   "seat": "Plan-les-Ouates",
+   "canton": "GE",
+   "form": "GmbH",
+   "sector": "Bau und Handwerk",
+   "bankrupt": "2026-01-22",
+   "deleted": "2026-06-24",
+   "noAssets": true,
+   "early": {
+    "date": "2025-03-31",
+    "months": 10,
+    "p": 0.05539,
+    "rating": "E",
+    "label": "erhöht",
+    "top": 0.0472,
+    "reasons": [
+     "Branche Bau und Handwerk",
+     "Kapital CHF 20'000 (Mindestkapital GmbH)",
+     "An derselben Adresse gingen bereits 1 Firma in Konkurs"
+    ],
+    "protective": "2'509 Tage seit der vorherigen Meldung"
+   },
+   "history": [
+    {
+     "date": "2024-12-31",
+     "months": 13,
+     "p": 0.05539,
+     "rating": "E"
+    },
+    {
+     "date": "2025-03-31",
+     "months": 10,
+     "p": 0.05539,
+     "rating": "E"
+    },
+    {
+     "date": "2025-06-30",
+     "months": 7,
+     "p": 0.05466,
+     "rating": "E"
+    },
+    {
+     "date": "2025-09-30",
+     "months": 4,
+     "p": 0.04816,
+     "rating": "E"
+    },
+    {
+     "date": "2025-12-31",
+     "months": 1,
+     "p": 0.03733,
+     "rating": "D"
+    }
+   ],
+   "events": [
+    {
+     "date": "2024-12-16",
+     "kind": "Mutation",
+     "detail": "",
+     "id": "2a459242-a7e6-4c69-b733-a09d3a014f97"
+    },
+    {
+     "date": "2026-01-14",
+     "kind": "Mutation",
+     "detail": "",
+     "id": "c4b84b98-a73d-4a8a-9f63-d042fae47486"
+    },
+    {
+     "date": "2026-01-22",
+     "kind": "Vorläufige Konkursanzeige",
+     "detail": "",
+     "id": "2314da46-ae9a-4544-81e7-32e11a6b3786"
+    },
+    {
+     "date": "2026-05-15",
+     "kind": "Einstellung des Konkursverfahrens",
+     "detail": "",
+     "id": "2fcfa74b-f467-42f0-af34-049f6eac80a1"
+    },
+    {
+     "date": "2026-05-26",
+     "kind": "Mutation",
+     "detail": "",
+     "id": "b14646f3-0c6e-4569-a5d4-2885dfe6e9b0"
+    },
+    {
+     "date": "2026-06-24",
+     "kind": "Löschung",
+     "detail": "",
+     "id": "7f2eeb74-b387-4a0a-b625-328a5ecd30d6"
+    }
+   ]
+  },
+  {
+   "uid": "CHE-114.835.431",
+   "name": "Sowafin Holding SA, en liquidation",
+   "seat": "Genève",
+   "canton": "GE",
+   "form": "Aktiengesellschaft",
+   "sector": "Beteiligungen (Holding)",
+   "bankrupt": "2025-12-09",
+   "deleted": "2026-06-15",
+   "noAssets": true,
+   "early": {
+    "date": "2024-12-31",
+    "months": 11,
+    "p": 0.02602,
+    "rating": "D",
+    "label": "mittel",
+    "top": 0.1379,
+    "reasons": [
+     "Keine eigene Geschäftsadresse",
+     "Keine aktive Person mehr eingetragen (seit Datenbeginn)",
+     "Keine Strassenadresse im Handelsregister"
+    ],
+    "protective": "Keine Strassenadresse im Handelsregister"
+   },
+   "history": [
+    {
+     "date": "2023-12-31",
+     "months": 23,
+     "p": 0.02172,
+     "rating": "D"
+    },
+    {
+     "date": "2024-03-31",
+     "months": 20,
+     "p": 0.02298,
+     "rating": "D"
+    },
+    {
+     "date": "2024-06-30",
+     "months": 17,
+     "p": 0.0245,
+     "rating": "D"
+    },
+    {
+     "date": "2024-09-30",
+     "months": 14,
+     "p": 0.0245,
+     "rating": "D"
+    },
+    {
+     "date": "2024-12-31",
+     "months": 11,
+     "p": 0.02602,
+     "rating": "D"
+    },
+    {
+     "date": "2025-03-31",
+     "months": 8,
+     "p": 0.02503,
+     "rating": "D"
+    },
+    {
+     "date": "2025-06-30",
+     "months": 5,
+     "p": 0.02503,
+     "rating": "D"
+    },
+    {
+     "date": "2025-09-30",
+     "months": 2,
+     "p": 0.02484,
+     "rating": "D"
+    }
+   ],
+   "events": [
+    {
+     "date": "2025-12-09",
+     "kind": "Vorläufige Konkursanzeige",
+     "detail": "",
+     "id": "6982f8fc-289f-483a-9f7c-f6461cb8c201"
+    },
+    {
+     "date": "2025-12-12",
+     "kind": "Mutation",
+     "detail": "",
+     "id": "809036eb-0b21-40cf-9927-faad33756d46"
+    },
+    {
+     "date": "2026-04-21",
+     "kind": "Einstellung des Konkursverfahrens",
+     "detail": "",
+     "id": "94ce66de-89fd-4c95-9326-15a46def8eed"
+    },
+    {
+     "date": "2026-04-23",
+     "kind": "Mutation",
+     "detail": "",
+     "id": "6c36876d-9336-4477-8aa2-0228abaea53c"
+    },
+    {
+     "date": "2026-06-15",
+     "kind": "Löschung",
+     "detail": "",
+     "id": "29f3e81d-1bff-48f3-aa00-724a1cf2c58e"
+    }
+   ]
+  },
+  {
+   "uid": "CHE-114.584.890",
+   "name": "Anode International Trading SA",
+   "seat": "Lausanne",
+   "canton": "VD",
+   "form": "Aktiengesellschaft",
+   "sector": "übrige Branchen",
+   "bankrupt": "2025-12-05",
+   "deleted": "2026-07-01",
+   "noAssets": false,
+   "early": {
+    "date": "2024-12-31",
+    "months": 11,
+    "p": 0.01599,
+    "rating": "C",
+    "label": "eher tief",
+    "top": 0.2461,
+    "reasons": [
+     "Keine aktive Person mehr eingetragen (seit Datenbeginn)",
+     "Sitz im Kanton VD",
+     "Zweck ähnlich wie bei Firmen mit «import, export, importation»"
+    ],
+    "protective": "Seit 10 Jahren im Handelsamtsblatt nachweisbar"
+   },
+   "history": [
+    {
+     "date": "2023-12-31",
+     "months": 23,
+     "p": 0.02822,
+     "rating": "D"
+    },
+    {
+     "date": "2024-03-31",
+     "months": 20,
+     "p": 0.02916,
+     "rating": "D"
+    },
+    {
+     "date": "2024-06-30",
+     "months": 17,
+     "p": 0.01673,
+     "rating": "C"
+    },
+    {
+     "date": "2024-09-30",
+     "months": 14,
+     "p": 0.01735,
+     "rating": "C"
+    },
+    {
+     "date": "2024-12-31",
+     "months": 11,
+     "p": 0.01599,
+     "rating": "C"
+    },
+    {
+     "date": "2025-03-31",
+     "months": 8,
+     "p": 0.01808,
+     "rating": "C"
+    },
+    {
+     "date": "2025-06-30",
+     "months": 5,
+     "p": 0.0146,
+     "rating": "C"
+    },
+    {
+     "date": "2025-09-30",
+     "months": 2,
+     "p": 0.01466,
+     "rating": "C"
+    }
+   ],
+   "events": [
+    {
+     "date": "2023-05-08",
+     "kind": "Mutation",
+     "detail": "",
+     "id": "fe1349c0-d53f-457b-93e6-cde9fce2cf16"
+    },
+    {
+     "date": "2024-01-24",
+     "kind": "Mutation",
+     "detail": "",
+     "id": "dfd3c67a-7593-4436-a8f6-31807e3b9cf7"
+    },
+    {
+     "date": "2025-10-30",
+     "kind": "Mutation",
+     "detail": "",
+     "id": "6ff62586-2ca0-4b6e-bd31-d5c0e978895c"
+    },
+    {
+     "date": "2025-12-05",
+     "kind": "Konkurspublikation und Schuldenruf",
+     "detail": "",
+     "id": "2c269510-da2f-4558-b0f9-2dcf670bbbe0"
+    },
+    {
+     "date": "2026-02-20",
+     "kind": "Kollokationsplan und Inventar",
+     "detail": "",
+     "id": "7e8a9589-cbe0-445a-869f-9f9a365fccf5"
+    },
+    {
+     "date": "2026-07-01",
+     "kind": "Löschung",
+     "detail": "",
+     "id": "6918a274-af20-4a15-98ef-c496cd2c230c"
+    },
+    {
+     "date": "2026-07-03",
+     "kind": "Schluss des Konkursverfahrens",
+     "detail": "",
+     "id": "d10772d2-d584-4b86-8c3c-6142bda7fb15"
+    }
+   ]
+  },
+  {
+   "uid": "CHE-315.506.155",
+   "name": "Tsubaki Sàrl",
+   "seat": "Vernier",
+   "canton": "GE",
+   "form": "GmbH",
+   "sector": "Gastronomie und Hotellerie",
+   "bankrupt": "2025-11-18",
+   "deleted": "2026-04-15",
+   "noAssets": true,
+   "early": {
+    "date": "2024-12-31",
+    "months": 11,
+    "p": 0.12996,
+    "rating": "F",
+    "label": "hoch",
+    "top": 0.0116,
+    "reasons": [
+     "An derselben Adresse gingen bereits 3 Firmen in Konkurs",
+     "Branche Gastronomie und Hotellerie",
+     "Kapital CHF 20'000 (Mindestkapital GmbH)"
+    ],
+    "protective": "1 Adressänderung in den letzten 12 Monaten"
+   },
+   "history": [
+    {
+     "date": "2023-12-31",
+     "months": 23,
+     "p": 0.03018,
+     "rating": "D"
+    },
+    {
+     "date": "2024-03-31",
+     "months": 20,
+     "p": 0.04354,
+     "rating": "E"
+    },
+    {
+     "date": "2024-06-30",
+     "months": 17,
+     "p": 0.04786,
+     "rating": "E"
+    },
+    {
+     "date": "2024-09-30",
+     "months": 14,
+     "p": 0.07929,
+     "rating": "E"
+    },
+    {
+     "date": "2024-12-31",
+     "months": 11,
+     "p": 0.12996,
+     "rating": "F"
+    },
+    {
+     "date": "2025-03-31",
+     "months": 8,
+     "p": 0.17175,
+     "rating": "G"
+    },
+    {
+     "date": "2025-06-30",
+     "months": 5,
+     "p": 0.17438,
+     "rating": "G"
+    },
+    {
+     "date": "2025-09-30",
+     "months": 2,
+     "p": 0.17956,
+     "rating": "G"
+    }
+   ],
+   "events": [
+    {
+     "date": "2023-03-21",
+     "kind": "Mutation",
+     "detail": "Sitz, Adresse",
+     "id": "e7d78f84-d56a-4229-887d-819a1ef6aeb5"
+    },
+    {
+     "date": "2024-07-30",
+     "kind": "Mutation",
+     "detail": "",
+     "id": "685fdebf-df4b-4fc9-84d9-0d7155551ab0"
+    },
+    {
+     "date": "2024-12-24",
+     "kind": "Mutation",
+     "detail": "Sitz, Adresse",
+     "id": "4acd4f60-006e-4752-9b6a-9a280c3f2577"
+    },
+    {
+     "date": "2025-03-13",
+     "kind": "Mutation",
+     "detail": "",
+     "id": "7ea333fb-6036-46be-bc32-ffe5b98d7361"
+    },
+    {
+     "date": "2025-03-31",
+     "kind": "Mutation",
+     "detail": "",
+     "id": "ff8c03d4-e99f-42ee-927c-fa27d861d17d"
+    },
+    {
+     "date": "2025-11-18",
+     "kind": "Vorläufige Konkursanzeige",
+     "detail": "",
+     "id": "589251e7-f643-4f7d-a7cf-92a5df95dd02"
+    },
+    {
+     "date": "2025-12-15",
+     "kind": "Mutation",
+     "detail": "",
+     "id": "b6e913b4-42ad-4837-8481-5dd09719be21"
+    },
+    {
+     "date": "2025-12-17",
+     "kind": "Einstellung des Konkursverfahrens",
+     "detail": "",
+     "id": "0921873c-234f-4237-b793-600fd37812c9"
+    },
+    {
+     "date": "2026-04-15",
+     "kind": "Löschung",
+     "detail": "",
+     "id": "4e34fe36-fa1a-40aa-ab8d-2acbf9da7b8d"
+    }
+   ]
+  },
+  {
+   "uid": "CHE-303.646.743",
+   "name": "Vixelia Sàrl",
+   "seat": "Bulle",
+   "canton": "FR",
+   "form": "GmbH",
+   "sector": "Beratung",
+   "bankrupt": "2025-10-31",
+   "deleted": "2026-04-15",
+   "noAssets": false,
+   "early": {
+    "date": "2024-12-31",
+    "months": 10,
+    "p": 0.01881,
+    "rating": "C",
+    "label": "eher tief",
+    "top": 0.2057,
+    "reasons": [
+     "20% der Personen waren schon bei einer Firma, die in Konkurs ging",
+     "Kapital CHF 20'000 (Mindestkapital GmbH)",
+     "5 bekannte Personen in der Firma"
+    ],
+    "protective": "3 aktive Personen eingetragen"
+   },
+   "history": [
+    {
+     "date": "2023-12-31",
+     "months": 22,
+     "p": 0.02554,
+     "rating": "D"
+    },
+    {
+     "date": "2024-03-31",
+     "months": 19,
+     "p": 0.02628,
+     "rating": "D"
+    },
+    {
+     "date": "2024-06-30",
+     "months": 16,
+     "p": 0.02484,
+     "rating": "D"
+    },
+    {
+     "date": "2024-09-30",
+     "months": 13,
+     "p": 0.02062,
+     "rating": "D"
+    },
+    {
+     "date": "2024-12-31",
+     "months": 10,
+     "p": 0.01881,
+     "rating": "C"
+    },
+    {
+     "date": "2025-03-31",
+     "months": 7,
+     "p": 0.01671,
+     "rating": "C"
+    },
+    {
+     "date": "2025-06-30",
+     "months": 4,
+     "p": 0.01577,
+     "rating": "C"
+    },
+    {
+     "date": "2025-09-30",
+     "months": 1,
+     "p": 0.01662,
+     "rating": "C"
+    }
+   ],
+   "events": [
+    {
+     "date": "2024-07-29",
+     "kind": "Mutation",
+     "detail": "",
+     "id": "03f15f51-3970-48e7-82a5-59157b02faad"
+    },
+    {
+     "date": "2025-10-07",
+     "kind": "Mutation",
+     "detail": "",
+     "id": "68b2502f-ebc7-4463-9ba2-c624ca2e62e1"
+    },
+    {
+     "date": "2025-10-31",
+     "kind": "Konkurspublikation und Schuldenruf",
+     "detail": "",
+     "id": "73590c8d-f101-4f95-aa4c-079cb594092f"
+    },
+    {
+     "date": "2026-01-23",
+     "kind": "Kollokationsplan und Inventar",
+     "detail": "",
+     "id": "96cda073-dff0-493e-9acf-e8e734adc02d"
+    },
+    {
+     "date": "2026-04-15",
+     "kind": "Löschung",
+     "detail": "",
+     "id": "8029e791-a039-4840-9595-5ce7b7e511d4"
+    },
+    {
+     "date": "2026-04-17",
+     "kind": "Schluss des Konkursverfahrens",
+     "detail": "",
+     "id": "42f4fcc7-155f-4d7b-bf93-60855396e759"
+    }
+   ]
+  },
+  {
+   "uid": "CHE-114.573.372",
+   "name": "Restaurant Chrämerhuus Langenthal GmbH",
+   "seat": "Langenthal",
+   "canton": "BE",
+   "form": "GmbH",
+   "sector": "Gastronomie und Hotellerie",
+   "bankrupt": "2025-09-17",
+   "deleted": "2026-01-20",
+   "noAssets": true,
+   "early": {
+    "date": "2024-12-31",
+    "months": 9,
+    "p": 0.02487,
+    "rating": "D",
+    "label": "mittel",
+    "top": 0.1461,
+    "reasons": [
+     "Branche Gastronomie und Hotellerie",
+     "Kapital CHF 20'000 (Mindestkapital GmbH)",
+     "Zweck ähnlich wie bei Firmen mit «restaurants, exploitation, restaurant»"
+    ],
+    "protective": "Seit 9 Jahren im Handelsamtsblatt nachweisbar"
+   },
+   "history": [
+    {
+     "date": "2023-09-30",
+     "months": 24,
+     "p": 0.02056,
+     "rating": "D"
+    },
+    {
+     "date": "2023-12-31",
+     "months": 21,
+     "p": 0.02052,
+     "rating": "D"
+    },
+    {
+     "date": "2024-03-31",
+     "months": 18,
+     "p": 0.02115,
+     "rating": "D"
+    },
+    {
+     "date": "2024-06-30",
+     "months": 15,
+     "p": 0.02388,
+     "rating": "D"
+    },
+    {
+     "date": "2024-09-30",
+     "months": 12,
+     "p": 0.02388,
+     "rating": "D"
+    },
+    {
+     "date": "2024-12-31",
+     "months": 9,
+     "p": 0.02487,
+     "rating": "D"
+    },
+    {
+     "date": "2025-03-31",
+     "months": 6,
+     "p": 0.01941,
+     "rating": "C"
+    },
+    {
+     "date": "2025-06-30",
+     "months": 3,
+     "p": 0.01577,
+     "rating": "C"
+    }
+   ],
+   "events": [
+    {
+     "date": "2025-07-18",
+     "kind": "Mutation",
+     "detail": "",
+     "id": "8baaa3df-dd3d-4480-82e8-9f0fd95ac2c8"
+    },
+    {
+     "date": "2025-08-21",
+     "kind": "Mutation",
+     "detail": "",
+     "id": "4cd98b66-ced1-4145-ac22-b7bf5c3094c0"
+    },
+    {
+     "date": "2025-08-27",
+     "kind": "Einstellung des Konkursverfahrens",
+     "detail": "",
+     "id": "2de14088-abdf-4a7b-af79-5878bd8ddc44"
+    },
+    {
+     "date": "2025-09-17",
+     "kind": "Konkurspublikation und Schuldenruf",
+     "detail": "",
+     "id": "606c000d-fe30-4801-8569-8554208f219e"
+    },
+    {
+     "date": "2025-09-29",
+     "kind": "Mutation",
+     "detail": "",
+     "id": "3010a903-bea1-455d-a5d0-a74cc5a23a61"
+    },
+    {
+     "date": "2025-11-05",
+     "kind": "Kollokationsplan und Inventar",
+     "detail": "",
+     "id": "bfd9a9ed-0a52-44be-bfc2-0a190034980a"
+    },
+    {
+     "date": "2026-01-20",
+     "kind": "Löschung",
+     "detail": "",
+     "id": "242d543f-052d-4568-9dcb-888a5247e18e"
+    },
+    {
+     "date": "2026-01-21",
+     "kind": "Schluss des Konkursverfahrens",
+     "detail": "",
+     "id": "82618b47-b9f0-4f0b-a03e-f397fe68db27"
+    }
+   ]
+  },
+  {
+   "uid": "CHE-354.022.748",
+   "name": "MountaBlumz GmbH",
+   "seat": "Thusis",
+   "canton": "GR",
+   "form": "GmbH",
+   "sector": "Gastronomie und Hotellerie",
+   "bankrupt": "2025-09-17",
+   "deleted": "2026-09-29",
+   "noAssets": false,
+   "early": {
+    "date": "2024-12-31",
+    "months": 9,
+    "p": 0.02561,
+    "rating": "D",
+    "label": "mittel",
+    "top": 0.1407,
+    "reasons": [
+     "Zweck ähnlich wie bei Firmen mit «kann, restaurants, führung»",
+     "Branche Gastronomie und Hotellerie",
+     "Kapital CHF 20'000 (Mindestkapital GmbH)"
+    ],
+    "protective": "2 aktive Personen eingetragen"
+   },
+   "history": [
+    {
+     "date": "2023-12-31",
+     "months": 21,
+     "p": 0.00784,
+     "rating": "B"
+    },
+    {
+     "date": "2024-03-31",
+     "months": 18,
+     "p": 0.01191,
+     "rating": "C"
+    },
+    {
+     "date": "2024-06-30",
+     "months": 15,
+     "p": 0.02168,
+     "rating": "D"
+    },
+    {
+     "date": "2024-09-30",
+     "months": 12,
+     "p": 0.03072,
+     "rating": "D"
+    },
+    {
+     "date": "2024-12-31",
+     "months": 9,
+     "p": 0.02561,
+     "rating": "D"
+    },
+    {
+     "date": "2025-03-31",
+     "months": 6,
+     "p": 0.03039,
+     "rating": "D"
+    },
+    {
+     "date": "2025-06-30",
+     "months": 3,
+     "p": 0.02804,
+     "rating": "D"
+    }
+   ],
+   "events": [
+    {
+     "date": "2023-10-02",
+     "kind": "Neueintragung",
+     "detail": "",
+     "id": "f9c50b8f-23ef-4956-a722-146b327aa2eb"
+    },
+    {
+     "date": "2025-09-17",
+     "kind": "Vorläufige Konkursanzeige",
+     "detail": "",
+     "id": "f10a78aa-e084-42ce-8dc9-10458b77c726"
+    },
+    {
+     "date": "2025-09-22",
+     "kind": "Mutation",
+     "detail": "",
+     "id": "cd0c7985-6b08-4507-b7fc-5d2892d77fb2"
+    },
+    {
+     "date": "2025-10-03",
+     "kind": "Konkurspublikation und Schuldenruf",
+     "detail": "",
+     "id": "1696ea38-607d-4b2c-a825-d9f67e155c3c"
+    },
+    {
+     "date": "2026-01-23",
+     "kind": "Kollokationsplan und Inventar",
+     "detail": "",
+     "id": "20e19bf6-42b8-4aa9-ade1-63479b9adf42"
+    },
+    {
+     "date": "2026-09-24",
+     "kind": "Schluss des Konkursverfahrens",
+     "detail": "",
+     "id": "acbf780e-1193-42a5-9cfb-b2ebd2e32aff"
+    },
+    {
+     "date": "2026-09-29",
+     "kind": "Löschung",
+     "detail": "",
+     "id": "43d5062c-9abe-4ac5-9f8a-d6e8422676a1"
+    }
+   ]
+  },
+  {
+   "uid": "CHE-273.422.740",
+   "name": "Le p'tit creux Sàrl",
+   "seat": "Genève",
+   "canton": "GE",
+   "form": "GmbH",
+   "sector": "Gastronomie und Hotellerie",
+   "bankrupt": "2025-09-16",
+   "deleted": "2026-08-24",
+   "noAssets": true,
+   "early": {
+    "date": "2024-09-30",
+    "months": 12,
+    "p": 0.04944,
+    "rating": "E",
+    "label": "erhöht",
+    "top": 0.0534,
+    "reasons": [
+     "Branche Gastronomie und Hotellerie",
+     "Kapital CHF 20'000 (Mindestkapital GmbH)",
+     "Zweck ähnlich wie bei Firmen mit «restaurants, exploitation, restaurant»"
+    ],
+    "protective": "An derselben Adresse bisher kein Konkurs"
+   },
+   "history": [
+    {
+     "date": "2023-09-30",
+     "months": 24,
+     "p": 0.04823,
+     "rating": "E"
+    },
+    {
+     "date": "2023-12-31",
+     "months": 21,
+     "p": 0.0472,
+     "rating": "E"
+    },
+    {
+     "date": "2024-03-31",
+     "months": 18,
+     "p": 0.05143,
+     "rating": "E"
+    },
+    {
+     "date": "2024-06-30",
+     "months": 15,
+     "p": 0.04883,
+     "rating": "E"
+    },
+    {
+     "date": "2024-09-30",
+     "months": 12,
+     "p": 0.04944,
+     "rating": "E"
+    }
+   ],
+   "events": [
+    {
+     "date": "2024-10-07",
+     "kind": "Mutation",
+     "detail": "",
+     "id": "5ce4ee25-01c8-491c-bc54-2e3938854acb"
+    },
+    {
+     "date": "2024-10-14",
+     "kind": "Mutation",
+     "detail": "",
+     "id": "b7ca9c28-a419-4c8e-84f7-6ca39d007366"
+    },
+    {
+     "date": "2025-06-24",
+     "kind": "Mutation",
+     "detail": "",
+     "id": "455237eb-1633-4045-9787-c5b59e8aa0f5"
+    },
+    {
+     "date": "2025-09-02",
+     "kind": "Mutation",
+     "detail": "",
+     "id": "6c27ccdd-b101-4223-a62c-92cc11abb885"
+    },
+    {
+     "date": "2025-09-16",
+     "kind": "Vorläufige Konkursanzeige",
+     "detail": "",
+     "id": "816cf42f-4210-45c1-8cd9-15fd5b613bf8"
+    },
+    {
+     "date": "2026-06-29",
+     "kind": "Mutation",
+     "detail": "",
+     "id": "1cb23bd8-9da7-4ee6-9884-5b70a5285e25"
+    },
+    {
+     "date": "2026-07-01",
+     "kind": "Einstellung des Konkursverfahrens",
+     "detail": "",
+     "id": "3b6791d3-b3b7-402c-97fe-6e19995dcc41"
+    },
+    {
+     "date": "2026-08-24",
+     "kind": "Löschung",
+     "detail": "",
+     "id": "a3f884f3-f440-48b7-8b62-1ae122c6430c"
+    }
+   ]
+  },
+  {
+   "uid": "CHE-245.825.972",
+   "name": "Work Arena Luzern AG in Liquidation",
+   "seat": "Luzern",
+   "canton": "LU",
+   "form": "Aktiengesellschaft",
+   "sector": "Beratung",
+   "bankrupt": "2025-07-28",
+   "deleted": "2026-09-08",
+   "noAssets": false,
+   "early": {
+    "date": "2024-09-30",
+    "months": 10,
+    "p": 0.00316,
+    "rating": "A",
+    "label": "sehr tief",
+    "top": 0.7514,
+    "reasons": [
+     "1 Wechsel in einen anderen Kanton in den letzten 24 Monaten",
+     "2 Sitzverlegungen in den letzten 24 Monaten",
+     "Seit 2 Jahren im Handelsamtsblatt nachweisbar"
+    ],
+    "protective": "3 aktive Personen eingetragen"
+   },
+   "history": [
+    {
+     "date": "2023-09-30",
+     "months": 22,
+     "p": 0.00329,
+     "rating": "A"
+    },
+    {
+     "date": "2023-12-31",
+     "months": 19,
+     "p": 0.00329,
+     "rating": "A"
+    },
+    {
+     "date": "2024-03-31",
+     "months": 16,
+     "p": 0.00431,
+     "rating": "A"
+    },
+    {
+     "date": "2024-06-30",
+     "months": 13,
+     "p": 0.00321,
+     "rating": "A"
+    },
+    {
+     "date": "2024-09-30",
+     "months": 10,
+     "p": 0.00316,
+     "rating": "A"
+    },
+    {
+     "date": "2024-12-31",
+     "months": 7,
+     "p": 0.00358,
+     "rating": "A"
+    },
+    {
+     "date": "2025-03-31",
+     "months": 4,
+     "p": 0.00865,
+     "rating": "B"
+    },
+    {
+     "date": "2025-06-30",
+     "months": 1,
+     "p": 0.03502,
+     "rating": "D"
+    }
+   ],
+   "events": [
+    {
+     "date": "2023-03-03",
+     "kind": "Mutation",
+     "detail": "Sitz, Adresse",
+     "id": "b766c927-f2b4-4b1a-8f74-70e11f08f4c6"
+    },
+    {
+     "date": "2023-03-03",
+     "kind": "Mutation",
+     "detail": "Name, Sitz, Adresse",
+     "id": "c1738fde-8402-48de-8661-e3db677628fb"
+    },
+    {
+     "date": "2025-03-03",
+     "kind": "Mutation",
+     "detail": "",
+     "id": "09d5302b-954a-460d-a563-ef1873bf975d"
+    },
+    {
+     "date": "2025-05-28",
+     "kind": "Mutation",
+     "detail": "",
+     "id": "5b1f49e7-c94d-4027-bcd3-029db5fbc4f9"
+    },
+    {
+     "date": "2025-07-28",
+     "kind": "Vorläufige Konkursanzeige",
+     "detail": "",
+     "id": "cc4480ac-7569-4d1c-b81a-765811a413b3"
+    },
+    {
+     "date": "2025-07-30",
+     "kind": "Mutation",
+     "detail": "",
+     "id": "2eb44602-be11-48e4-9730-1adc0d0f650e"
+    },
+    {
+     "date": "2025-09-12",
+     "kind": "Konkurspublikation und Schuldenruf",
+     "detail": "",
+     "id": "f8b955f3-8b09-498a-a7ef-b3351099b611"
+    },
+    {
+     "date": "2026-07-03",
+     "kind": "Kollokationsplan und Inventar",
+     "detail": "",
+     "id": "c4f8cc21-f665-49be-9582-214cbe118f8b"
+    },
+    {
+     "date": "2026-09-08",
+     "kind": "Löschung",
+     "detail": "",
+     "id": "b6c64237-88b4-4310-9602-919bcbe3cc69"
+    },
+    {
+     "date": "2026-09-11",
+     "kind": "Schluss des Konkursverfahrens",
+     "detail": "",
+     "id": "99ce1f56-280a-4971-b2f3-59b30a838b82"
+    }
+   ]
+  },
+  {
+   "uid": "CHE-103.956.303",
+   "name": "Business Support Group AG",
+   "seat": "Horw",
+   "canton": "LU",
+   "form": "Aktiengesellschaft",
+   "sector": "Handel",
+   "bankrupt": "2025-07-11",
+   "deleted": "2026-09-14",
+   "noAssets": false,
+   "early": {
+    "date": "2024-09-30",
+    "months": 9,
+    "p": 0.0153,
+    "rating": "C",
+    "label": "eher tief",
+    "top": 0.253,
+    "reasons": [
+     "An derselben Adresse gingen bereits 3 Firmen in Konkurs",
+     "1 aktive Person eingetragen",
+     "Konkursquote der Sitzgemeinde 6.7%"
+    ],
+    "protective": "1'088 Tage seit der vorherigen Meldung"
+   },
+   "history": [
+    {
+     "date": "2023-06-30",
+     "months": 24,
+     "p": 0.00925,
+     "rating": "B"
+    },
+    {
+     "date": "2023-09-30",
+     "months": 21,
+     "p": 0.00874,
+     "rating": "B"
+    },
+    {
+     "date": "2023-12-31",
+     "months": 18,
+     "p": 0.00849,
+     "rating": "B"
+    },
+    {
+     "date": "2024-03-31",
+     "months": 15,
+     "p": 0.01001,
+     "rating": "C"
+    },
+    {
+     "date": "2024-06-30",
+     "months": 12,
+     "p": 0.0153,
+     "rating": "C"
+    },
+    {
+     "date": "2024-09-30",
+     "months": 9,
+     "p": 0.0153,
+     "rating": "C"
+    },
+    {
+     "date": "2024-12-31",
+     "months": 6,
+     "p": 0.0159,
+     "rating": "C"
+    },
+    {
+     "date": "2025-03-31",
+     "months": 3,
+     "p": 0.01663,
+     "rating": "C"
+    },
+    {
+     "date": "2025-06-30",
+     "months": 0,
+     "p": 0.01723,
+     "rating": "C"
+    }
+   ],
+   "events": [
+    {
+     "date": "2025-07-11",
+     "kind": "Vorläufige Konkursanzeige",
+     "detail": "",
+     "id": "04878277-ce89-4395-a9e4-d015a1339dce"
+    },
+    {
+     "date": "2025-07-16",
+     "kind": "Mutation",
+     "detail": "",
+     "id": "18ea045b-84ac-40ec-9724-6ffa60d24cf6"
+    },
+    {
+     "date": "2026-01-16",
+     "kind": "Konkurspublikation und Schuldenruf",
+     "detail": "",
+     "id": "fc57fe91-14dc-4492-9529-cf39799a4e8e"
+    },
+    {
+     "date": "2026-06-05",
+     "kind": "Kollokationsplan und Inventar",
+     "detail": "",
+     "id": "f1717783-a4ab-4e76-bb84-0fb04f154719"
+    },
+    {
+     "date": "2026-09-11",
+     "kind": "Schluss des Konkursverfahrens",
+     "detail": "",
+     "id": "1e00d0e9-b7be-4a7d-8842-d8cb39cd82c8"
+    },
+    {
+     "date": "2026-09-14",
+     "kind": "Löschung",
+     "detail": "",
+     "id": "2cdef1be-44bb-4e9e-8790-2ed91ef04c4e"
+    }
+   ]
+  },
+  {
+   "uid": "CHE-105.564.144",
+   "name": "Jet Reisen AG",
+   "seat": "Luzern",
+   "canton": "LU",
+   "form": "Aktiengesellschaft",
+   "sector": "Immobilien",
+   "bankrupt": "2025-07-10",
+   "deleted": "2026-06-12",
+   "noAssets": false,
+   "early": {
+    "date": "2024-09-30",
+    "months": 9,
+    "p": 0.00574,
+    "rating": "B",
+    "label": "tief",
+    "top": 0.5635,
+    "reasons": [
+     "Zweck ähnlich wie bei Firmen mit «organisation, exploitation, restaurants»",
+     "1 aktive Person eingetragen",
+     "2 bekannte Personen in der Firma"
+    ],
+    "protective": "Seit 16 Jahren im Handelsamtsblatt nachweisbar"
+   },
+   "history": [
+    {
+     "date": "2023-06-30",
+     "months": 24,
+     "p": 0.00631,
+     "rating": "B"
+    },
+    {
+     "date": "2023-09-30",
+     "months": 21,
+     "p": 0.00584,
+     "rating": "B"
+    },
+    {
+     "date": "2023-12-31",
+     "months": 18,
+     "p": 0.00584,
+     "rating": "B"
+    },
+    {
+     "date": "2024-03-31",
+     "months": 15,
+     "p": 0.00584,
+     "rating": "B"
+    },
+    {
+     "date": "2024-06-30",
+     "months": 12,
+     "p": 0.00574,
+     "rating": "B"
+    },
+    {
+     "date": "2024-09-30",
+     "months": 9,
+     "p": 0.00574,
+     "rating": "B"
+    },
+    {
+     "date": "2024-12-31",
+     "months": 6,
+     "p": 0.00752,
+     "rating": "B"
+    },
+    {
+     "date": "2025-03-31",
+     "months": 3,
+     "p": 0.00752,
+     "rating": "B"
+    },
+    {
+     "date": "2025-06-30",
+     "months": 0,
+     "p": 0.00752,
+     "rating": "B"
+    }
+   ],
+   "events": [
+    {
+     "date": "2025-07-10",
+     "kind": "Vorläufige Konkursanzeige",
+     "detail": "",
+     "id": "c417a921-038d-4e32-99de-c726c3f21a49"
+    },
+    {
+     "date": "2025-07-14",
+     "kind": "Mutation",
+     "detail": "",
+     "id": "1a30126d-d430-4291-b2ac-c6269f3d4e6d"
+    },
+    {
+     "date": "2025-09-19",
+     "kind": "Konkurspublikation und Schuldenruf",
+     "detail": "",
+     "id": "b6729693-6638-461b-a753-711c22f6221c"
+    },
+    {
+     "date": "2026-03-20",
+     "kind": "Kollokationsplan und Inventar",
+     "detail": "",
+     "id": "aa0dbe8e-7248-4215-9844-afc1dcf3f6ef"
+    },
+    {
+     "date": "2026-06-12",
+     "kind": "Löschung",
+     "detail": "",
+     "id": "3b790bb9-92ab-4851-851c-b446dde7c251"
+    },
+    {
+     "date": "2026-06-12",
+     "kind": "Schluss des Konkursverfahrens",
+     "detail": "",
+     "id": "923d3064-892c-41ca-88f1-9460ad868d02"
+    }
+   ]
+  },
+  {
+   "uid": "CHE-196.789.487",
+   "name": "Integral Shipping and Trading SA",
+   "seat": "Genève",
+   "canton": "GE",
+   "form": "Aktiengesellschaft",
+   "sector": "übrige Branchen",
+   "bankrupt": "2025-07-01",
+   "deleted": "2026-05-12",
+   "noAssets": true,
+   "early": {
+    "date": "2024-09-30",
+    "months": 9,
+    "p": 0.03312,
+    "rating": "D",
+    "label": "mittel",
+    "top": 0.0969,
+    "reasons": [
+     "An derselben Adresse gingen bereits 18 Firmen in Konkurs",
+     "Keine aktive Person mehr eingetragen (seit Datenbeginn)",
+     "Zweck ähnlich wie bei Firmen mit «suisse, étranger, schweiz»"
+    ],
+    "protective": "168 Firmen an derselben Adresse gemeldet"
+   },
+   "history": [
+    {
+     "date": "2023-06-30",
+     "months": 24,
+     "p": 0.02676,
+     "rating": "D"
+    },
+    {
+     "date": "2023-09-30",
+     "months": 21,
+     "p": 0.02586,
+     "rating": "D"
+    },
+    {
+     "date": "2023-12-31",
+     "months": 18,
+     "p": 0.03112,
+     "rating": "D"
+    },
+    {
+     "date": "2024-03-31",
+     "months": 15,
+     "p": 0.03733,
+     "rating": "D"
+    },
+    {
+     "date": "2024-06-30",
+     "months": 12,
+     "p": 0.03444,
+     "rating": "D"
+    },
+    {
+     "date": "2024-09-30",
+     "months": 9,
+     "p": 0.03312,
+     "rating": "D"
+    },
+    {
+     "date": "2024-12-31",
+     "months": 6,
+     "p": 0.03787,
+     "rating": "D"
+    },
+    {
+     "date": "2025-03-31",
+     "months": 3,
+     "p": 0.06495,
+     "rating": "E"
+    },
+    {
+     "date": "2025-06-30",
+     "months": 0,
+     "p": 0.06802,
+     "rating": "E"
+    }
+   ],
+   "events": [
+    {
+     "date": "2023-02-23",
+     "kind": "Mutation",
+     "detail": "",
+     "id": "25b16edb-09d9-45cb-86da-22372d9ba7df"
+    },
+    {
+     "date": "2025-03-26",
+     "kind": "Mutation",
+     "detail": "",
+     "id": "6b521ee1-a6a7-4138-9140-1231a8a4c3fb"
+    },
+    {
+     "date": "2025-07-01",
+     "kind": "Vorläufige Konkursanzeige",
+     "detail": "",
+     "id": "1b56d0a4-fc54-46aa-b81c-c3c0a54121b8"
+    },
+    {
+     "date": "2026-02-23",
+     "kind": "Einstellung des Konkursverfahrens",
+     "detail": "",
+     "id": "9c0dfba8-b37e-4353-8f9e-3b2aa24864d4"
+    },
+    {
+     "date": "2026-02-26",
+     "kind": "Mutation",
+     "detail": "",
+     "id": "6322e43d-aaa0-49d6-9bcf-b8293c035353"
+    },
+    {
+     "date": "2026-05-12",
+     "kind": "Löschung",
+     "detail": "",
+     "id": "0b328a0f-0311-4c8e-9c42-41ede5136cc9"
+    }
+   ]
+  },
+  {
+   "uid": "CHE-299.668.886",
+   "name": "BOHEMIES Food Sàrl",
+   "seat": "Vernier",
+   "canton": "GE",
+   "form": "GmbH",
+   "sector": "Handel",
+   "bankrupt": "2025-06-27",
+   "deleted": "2026-02-27",
+   "noAssets": true,
+   "early": {
+    "date": "2024-09-30",
+    "months": 9,
+    "p": 0.0137,
+    "rating": "C",
+    "label": "eher tief",
+    "top": 0.2832,
+    "reasons": [
+     "Kapital CHF 20'000 (Mindestkapital GmbH)",
+     "Konkursquote der Sitzgemeinde 10.5%",
+     "Keine aktive Person mehr eingetragen (seit Datenbeginn)"
+    ],
+    "protective": "Seit 7 Jahren im Handelsamtsblatt nachweisbar"
+   },
+   "history": [
+    {
+     "date": "2023-06-30",
+     "months": 24,
+     "p": 0.014,
+     "rating": "C"
+    },
+    {
+     "date": "2023-09-30",
+     "months": 21,
+     "p": 0.0126,
+     "rating": "C"
+    },
+    {
+     "date": "2023-12-31",
+     "months": 18,
+     "p": 0.01198,
+     "rating": "C"
+    },
+    {
+     "date": "2024-03-31",
+     "months": 15,
+     "p": 0.01104,
+     "rating": "C"
+    },
+    {
+     "date": "2024-06-30",
+     "months": 12,
+     "p": 0.0137,
+     "rating": "C"
+    },
+    {
+     "date": "2024-09-30",
+     "months": 9,
+     "p": 0.0137,
+     "rating": "C"
+    },
+    {
+     "date": "2024-12-31",
+     "months": 6,
+     "p": 0.01374,
+     "rating": "C"
+    },
+    {
+     "date": "2025-03-31",
+     "months": 3,
+     "p": 0.01374,
+     "rating": "C"
+    }
+   ],
+   "events": [
+    {
+     "date": "2025-06-05",
+     "kind": "Mutation",
+     "detail": "",
+     "id": "13dfbfd1-4666-42cc-906e-fd0c7265c294"
+    },
+    {
+     "date": "2025-06-27",
+     "kind": "Vorläufige Konkursanzeige",
+     "detail": "",
+     "id": "8ea24c0e-b34c-443f-bc26-892f6799e047"
+    },
+    {
+     "date": "2025-11-25",
+     "kind": "Einstellung des Konkursverfahrens",
+     "detail": "",
+     "id": "730127a4-1613-48d4-8947-21dc23d35a18"
+    },
+    {
+     "date": "2025-12-01",
+     "kind": "Mutation",
+     "detail": "",
+     "id": "cd45a225-6ac0-45db-847b-b4afbf57dbe8"
+    },
+    {
+     "date": "2026-02-27",
+     "kind": "Löschung",
+     "detail": "",
+     "id": "e5b76093-94ea-4723-b05c-a45fc1ad4ad5"
+    }
+   ]
+  },
+  {
+   "uid": "CHE-402.168.500",
+   "name": "F Home Solutions Sàrl",
+   "seat": "Vernier",
+   "canton": "GE",
+   "form": "GmbH",
+   "sector": "Bau und Handwerk",
+   "bankrupt": "2025-06-20",
+   "deleted": "2026-03-17",
+   "noAssets": true,
+   "early": {
+    "date": "2024-09-30",
+    "months": 9,
+    "p": 0.07354,
+    "rating": "E",
+    "label": "erhöht",
+    "top": 0.0285,
+    "reasons": [
+     "Branche Bau und Handwerk",
+     "An derselben Adresse gingen bereits 1 Firma in Konkurs",
+     "Kapital CHF 20'000 (Mindestkapital GmbH)"
+    ],
+    "protective": "Sitz im Kanton GE"
+   },
+   "history": [
+    {
+     "date": "2023-06-30",
+     "months": 24,
+     "p": 0.00401,
+     "rating": "A"
+    },
+    {
+     "date": "2023-09-30",
+     "months": 21,
+     "p": 0.03488,
+     "rating": "D"
+    },
+    {
+     "date": "2023-12-31",
+     "months": 18,
+     "p": 0.03994,
+     "rating": "D"
+    },
+    {
+     "date": "2024-03-31",
+     "months": 15,
+     "p": 0.05343,
+     "rating": "E"
+    },
+    {
+     "date": "2024-06-30",
+     "months": 12,
+     "p": 0.07009,
+     "rating": "E"
+    },
+    {
+     "date": "2024-09-30",
+     "months": 9,
+     "p": 0.07354,
+     "rating": "E"
+    },
+    {
+     "date": "2024-12-31",
+     "months": 6,
+     "p": 0.07781,
+     "rating": "E"
+    },
+    {
+     "date": "2025-03-31",
+     "months": 3,
+     "p": 0.07847,
+     "rating": "E"
+    }
+   ],
+   "events": [
+    {
+     "date": "2023-05-11",
+     "kind": "Neueintragung",
+     "detail": "",
+     "id": "ce6e4fbb-9654-4cab-965a-6243760dd1b9"
+    },
+    {
+     "date": "2023-08-21",
+     "kind": "Mutation",
+     "detail": "",
+     "id": "fdb534c1-7138-4fb3-b61f-ed058143ee75"
+    },
+    {
+     "date": "2025-05-21",
+     "kind": "Mutation",
+     "detail": "",
+     "id": "53cadab5-033d-484f-a4a8-9d6895f90225"
+    },
+    {
+     "date": "2025-06-20",
+     "kind": "Vorläufige Konkursanzeige",
+     "detail": "",
+     "id": "66ec0211-d9e0-4c55-9d41-f80d04c3209d"
+    },
+    {
+     "date": "2025-11-04",
+     "kind": "Einstellung des Konkursverfahrens",
+     "detail": "",
+     "id": "f90c897e-4810-4249-8a03-5a1565a1a863"
+    },
+    {
+     "date": "2025-11-10",
+     "kind": "Mutation",
+     "detail": "",
+     "id": "128773cf-4bee-4d26-a4b5-f78253befad1"
+    },
+    {
+     "date": "2026-03-17",
+     "kind": "Löschung",
+     "detail": "",
+     "id": "2a604aff-0094-456f-90eb-d69ecc65e1f9"
+    }
+   ]
+  },
+  {
+   "uid": "CHE-202.739.229",
+   "name": "Vietech Analitica SA",
+   "seat": "Genève",
+   "canton": "GE",
+   "form": "Aktiengesellschaft",
+   "sector": "Beratung",
+   "bankrupt": "2025-06-13",
+   "deleted": "2025-09-29",
+   "noAssets": true,
+   "early": {
+    "date": "2024-06-30",
+    "months": 11,
+    "p": 0.05793,
+    "rating": "E",
+    "label": "erhöht",
+    "top": 0.0406,
+    "reasons": [
+     "An derselben Adresse gingen bereits 30 Firmen in Konkurs",
+     "Keine aktive Person mehr eingetragen (seit Datenbeginn)",
+     "Kapital zu 50% einbezahlt"
+    ],
+    "protective": "Inhalt der Zweckbeschreibung (Textmodell)"
+   },
+   "history": [
+    {
+     "date": "2023-06-30",
+     "months": 23,
+     "p": 0.01857,
+     "rating": "C"
+    },
+    {
+     "date": "2023-09-30",
+     "months": 20,
+     "p": 0.02281,
+     "rating": "D"
+    },
+    {
+     "date": "2023-12-31",
+     "months": 17,
+     "p": 0.06146,
+     "rating": "E"
+    },
+    {
+     "date": "2024-03-31",
+     "months": 14,
+     "p": 0.06914,
+     "rating": "E"
+    },
+    {
+     "date": "2024-06-30",
+     "months": 11,
+     "p": 0.05793,
+     "rating": "E"
+    },
+    {
+     "date": "2024-09-30",
+     "months": 8,
+     "p": 0.05509,
+     "rating": "E"
+    },
+    {
+     "date": "2024-12-31",
+     "months": 5,
+     "p": 0.05494,
+     "rating": "E"
+    },
+    {
+     "date": "2025-03-31",
+     "months": 2,
+     "p": 0.05947,
+     "rating": "E"
+    }
+   ],
+   "events": [
+    {
+     "date": "2023-12-18",
+     "kind": "Mutation",
+     "detail": "",
+     "id": "2b9906fb-232c-4bce-a911-c1d7db1878c3"
+    },
+    {
+     "date": "2025-06-02",
+     "kind": "Mutation",
+     "detail": "",
+     "id": "5a1f540f-3753-4cc1-af9b-9b6e937b8b54"
+    },
+    {
+     "date": "2025-06-13",
+     "kind": "Vorläufige Konkursanzeige",
+     "detail": "",
+     "id": "ca4bc98d-a421-497a-be66-e445a5f75fea"
+    },
+    {
+     "date": "2025-07-02",
+     "kind": "Einstellung des Konkursverfahrens",
+     "detail": "",
+     "id": "42cf74f4-7a11-422a-9524-2d78f1b4a49c"
+    },
+    {
+     "date": "2025-07-10",
+     "kind": "Mutation",
+     "detail": "",
+     "id": "a7ff7d03-3e7e-4e8f-81d6-008cf330d299"
+    },
+    {
+     "date": "2025-09-29",
+     "kind": "Löschung",
+     "detail": "",
+     "id": "cc53c253-a188-40b0-b844-ccf1c4cf0797"
+    }
+   ]
+  },
+  {
+   "uid": "CHE-490.039.952",
+   "name": "BACAMARA SA",
+   "seat": "Genève",
+   "canton": "GE",
+   "form": "Aktiengesellschaft",
+   "sector": "Gastronomie und Hotellerie",
+   "bankrupt": "2025-05-22",
+   "deleted": "2026-04-28",
+   "noAssets": false,
+   "early": {
+    "date": "2024-06-30",
+    "months": 11,
+    "p": 0.0138,
+    "rating": "C",
+    "label": "eher tief",
+    "top": 0.2777,
+    "reasons": [
+     "Branche Gastronomie und Hotellerie",
+     "Keine aktive Person mehr eingetragen (seit Datenbeginn)",
+     "Zweck ähnlich wie bei Firmen mit «suisse, étranger, schweiz»"
+    ],
+    "protective": "Inhalt der Zweckbeschreibung (Textmodell)"
+   },
+   "history": [
+    {
+     "date": "2023-06-30",
+     "months": 23,
+     "p": 0.01104,
+     "rating": "C"
+    },
+    {
+     "date": "2023-09-30",
+     "months": 20,
+     "p": 0.01182,
+     "rating": "C"
+    },
+    {
+     "date": "2023-12-31",
+     "months": 17,
+     "p": 0.0119,
+     "rating": "C"
+    },
+    {
+     "date": "2024-03-31",
+     "months": 14,
+     "p": 0.0136,
+     "rating": "C"
+    },
+    {
+     "date": "2024-06-30",
+     "months": 11,
+     "p": 0.0138,
+     "rating": "C"
+    },
+    {
+     "date": "2024-09-30",
+     "months": 8,
+     "p": 0.0138,
+     "rating": "C"
+    },
+    {
+     "date": "2024-12-31",
+     "months": 5,
+     "p": 0.01523,
+     "rating": "C"
+    },
+    {
+     "date": "2025-03-31",
+     "months": 2,
+     "p": 0.01523,
+     "rating": "C"
+    }
+   ],
+   "events": [
+    {
+     "date": "2025-05-22",
+     "kind": "Vorläufige Konkursanzeige",
+     "detail": "",
+     "id": "b409023f-0ffa-4b6a-8757-9efa3627e427"
+    },
+    {
+     "date": "2025-05-28",
+     "kind": "Mutation",
+     "detail": "",
+     "id": "4e45b937-7f11-4beb-904c-896b8f7c5a8f"
+    },
+    {
+     "date": "2025-07-15",
+     "kind": "Konkurspublikation und Schuldenruf",
+     "detail": "",
+     "id": "b224562c-7c36-4980-9b54-4acbe15b2aaf"
+    },
+    {
+     "date": "2025-10-02",
+     "kind": "Kollokationsplan und Inventar",
+     "detail": "",
+     "id": "45bb49bb-d68e-405c-97f8-ded160d5bf93"
+    },
+    {
+     "date": "2026-04-21",
+     "kind": "Schluss des Konkursverfahrens",
+     "detail": "",
+     "id": "6f887ff6-71d4-45d3-ae06-d075ec36c6d6"
+    },
+    {
+     "date": "2026-04-28",
+     "kind": "Löschung",
+     "detail": "",
+     "id": "b7053a73-b35f-4bd8-8c3f-411cc25222aa"
+    }
+   ]
+  },
+  {
+   "uid": "CHE-113.939.921",
+   "name": "FreshFrames GmbH",
+   "seat": "Sattel",
+   "canton": "SZ",
+   "form": "GmbH",
+   "sector": "Beratung",
+   "bankrupt": "2025-04-25",
+   "deleted": "2025-11-26",
+   "noAssets": false,
+   "early": {
+    "date": "2024-06-30",
+    "months": 10,
+    "p": 0.00224,
+    "rating": "A",
+    "label": "sehr tief",
+    "top": 0.8325,
+    "reasons": [
+     "Keine aktive Person mehr eingetragen (seit Datenbeginn)",
+     "Rechtsform GmbH",
+     "Inhalt der Zweckbeschreibung (Textmodell)"
+    ],
+    "protective": "Seit 15 Jahren im Handelsamtsblatt nachweisbar"
+   },
+   "history": [
+    {
+     "date": "2023-06-30",
+     "months": 22,
+     "p": 0.00243,
+     "rating": "A"
+    },
+    {
+     "date": "2023-09-30",
+     "months": 19,
+     "p": 0.00209,
+     "rating": "A"
+    },
+    {
+     "date": "2023-12-31",
+     "months": 16,
+     "p": 0.00214,
+     "rating": "A"
+    },
+    {
+     "date": "2024-03-31",
+     "months": 13,
+     "p": 0.00224,
+     "rating": "A"
+    },
+    {
+     "date": "2024-06-30",
+     "months": 10,
+     "p": 0.00224,
+     "rating": "A"
+    },
+    {
+     "date": "2024-09-30",
+     "months": 7,
+     "p": 0.00223,
+     "rating": "A"
+    },
+    {
+     "date": "2024-12-31",
+     "months": 4,
+     "p": 0.00225,
+     "rating": "A"
+    }
+   ],
+   "events": [
+    {
+     "date": "2025-03-17",
+     "kind": "Mutation",
+     "detail": "",
+     "id": "0dc5704d-2e2f-4be5-a1f1-5f0fb7b1c84c"
+    },
+    {
+     "date": "2025-04-25",
+     "kind": "Konkurspublikation und Schuldenruf",
+     "detail": "",
+     "id": "4c0673a6-ec41-406a-938a-9b4cad6017cb"
+    },
+    {
+     "date": "2025-09-26",
+     "kind": "Kollokationsplan und Inventar",
+     "detail": "",
+     "id": "31bf7375-15eb-45b4-8ffb-1bae16153027"
+    },
+    {
+     "date": "2025-11-26",
+     "kind": "Löschung",
+     "detail": "",
+     "id": "e9d694b7-8efc-49d7-ad5e-8287ae6878cf"
+    },
+    {
+     "date": "2025-11-28",
+     "kind": "Schluss des Konkursverfahrens",
+     "detail": "",
+     "id": "4c203d95-5754-4632-9628-cc2d4bad4401"
+    }
+   ]
+  },
+  {
+   "uid": "CHE-340.107.195",
+   "name": "ICD Invest Corporate Development SA",
+   "seat": "Genève",
+   "canton": "GE",
+   "form": "Aktiengesellschaft",
+   "sector": "Beteiligungen (Holding)",
+   "bankrupt": "2025-04-23",
+   "deleted": "2025-10-28",
+   "noAssets": true,
+   "early": {
+    "date": "2024-06-30",
+    "months": 10,
+    "p": 0.01192,
+    "rating": "C",
+    "label": "eher tief",
+    "top": 0.3198,
+    "reasons": [
+     "An derselben Adresse gingen bereits 3 Firmen in Konkurs",
+     "Keine aktive Person mehr eingetragen (seit Datenbeginn)",
+     "Seit 4 Jahren im Handelsamtsblatt nachweisbar"
+    ],
+    "protective": "Branche Beteiligungen (Holding)"
+   },
+   "history": [
+    {
+     "date": "2023-06-30",
+     "months": 22,
+     "p": 0.03885,
+     "rating": "D"
+    },
+    {
+     "date": "2023-09-30",
+     "months": 19,
+     "p": 0.02901,
+     "rating": "D"
+    },
+    {
+     "date": "2023-12-31",
+     "months": 16,
+     "p": 0.01592,
+     "rating": "C"
+    },
+    {
+     "date": "2024-03-31",
+     "months": 13,
+     "p": 0.01371,
+     "rating": "C"
+    },
+    {
+     "date": "2024-06-30",
+     "months": 10,
+     "p": 0.01192,
+     "rating": "C"
+    },
+    {
+     "date": "2024-09-30",
+     "months": 7,
+     "p": 0.01205,
+     "rating": "C"
+    },
+    {
+     "date": "2024-12-31",
+     "months": 4,
+     "p": 0.01297,
+     "rating": "C"
+    }
+   ],
+   "events": [
+    {
+     "date": "2022-12-07",
+     "kind": "Mutation",
+     "detail": "",
+     "id": "b821a800-a552-46cb-beff-d8d6bd427ab5"
+    },
+    {
+     "date": "2025-03-21",
+     "kind": "Mutation",
+     "detail": "",
+     "id": "d2199a34-fe6f-4ec6-a4be-28b161e36db3"
+    },
+    {
+     "date": "2025-04-23",
+     "kind": "Vorläufige Konkursanzeige",
+     "detail": "",
+     "id": "debb6cd1-cb7c-4beb-a1ce-9d3bde134047"
+    },
+    {
+     "date": "2025-08-11",
+     "kind": "Einstellung des Konkursverfahrens",
+     "detail": "",
+     "id": "55bc45a5-760f-4818-8c08-92a0162013f4"
+    },
+    {
+     "date": "2025-08-15",
+     "kind": "Mutation",
+     "detail": "",
+     "id": "27d29ecf-a9b2-44a0-a9b8-edad5940fdfe"
+    },
+    {
+     "date": "2025-10-28",
+     "kind": "Löschung",
+     "detail": "",
+     "id": "55d04d94-4313-4b78-bc76-e531296683b7"
+    }
+   ]
+  },
+  {
+   "uid": "CHE-273.417.443",
+   "name": "Transport Accompagné C5 Sàrl",
+   "seat": "Genève",
+   "canton": "GE",
+   "form": "GmbH",
+   "sector": "Transport und Logistik",
+   "bankrupt": "2025-04-14",
+   "deleted": "2026-04-14",
+   "noAssets": false,
+   "early": {
+    "date": "2024-06-30",
+    "months": 9,
+    "p": 0.02142,
+    "rating": "D",
+    "label": "mittel",
+    "top": 0.1697,
+    "reasons": [
+     "Branche Transport und Logistik",
+     "Kapital CHF 20'000 (Mindestkapital GmbH)",
+     "Keine aktive Person mehr eingetragen (seit Datenbeginn)"
+    ],
+    "protective": "Ohne Revisionsstelle (Opting-out)"
+   },
+   "history": [
+    {
+     "date": "2023-03-31",
+     "months": 24,
+     "p": 0.00265,
+     "rating": "A"
+    },
+    {
+     "date": "2023-06-30",
+     "months": 21,
+     "p": 0.00396,
+     "rating": "A"
+    },
+    {
+     "date": "2023-09-30",
+     "months": 18,
+     "p": 0.0048,
+     "rating": "A"
+    },
+    {
+     "date": "2023-12-31",
+     "months": 15,
+     "p": 0.01196,
+     "rating": "C"
+    },
+    {
+     "date": "2024-03-31",
+     "months": 12,
+     "p": 0.01949,
+     "rating": "C"
+    },
+    {
+     "date": "2024-06-30",
+     "months": 9,
+     "p": 0.02142,
+     "rating": "D"
+    },
+    {
+     "date": "2024-09-30",
+     "months": 6,
+     "p": 0.02545,
+     "rating": "D"
+    },
+    {
+     "date": "2024-12-31",
+     "months": 3,
+     "p": 0.02752,
+     "rating": "D"
+    },
+    {
+     "date": "2025-03-31",
+     "months": 0,
+     "p": 0.02169,
+     "rating": "D"
+    }
+   ],
+   "events": [
+    {
+     "date": "2023-03-02",
+     "kind": "Neueintragung",
+     "detail": "",
+     "id": "88fc08d1-8eaa-497a-addd-614530bf4100"
+    },
+    {
+     "date": "2025-04-14",
+     "kind": "Vorläufige Konkursanzeige",
+     "detail": "",
+     "id": "0b4529f8-fe67-4cc8-83b9-e130476fd331"
+    },
+    {
+     "date": "2025-04-22",
+     "kind": "Mutation",
+     "detail": "",
+     "id": "eb30826e-5c7f-4062-970f-6fc9f02f6923"
+    },
+    {
+     "date": "2025-05-22",
+     "kind": "Konkurspublikation und Schuldenruf",
+     "detail": "",
+     "id": "fbc05cf0-323d-4286-b28d-a5cd101eba02"
+    },
+    {
+     "date": "2025-08-12",
+     "kind": "Kollokationsplan und Inventar",
+     "detail": "",
+     "id": "facd0e28-ea08-4df2-b6f3-75c0494d6d93"
+    },
+    {
+     "date": "2026-04-14",
+     "kind": "Löschung",
+     "detail": "",
+     "id": "972de6c4-79e9-4add-8e1b-9d525dca7a28"
+    },
+    {
+     "date": "2026-04-23",
+     "kind": "Schluss des Konkursverfahrens",
+     "detail": "",
+     "id": "af8c564c-dc85-44f4-80b1-c0b7ef9c9702"
+    }
+   ]
+  },
+  {
+   "uid": "CHE-146.624.335",
+   "name": "EURO UTILITAIRES SA, en liquidation",
+   "seat": "Genève",
+   "canton": "GE",
+   "form": "Aktiengesellschaft",
+   "sector": "Autogewerbe",
+   "bankrupt": "2025-04-08",
+   "deleted": "2025-07-22",
+   "noAssets": true,
+   "early": {
+    "date": "2024-06-30",
+    "months": 9,
+    "p": 0.01676,
+    "rating": "C",
+    "label": "eher tief",
+    "top": 0.2266,
+    "reasons": [
+     "Zweck ähnlich wie bei Firmen mit «import, export, importation»",
+     "Keine aktive Person mehr eingetragen (seit Datenbeginn)",
+     "Seit 4 Jahren im Handelsamtsblatt nachweisbar"
+    ],
+    "protective": "An derselben Adresse bisher kein Konkurs"
+   },
+   "history": [
+    {
+     "date": "2023-03-31",
+     "months": 24,
+     "p": 0.00835,
+     "rating": "B"
+    },
+    {
+     "date": "2023-06-30",
+     "months": 21,
+     "p": 0.01453,
+     "rating": "C"
+    },
+    {
+     "date": "2023-09-30",
+     "months": 18,
+     "p": 0.01454,
+     "rating": "C"
+    },
+    {
+     "date": "2023-12-31",
+     "months": 15,
+     "p": 0.01462,
+     "rating": "C"
+    },
+    {
+     "date": "2024-03-31",
+     "months": 12,
+     "p": 0.01634,
+     "rating": "C"
+    },
+    {
+     "date": "2024-06-30",
+     "months": 9,
+     "p": 0.01676,
+     "rating": "C"
+    },
+    {
+     "date": "2024-09-30",
+     "months": 6,
+     "p": 0.01724,
+     "rating": "C"
+    },
+    {
+     "date": "2024-12-31",
+     "months": 3,
+     "p": 0.01874,
+     "rating": "C"
+    },
+    {
+     "date": "2025-03-31",
+     "months": 0,
+     "p": 0.05983,
+     "rating": "E"
+    }
+   ],
+   "events": [
+    {
+     "date": "2025-03-07",
+     "kind": "Mutation",
+     "detail": "",
+     "id": "18a74be6-abe5-4d2b-ae39-d05d721fc4f6"
+    },
+    {
+     "date": "2025-04-08",
+     "kind": "Vorläufige Konkursanzeige",
+     "detail": "",
+     "id": "b9e4bc4b-5fde-4244-b259-3ee35d2d7116"
+    },
+    {
+     "date": "2025-05-21",
+     "kind": "Einstellung des Konkursverfahrens",
+     "detail": "",
+     "id": "a1475945-cf2d-4c9d-8f82-b9e583017058"
+    },
+    {
+     "date": "2025-05-28",
+     "kind": "Mutation",
+     "detail": "",
+     "id": "0cb1712f-a828-4677-828e-2a91e875b258"
+    },
+    {
+     "date": "2025-07-22",
+     "kind": "Löschung",
+     "detail": "",
+     "id": "e140ef7d-d575-4693-bd86-0565cf2313c8"
+    }
+   ]
+  },
+  {
+   "uid": "CHE-160.724.183",
+   "name": "Groupe Dépannage Sàrl",
+   "seat": "Vernier",
+   "canton": "GE",
+   "form": "GmbH",
+   "sector": "Bau und Handwerk",
+   "bankrupt": "2025-04-03",
+   "deleted": "2025-09-01",
+   "noAssets": true,
+   "early": {
+    "date": "2024-06-30",
+    "months": 9,
+    "p": 0.3084,
+    "rating": "G",
+    "label": "sehr hoch",
+    "top": 0.0024,
+    "reasons": [
+     "Keine eigene Geschäftsadresse",
+     "Kapital CHF 20'000 (Mindestkapital GmbH)",
+     "Branche Bau und Handwerk"
+    ],
+    "protective": "An derselben Adresse bisher kein Konkurs"
+   },
+   "history": [
+    {
+     "date": "2023-03-31",
+     "months": 24,
+     "p": 0.02315,
+     "rating": "D"
+    },
+    {
+     "date": "2023-06-30",
+     "months": 21,
+     "p": 0.0312,
+     "rating": "D"
+    },
+    {
+     "date": "2023-09-30",
+     "months": 18,
+     "p": 0.03482,
+     "rating": "D"
+    },
+    {
+     "date": "2023-12-31",
+     "months": 15,
+     "p": 0.31444,
+     "rating": "G"
+    },
+    {
+     "date": "2024-03-31",
+     "months": 12,
+     "p": 0.32608,
+     "rating": "G"
+    },
+    {
+     "date": "2024-06-30",
+     "months": 9,
+     "p": 0.3084,
+     "rating": "G"
+    },
+    {
+     "date": "2024-09-30",
+     "months": 6,
+     "p": 0.27139,
+     "rating": "G"
+    },
+    {
+     "date": "2024-12-31",
+     "months": 3,
+     "p": 0.23384,
+     "rating": "G"
+    }
+   ],
+   "events": [
+    {
+     "date": "2023-12-28",
+     "kind": "Mutation",
+     "detail": "",
+     "id": "2c6e6c22-52b9-4e1c-b4aa-7b38c8ca949d"
+    },
+    {
+     "date": "2025-03-10",
+     "kind": "Mutation",
+     "detail": "",
+     "id": "2294fc31-c85a-4577-a99e-79b1a50a862c"
+    },
+    {
+     "date": "2025-04-03",
+     "kind": "Vorläufige Konkursanzeige",
+     "detail": "",
+     "id": "80fd6e54-e58f-4df4-9e64-0e169b2645f0"
+    },
+    {
+     "date": "2025-05-08",
+     "kind": "Einstellung des Konkursverfahrens",
+     "detail": "",
+     "id": "a9a81bcf-9ff4-4023-b7d5-fddac7af027c"
+    },
+    {
+     "date": "2025-05-13",
+     "kind": "Mutation",
+     "detail": "",
+     "id": "b1f2f06e-68cf-491f-92c3-963a96070cbc"
+    },
+    {
+     "date": "2025-09-01",
+     "kind": "Löschung",
+     "detail": "",
+     "id": "9cf9a506-3e66-42fa-8a45-6882aae8c9b4"
+    }
+   ]
+  }
+ ]
+}
