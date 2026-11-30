@@ -25,7 +25,7 @@ api() { curl -fsSL "${AUTH[@]}" "$@"; }
 
 release_id() {
   local id
-  id=$(api "$API/releases/tags/$TAG" 2>/dev/null | python3 -c 'import json,sys; print(json.load(sys.stdin)["id"])' || true)
+  id=$(api "$API/releases/tags/$TAG" 2>/dev/null | python3 -c 'import json,sys; print(json.load(sys.stdin)["id"])' 2>/dev/null || true)
   if [ -z "$id" ]; then
     id=$(api -X POST "$API/releases" -d "{\"tag_name\":\"$TAG\",\"name\":\"Datenstand\",\"body\":\"Interner Datenstand für den Tageslauf. Nicht veröffentlichen.\"}" \
       | python3 -c 'import json,sys; print(json.load(sys.stdin)["id"])')
@@ -48,7 +48,7 @@ push() {
   (cd "$WORK" && sha256sum munggi-data-"$stamp".tar.zst.part-* > "manifest-$stamp.txt")
   for f in "$WORK"/munggi-data-"$stamp".tar.zst.part-* "$WORK/manifest-$stamp.txt"; do
     echo "== Lade $(basename "$f") ($(du -h "$f" | cut -f1))"
-    curl -fsS --retry 4 --retry-all-errors "${AUTH[@]}" -H "Content-Type: application/octet-stream" \
+    curl -fsS --retry 4 "${AUTH[@]}" -H "Content-Type: application/octet-stream" \
       --data-binary @"$f" "https://uploads.github.com/repos/$DATA_REPO/releases/$rid/assets?name=$(basename "$f")" >/dev/null
     rm -f "$f"
   done
@@ -71,7 +71,7 @@ pull() {
   stamp=${stamp%.txt}
   echo "== Datenstand $stamp"
   assets "$rid" | grep -E "^(munggi-data-$stamp|$manifest)" | while IFS=$'\t' read -r name _ url; do
-    curl -fsSL --retry 4 --retry-all-errors "${AUTH[@]}" -H "Accept: application/octet-stream" -o "$WORK/$name" "$url"
+    curl -fsSL --retry 4 "${AUTH[@]}" -H "Accept: application/octet-stream" -o "$WORK/$name" "$url"
   done
   (cd "$WORK" && sha256sum -c --quiet "$manifest")
   mkdir -p "$DIR"
