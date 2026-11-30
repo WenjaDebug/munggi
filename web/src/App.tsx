@@ -4,6 +4,7 @@ import { BarometerView } from "./Barometer";
 import { RATING_COLOR, classRange, data, day, int, pct, type Firm } from "./data";
 import { FirmaView } from "./Firma";
 import hero from "./hero.jpg";
+import { InfoView } from "./Info";
 import { MethodeView } from "./Methode";
 import { PortfolioView, type Position } from "./Portfolio";
 import { RueckblickView, retroData } from "./Rueckblick";
@@ -14,12 +15,13 @@ const ALL_TABS = [
   { key: "portfolio", label: "Portfolio", next: "Portfolio", about: "Mehrere Kunden auf einmal überwachen und den erwarteten Ausfall rechnen." },
   { key: "barometer", label: "Barometer", next: "Konkursbarometer", about: "Wo in der Schweiz das Konkursrisiko gerade hoch ist, nach Kanton und Branche." },
   { key: "rueckblick", label: "Rückblick", next: "Rückblick auf echte Konkurse", about: "Wie Munggi Firmen eingestuft hat, die danach tatsächlich in Konkurs gingen." },
-  { key: "methode", label: "Methode", next: "Methode und Güte", about: "Daten, Modell, Treffsicherheit und warum hier keine echten Firmen stehen." },
+  { key: "methode", label: "Methode", next: "Methode und Güte", about: "Daten, Modell und wie treffsicher Munggi ist." },
+  { key: "info", label: "Über Munggi", next: "Über Munggi", about: "Was Munggi ist, was hier echt ist und warum keine echten Firmen gezeigt werden." },
 ] as const;
 const TABS = ALL_TABS.filter((x) => x.key !== "rueckblick" || retroData);
 type Tab = (typeof ALL_TABS)[number]["key"];
 /** Anker innerhalb eines Bereichs: Hash -> Bereich */
-const ANCHORS: Record<string, Tab> = { "keine-namen": "methode" };
+const ANCHORS: Record<string, Tab> = { "keine-namen": "info" };
 
 function fromHash(): { tab: Tab; anchor?: string } {
   const h = decodeURIComponent(window.location.hash.slice(1));
@@ -164,11 +166,11 @@ export function App() {
             pendingAnchor.current = undefined;
             switchTo("firma");
           }}>
-            <Logo />
+            <Logo dark />
           </a>
           <div className="menu-links">
             {TABS.map((x) => (
-              <a key={x.key} href={`#${x.key}`} aria-current={active(x.key) ? "page" : undefined}>
+              <a key={x.key} href={`#${x.key}`} className={x.key === "info" ? "menu-info" : undefined} aria-current={active(x.key) ? "page" : undefined}>
                 {x.label}
               </a>
             ))}
@@ -240,6 +242,7 @@ export function App() {
             {view === "barometer" && <BarometerView />}
             {view === "rueckblick" && retroData && <RueckblickView retro={retroData} />}
             {view === "methode" && <MethodeView />}
+            {view === "info" && <InfoView />}
             <NextChapter current={view} />
           </div>
         </section>

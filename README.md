@@ -9,6 +9,12 @@ Wahrscheinlichkeit eines Konkurses in den nächsten 12 Monaten, ordnet sie einer
 Ratingklasse von **A** (sehr tiefes Risiko) bis **G** (sehr hohes Risiko) zu und sagt,
 **warum**.
 
+> **Website:** [wenjadebug.github.io/munggi](https://wenjadebug.github.io/munggi/). Munggi bewertet
+> täglich alle Schweizer Firmen, zeigt öffentlich aber bewusst keine einzelnen echten Firmen: Die
+> Firmensuche verwendet erfundene Beispielfirmen, echt sind nur Durchschnittswerte über grosse
+> Gruppen und der Rückblick auf gelöschte Konkursfirmen. Warum, steht unter
+> [Über Munggi](https://wenjadebug.github.io/munggi/#info).
+
 ## Ergebnisse auf einen Blick
 
 Zeitlich getrennter Test: trainiert mit Daten bis März 2024, geprüft an allen Firmen ab

@@ -1,7 +1,7 @@
 import { RATING_COLOR, data, int, pct, quarter } from "./data";
 import { DataTable, Figures, Mark, Section, useWidth, type Column } from "./ui";
 
-const REPO = "https://github.com/WenjaDebug/munggi";
+export const REPO = "https://github.com/WenjaDebug/munggi";
 type ClassRow = (typeof data.model.ratingTest)[number];
 
 /** Tatsächliche Konkursrate je Klasse als Säule, die Vorhersage als Querstrich. */
@@ -122,37 +122,13 @@ export function MethodeView() {
         </div>
       </div>
 
-      <div id="keine-namen">
-        <Section title="Warum hier keine echten Firmen stehen">
-          <p className="prose">
-            Munggi bewertet laufend alle rund 620'000 aktiven Firmen der Schweiz. Veröffentlicht wird davon
-            keine einzige Einzelbewertung, auch nicht für grosse Firmen. Eine Risikoklasse neben einem
-            Firmennamen kann Kunden, Lieferanten und Banken verunsichern, auch wenn sie nur eine statistische
-            Schätzung ist und die Firma am Ende gesund bleibt. Das wäre unfair gegenüber den vielen Firmen,
-            die trotz hoher Klasse nicht in Konkurs gehen.
-          </p>
-          <p className="prose">
-            Deshalb gilt für diese öffentliche Fassung: Die Firmen unter «Eine Firma prüfen» und im Portfolio
-            sind erfunden. Ihre Namen beginnen mit «Beispiel», ihre UID-Nummern (CHE-000…) werden nie
-            vergeben. Echt sind nur Durchschnittswerte über grosse Gruppen wie Kantone, Branchen und
-            Rechtsformen, und jede Gruppe umfasst mindestens 200 Firmen. Personen kommen nirgends vor. Intern
-            dienen sie nur in anonymisierter Form dazu, Firmen miteinander zu verknüpfen.
-          </p>
-          <p className="prose">
-            Die einzige Ausnahme ist der <a href="#rueckblick">Rückblick</a>. Er zeigt Firmen, deren Konkurs schon im
-            Amtsblatt stand und die inzwischen gelöscht sind, also rechtlich nicht mehr existieren. Wer seine eigene,
-            bestehende Firma sucht, findet sie hier nicht, und das ist so gewollt. Munggi ist eine
-            statistische Schätzung aus öffentlichen SHAB-Meldungen und keine Bonitätsauskunft.
-          </p>
-        </Section>
-      </div>
-
       <Section title="Grenzen">
         <p className="prose">
           Munggi sieht nur öffentliche Meldungen, keine Bilanzen und keine Zahlungserfahrungen. Eine hohe
           Klasse ist ein Hinweis zur Prüfung, kein Urteil. Personen werden nicht bewertet, Einzelunternehmen
           nicht einzeln ausgewiesen. Die Wahrscheinlichkeiten werden laufend auf die zuletzt vollständig
-          beobachtete Konkursrate geeicht.
+          beobachtete Konkursrate geeicht. Warum hier keine echten Firmen stehen, steht unter{" "}
+          <a href="#keine-namen">Über Munggi</a>.
         </p>
         <p className="links">
           <a href={REPO}>Code auf GitHub</a>

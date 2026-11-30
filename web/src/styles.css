@@ -420,21 +420,27 @@ h3 { font-size: 13px; line-height: 20px; font-weight: 600; }
 /* ---------- Festes Menü oben, Startseite mit Murmeltier, darunter die Seite ----------
    Das Menü ist immer sichtbar. Die Startseite zeigt den Kopf mit Murmeltier und darunter
    «Firma prüfen»; jeder andere Menüpunkt öffnet seine eigene Seite direkt unter dem Menü. */
-body { padding-top: 64px; }
-.menu { position: fixed; top: 0; left: 0; right: 0; z-index: 50; height: 64px; background: var(--spruce);
-  border-bottom: 1px solid rgba(169, 189, 180, 0.18); view-transition-name: menu; }
-.menu-in { display: flex; align-items: center; justify-content: space-between; gap: 32px; height: 100%; }
-.menu-logo { display: inline-flex; text-decoration: none; }
-.menu-logo .logo { font-size: 22px; }
-.menu-links { display: flex; gap: 6px; align-self: stretch; }
-.menu-links a { display: flex; align-items: center; padding: 0 14px; color: var(--mist); font-size: 15px; font-weight: 500;
-  text-decoration: none; border-bottom: 3px solid transparent; border-top: 3px solid transparent; }
-.menu-links a:hover { color: var(--paper); }
-.menu-links a[aria-current="page"] { color: var(--paper); border-bottom-color: var(--signal); }
-.menu a:focus-visible { outline-color: var(--paper); }
-.hero { min-height: calc(100svh - 64px - 90px); display: flex; align-items: center; }
+body { padding-top: 72px; }
+.menu { position: fixed; top: 0; left: 0; right: 0; z-index: 50; height: 72px; background: #fff;
+  border-bottom: 1px solid var(--line); box-shadow: 0 1px 0 rgba(14, 42, 35, 0.04); view-transition-name: menu; }
+.menu-in { display: flex; align-items: center; gap: 40px; height: 100%; }
+.menu-logo { display: inline-flex; text-decoration: none; flex: none; }
+.menu-logo .logo { font-size: 22px; gap: 10px; }
+.menu-logo .logo svg { width: 30px; height: 22px; }
+.menu-links { display: flex; align-items: center; gap: 4px; flex: 1; }
+.menu-links a { position: relative; display: flex; align-items: center; height: 40px; padding: 0 14px; border-radius: 6px;
+  color: var(--ink); font-size: 16px; font-weight: 600; text-decoration: none; white-space: nowrap; }
+.menu-links a:hover { background: var(--bg-2); }
+.menu-links a[aria-current="page"] { color: var(--spruce); }
+.menu-links a[aria-current="page"]::after { content: ""; position: absolute; left: 14px; right: 14px; bottom: -16px;
+  height: 3px; border-radius: 2px; background: var(--signal); }
+.menu-links a.menu-info { margin-left: auto; border: 1.5px solid var(--spruce); color: var(--spruce); }
+.menu-links a.menu-info:hover { background: var(--spruce); color: var(--paper); }
+.menu-links a.menu-info[aria-current="page"] { background: var(--spruce); color: var(--paper); }
+.menu-links a.menu-info[aria-current="page"]::after { display: none; }
+.hero { min-height: calc(100svh - 72px - 90px); display: flex; align-items: center; }
 .hero .wrap { width: 100%; padding-top: 56px; padding-bottom: 132px; }
-#firma { scroll-margin-top: 64px; }
+#firma { scroll-margin-top: 72px; }
 .chapter { view-transition-name: chapter; }
 .foot a { color: var(--paper); }
 
@@ -463,15 +469,35 @@ body { padding-top: 64px; }
   .next-arrow { transition: none; }
 }
 @media (max-width: 900px) {
-  body { padding-top: 104px; }
-  .menu { height: 104px; }
-  .menu-in { flex-direction: column; align-items: flex-start; justify-content: center; gap: 10px; }
-  .menu-links { align-self: auto; gap: 2px; overflow-x: auto; max-width: 100%; margin: 0 -10px; }
-  .menu-links a { padding: 6px 10px; white-space: nowrap; }
-  #firma { scroll-margin-top: 104px; }
+  body { padding-top: 112px; }
+  .menu { height: 112px; }
+  .menu-in { flex-direction: column; align-items: stretch; justify-content: center; gap: 10px; padding-top: 10px; padding-bottom: 8px; }
+  .menu-links { overflow-x: auto; margin: 0 -14px; padding: 0 14px 2px; }
+  .menu-links a { height: 36px; font-size: 15px; padding: 0 12px; }
+  .menu-links a[aria-current="page"]::after { bottom: 0; left: 12px; right: 12px; }
+  .menu-links a.menu-info { margin-left: 8px; }
+  #firma { scroll-margin-top: 112px; }
   .hero { min-height: 0; }
 }
 @media (max-width: 720px) {
   .next { margin-top: 48px; }
   .next-arrow { width: 36px; }
 }
+
+/* Über Munggi */
+.info-split { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; padding-top: 12px; }
+.info-split h3 { font: 600 16px/22px var(--sans); color: var(--spruce); margin-bottom: 8px; }
+.info-split ul { list-style: none; padding: 0; }
+.info-split li { padding: 8px 0; border-bottom: 1px solid var(--line-2); font-size: 15px; }
+.info-split .note { margin-top: 10px; }
+.info-steps { list-style: none; padding: 12px 0 0; margin: 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: 28px; }
+.info-steps li { display: flex; flex-direction: column; gap: 10px; }
+.info-steps .num { display: inline-flex; align-items: center; justify-content: center; width: 32px; height: 32px;
+  border-radius: 50%; background: var(--spruce); color: var(--paper); font-weight: 700; }
+.info-steps strong { font-size: 15px; }
+.info-steps p { margin-top: 4px; color: var(--ink-2); font-size: 14px; line-height: 21px; }
+@media (max-width: 900px) {
+  .info-split { grid-template-columns: 1fr; gap: 24px; }
+  .info-steps { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 560px) { .info-steps { grid-template-columns: 1fr; } }
