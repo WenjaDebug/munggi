@@ -23,11 +23,12 @@ const ANCHORS: Record<string, Tab> = { "keine-namen": "methode" };
 
 function fromHash(): { tab: Tab; anchor?: string } {
   const h = decodeURIComponent(window.location.hash.slice(1));
-  if (TABS.some((x) => x.key === h)) return { tab: h as Tab };
+  if (h !== "firma" && TABS.some((x) => x.key === h)) return { tab: h as Tab };
   if (ANCHORS[h]) return { tab: ANCHORS[h], anchor: h };
-  return { tab: "firma" };
+  return { tab: "firma", anchor: h === "firma" ? "firma" : undefined };
 }
 
+const menuH = () => (document.querySelector(".menu") as HTMLElement | null)?.offsetHeight ?? 64;
 const reduced = () => window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
 /** Am Ende jedes Bereichs: der nächste Bereich, damit man der Reihe nach weiterlesen kann. */
@@ -97,19 +98,19 @@ export function App() {
   const [positions, setPositions] = useState<Position[]>(SEED);
   const [lossOtherwise, setLossOtherwise] = useState(0.9);
   const [view, setView] = useState<Tab>(() => fromHash().tab);
-  const [stuck, setStuck] = useState(false);
-  const mast = useRef<HTMLElement>(null);
+  const [onFirma, setOnFirma] = useState(false);
   const pendingAnchor = useRef<string | undefined>(fromHash().anchor);
   const t = data.model.test;
   const home = view === "firma";
 
-  // Die schmale Leiste erscheint, sobald der Kopf aus dem Bild ist.
+  // Auf der Startseite: Menüpunkt «Firma prüfen» markieren, sobald man unter dem Kopf ist
   useEffect(() => {
-    const onScroll = () => setStuck(window.scrollY > (mast.current?.offsetHeight ?? 600) - 20);
+    if (!home) return;
+    const onScroll = () => setOnFirma((document.getElementById("firma")?.getBoundingClientRect().top ?? 1e9) < 200);
     onScroll();
     window.addEventListener("scroll", onScroll, { passive: true });
     return () => window.removeEventListener("scroll", onScroll);
-  }, [view]);
+  }, [home]);
 
   // Bereichswechsel über die Adresse (#portfolio usw.), damit Zurück und Links funktionieren.
   useEffect(() => {
@@ -128,94 +129,87 @@ export function App() {
     const a = pendingAnchor.current;
     pendingAnchor.current = undefined;
     const el = a ? document.getElementById(a) : null;
-    if (el) window.scrollTo({ top: el.getBoundingClientRect().top + window.scrollY - 72, behavior: "instant" });
-    else window.scrollTo({ top: 0, behavior: "instant" });
+    window.scrollTo({ top: el ? el.getBoundingClientRect().top + window.scrollY - menuH() : 0, behavior: "instant" });
   }, [view]);
 
   function switchTo(tab: Tab) {
     if (tab === view) {
       const a = pendingAnchor.current;
-      if (a) document.getElementById(a)?.scrollIntoView({ behavior: reduced() ? "instant" : "smooth" });
       pendingAnchor.current = undefined;
+      const el = a ? document.getElementById(a) : null;
+      const top = el ? el.getBoundingClientRect().top + window.scrollY - menuH() : 0;
+      window.scrollTo({ top, behavior: reduced() ? "instant" : "smooth" });
       return;
     }
-    const order = (k: Tab) => TABS.findIndex((x) => x.key === k);
-    document.documentElement.dataset.dir = order(tab) > order(view) ? "fwd" : "back";
     const doc = document as Document & { startViewTransition?: (cb: () => void) => unknown };
     if (doc.startViewTransition && !reduced()) doc.startViewTransition(() => flushSync(() => setView(tab)));
     else setView(tab);
   }
 
-  const go = (tab: Tab) => {
-    if (window.location.hash !== `#${tab}`) window.location.hash = tab;
-    else switchTo(tab);
-  };
   const open = (f: Firm) => {
     setFirm(f);
-    go("firma");
+    if (window.location.hash !== "#firma") window.location.hash = "firma";
+    else switchTo("firma");
   };
 
-  const links = (cls?: string) =>
-    TABS.map((x) => (
-      <a key={x.key} href={`#${x.key}`} className={cls} aria-current={view === x.key ? "page" : undefined}>
-        {x.label}
-      </a>
-    ));
+  const active = (k: Tab) => (k === "firma" ? home && onFirma : view === k);
 
   return (
     <>
-      <nav className={stuck ? "topbar on" : "topbar"} aria-label="Bereiche">
-        <div className="wrap bar-in">
-          <a href="#firma" className="bar-logo" aria-label="Munggi, zum Anfang">
-            <Logo dark />
+      <nav className="menu" aria-label="Bereiche">
+        <div className="wrap menu-in">
+          <a href="#" className="menu-logo" aria-label="Munggi, Startseite" onClick={(e) => {
+            e.preventDefault();
+            history.pushState(null, "", window.location.pathname);
+            pendingAnchor.current = undefined;
+            switchTo("firma");
+          }}>
+            <Logo />
           </a>
-          <div className="bar-links">{links()}</div>
+          <div className="menu-links">
+            {TABS.map((x) => (
+              <a key={x.key} href={`#${x.key}`} aria-current={active(x.key) ? "page" : undefined}>
+                {x.label}
+              </a>
+            ))}
+          </div>
         </div>
       </nav>
 
-      <header ref={mast} className={home ? "hero" : "hero compact"}>
-        <div className="hero-img" style={{ backgroundImage: `url(${hero})` }} />
-        <div className="wrap">
-          <div className="hero-nav">
-            <a href="#firma" className="hero-logo" aria-label="Munggi, zum Anfang">
-              <Logo />
-            </a>
-            <nav aria-label="Bereiche">{links()}</nav>
-          </div>
-          {home && (
-            <div className="hero-body">
-              <h1>Munggi pfeift, bevor der Konkurs im Amtsblatt steht.</h1>
-              <p className="lead">
-                Jeden Morgen liest Munggi die neuen Meldungen im Schweizerischen Handelsamtsblatt und schätzt
-                für jede Firma, wie wahrscheinlich ein Konkurs in den nächsten zwölf Monaten ist. Mit Klasse von
-                A bis G und den Gründen dafür.
-              </p>
-              <dl className="hero-stats">
-                <div>
-                  <dt>{int(data.firms)}</dt>
-                  <dd>Firmen täglich neu bewertet</dd>
-                </div>
-                <div>
-                  <dt>{pct(t.recall_top10, 0)}</dt>
-                  <dd>der Konkurse stehen im riskantesten Zehntel</dd>
-                </div>
-                <div>
-                  <dt className="signal">{t.lift_top1.toFixed(0)}×</dt>
-                  <dd>mehr Konkurse im obersten Prozent als im Durchschnitt</dd>
-                </div>
-              </dl>
-            </div>
-          )}
-        </div>
-      </header>
-
       <main className="chapter" key={view}>
         {home && (
-          <div className="wrap">
-            <Scale />
-          </div>
+          <>
+            <header className="hero">
+              <div className="hero-img" style={{ backgroundImage: `url(${hero})` }} />
+              <div className="wrap">
+                <h1>Munggi pfeift, bevor der Konkurs im Amtsblatt steht.</h1>
+                <p className="lead">
+                  Jeden Morgen liest Munggi die neuen Meldungen im Schweizerischen Handelsamtsblatt und schätzt
+                  für jede Firma, wie wahrscheinlich ein Konkurs in den nächsten zwölf Monaten ist. Mit Klasse von
+                  A bis G und den Gründen dafür.
+                </p>
+                <dl className="hero-stats">
+                  <div>
+                    <dt>{int(data.firms)}</dt>
+                    <dd>Firmen täglich neu bewertet</dd>
+                  </div>
+                  <div>
+                    <dt>{pct(t.recall_top10, 0)}</dt>
+                    <dd>der Konkurse stehen im riskantesten Zehntel</dd>
+                  </div>
+                  <div>
+                    <dt className="signal">{t.lift_top1.toFixed(0)}×</dt>
+                    <dd>mehr Konkurse im obersten Prozent als im Durchschnitt</dd>
+                  </div>
+                </dl>
+              </div>
+            </header>
+            <div className="wrap">
+              <Scale />
+            </div>
+          </>
         )}
-        <section id={`bereich-${view}`} className="part">
+        <section id={home ? "firma" : `bereich-${view}`} className="part">
           <div className="wrap">
             {view === "firma" && (
               <>
