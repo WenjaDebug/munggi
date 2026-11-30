@@ -50,7 +50,7 @@ export function InfoView() {
       <div id="keine-namen">
         <Section title="Warum hier keine echten Firmen stehen">
           <p className="prose">
-            Munggi bewertet täglich alle rund {int(data.firms)} aktiven Firmen der Schweiz. In dieser öffentlichen
+            Munggi bewertet täglich alle {int(data.firms)} aktiven Firmen der Schweiz. In dieser öffentlichen
             Fassung wird davon aktuell keine einzige Einzelbewertung gezeigt, auch nicht für grosse Firmen. Eine Risikoklasse neben einem Firmennamen
             kann Kunden, Lieferanten und Banken verunsichern, auch wenn sie nur eine statistische Schätzung ist und
             die Firma am Ende gesund bleibt. Das wäre unfair gegenüber den vielen Firmen, die trotz hoher Klasse nicht

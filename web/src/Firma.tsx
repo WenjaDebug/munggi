@@ -22,12 +22,12 @@ const CATEGORIES: [string, string[]][] = [
   ["Betreibungen", ["konkursandrohung", "zahlungsbefehl", "betreibung", "pfändung"]],
   ["Umfeld", ["verbundene firma", "waren schon bei", "derselben adresse"]],
   ["Revision", ["revisionsstelle", "revision"]],
-  ["Organe", ["verwaltungsrat", "geschäftsführ", "zeichnungsberecht", "organ"]],
+  ["Leitung", ["verwaltungsrat", "geschäftsführ", "zeichnungsberecht", "organ", "personen"]],
   ["Sitz", ["sitzverlegung", "sitz", "adresse"]],
   ["Kapital", ["kapital", "liberier", "einbezahlt"]],
   ["Alter", ["jahr", "gegründet", "eingetragen", "nachweisbar"]],
 ];
-const category = (t: string) => CATEGORIES.find(([, w]) => w.some((k) => t.toLowerCase().includes(k)))?.[0] ?? "Merkmal";
+const category = (t: string) => CATEGORIES.find(([, w]) => w.some((k) => t.toLowerCase().includes(k)))?.[0] ?? "Weiteres";
 
 /** Verlauf des 12-Monats-Risikos auf logarithmischer Achse; die Klassengrenzen sind Hilfslinien. */
 function HistoryChart({ firm }: { firm: Firm }) {
@@ -90,7 +90,7 @@ function HistoryChart({ firm }: { firm: Firm }) {
         ))}
         <text
           x={Math.min(x(shown), W - m.r - 4)}
-          y={y(pts[shown].p) - 12}
+          y={Math.min(...pts.slice(Math.max(0, shown - 2), shown + 2).map((q) => y(q.p))) - 12}
           className="value"
           textAnchor={shown > pts.length - 3 ? "end" : "middle"}
         >

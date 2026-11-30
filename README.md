@@ -1,6 +1,10 @@
 # Munggi
 
-**Early warning for Swiss company insolvencies.**
+**Early warning for Swiss company insolvencies.** Ein Machine-Learning-Projekt auf öffentlichen
+Daten, vom Rohdaten-Download bis zur laufenden Website.
+
+[![CI](https://github.com/WenjaDebug/munggi/actions/workflows/ci.yml/badge.svg)](https://github.com/WenjaDebug/munggi/actions/workflows/ci.yml)
+[Website](https://wenjadebug.github.io/munggi/) · [Model Card](docs/MODEL_CARD.md) · [Auswertungsbericht](https://github.com/WenjaDebug/munggi/blob/results/reports/REPORT.md)
 
 Murmeltiere (schweizerdeutsch *Munggi*) halten Wache und pfeifen, bevor die Gefahr da ist.
 Munggi tut dasselbe für Debitoren und Kreditportfolios: Es liest jede Meldung im
@@ -9,11 +13,35 @@ Wahrscheinlichkeit eines Konkurses in den nächsten 12 Monaten, ordnet sie einer
 Ratingklasse von **A** (sehr tiefes Risiko) bis **G** (sehr hohes Risiko) zu und sagt,
 **warum**.
 
-> **Website:** [wenjadebug.github.io/munggi](https://wenjadebug.github.io/munggi/). Munggi bewertet
-> täglich alle Schweizer Firmen, zeigt öffentlich aber bewusst keine einzelnen echten Firmen: Die
-> Firmensuche verwendet erfundene Beispielfirmen, echt sind nur Durchschnittswerte über grosse
-> Gruppen und der Rückblick auf gelöschte Konkursfirmen. Warum, steht unter
-> [Über Munggi](https://wenjadebug.github.io/munggi/#info).
+<p align="center">
+  <a href="https://wenjadebug.github.io/munggi/"><img src="docs/img/website.png" width="88%" alt="Startseite von Munggi"></a>
+</p>
+
+> **Hinweis zur Website:** Munggi bewertet alle Schweizer Firmen, zeigt öffentlich aber bewusst
+> keine einzelnen echten Firmen. Die Firmensuche verwendet erfundene Beispielfirmen. Echt sind die
+> Durchschnittswerte über grosse Gruppen und der Rückblick auf gelöschte Konkursfirmen. Warum,
+> steht unter [Über Munggi](https://wenjadebug.github.io/munggi/#info).
+
+## Der Ansatz in Kürze
+
+Munggi ist ein überwachtes Lernproblem auf Zeitreihen von Firmen:
+
+* **Fragestellung:** Geht eine Firma in den nächsten 12 Monaten in Konkurs, ja oder nein? Das ist
+  eine binäre Klassifikation mit seltenen Treffern (rund 2 % der Firmen pro Jahr).
+* **Daten:** 2,5 Millionen amtliche Meldungen aus dem Handelsamtsblatt, zu einem Panel
+  «Firma × Quartal» mit 11 Millionen Zeilen verdichtet. Die Zielgrösse entsteht aus denselben
+  Meldungen, also ohne Handarbeit.
+* **Merkmale:** über 90 Grössen aus Ereignissen, Meldungstexten in drei Sprachen, einem
+  anonymen Personen-Netzwerk, Adressen, Betreibungen und einer Texteinbettung des Firmenzwecks.
+* **Modell:** Gradient Boosting (LightGBM), verglichen mit einer logistischen Regression als
+  Baseline. Eigene Modelle für 3, 6 und 12 Monate und für Konkurse ohne Aktiven.
+* **Ehrliche Prüfung:** Training und Test sind zeitlich getrennt, mit einem Jahr Abstand, damit
+  kein Wissen aus der Zukunft einfliesst. Dazu ein zweiter Zeitraum als Gegenprobe, eine Ablation
+  je Merkmalsgruppe und ein Rückblick auf 1'169 echte Konkurse.
+* **Vom Wert zur Entscheidung:** kalibrierte Wahrscheinlichkeiten, feste Ratingklassen A bis G,
+  Begründungen aus SHAP-Beiträgen in ganzen Sätzen und eine Nutzenrechnung in Franken.
+* **Betrieb:** fortsetzbarer Download, Tests und Linting in CI, täglicher Lauf und Website über
+  GitHub Actions, dazu eine automatische Sperre, die jede Veröffentlichung echter Firmen verhindert.
 
 ## Ergebnisse auf einen Blick
 
@@ -39,7 +67,7 @@ März 2025, deren 12-Monats-Fenster vollständig beobachtet ist.
 | vorhergesagt (vor Kalibrierung) | 0.3 % | 0.7 % | 1.4 % | 2.8 % | 5.5 % | 10.8 % | 29.5 % |
 | tatsächlich | 0.4 % | 1.2 % | 2.2 % | 4.0 % | 7.4 % | 13.3 % | 31.7 % |
 
-**Wirtschaftlich:** Prüft ein Portfolio von 10'000 Geschäftskunden mit je CHF 10'000 Forderung die riskantesten 5 %, erkennt es 70 statt 11 Konkurse; Nettonutzen nach Prüfkosten rund CHF 288'402 pro Jahr (Annahmen im Bericht).
+**Wirtschaftlich:** Prüft ein Portfolio von 10'000 Geschäftskunden mit je CHF 10'000 Forderung die riskantesten 5 %, erkennt es 70 statt 11 Konkurse; Nettonutzen nach Prüfkosten rund CHF 288'000 pro Jahr (Annahmen im Bericht).
 <!-- RESULTS:END -->
 
 **Rückblick an echten Fällen:** Von 1'169 AG, GmbH und Genossenschaften, die seit April 2025 in
@@ -62,8 +90,8 @@ bei jedem Lauf neu erzeugt wird. Methode, Daten und Grenzen beschreibt die
 ## Was Munggi ausgibt
 
 <p align="center">
-  <img src="docs/img/app.png" width="88%" alt="Munggi-App: Firma prüfen mit Klasse, Risiko in 3, 6 und 12 Monaten, Begründungen und Verlauf">
-  <br><sub>Die App im Vorführmodus mit erfundenen Beispielfirmen.</sub>
+  <img src="docs/img/app.png" width="88%" alt="Firma prüfen mit Klasse, Risiko in 3, 6 und 12 Monaten, Begründungen und Verlauf">
+  <br><sub>Risikoauskunft für eine erfundene Beispielfirma.</sub>
 </p>
 
 Für jede Firma:
@@ -77,16 +105,20 @@ Für jede Firma:
 * die Wahrscheinlichkeit, dass ein Konkurs **ohne Aktiven** endet, und daraus für ein ganzes
   Portfolio den **erwarteten Verlust in Franken**.
 
-Die App (`streamlit run src/munggi/app/streamlit_app.py`) hat drei Bereiche: **Firma prüfen**
-(Suche nach Name oder UID), **Watchlist** (Kunden- oder Lieferantenliste mit offenen Forderungen einfügen
-oder als CSV hochladen, Alarm bei Verschlechterung, erwarteter Verlust) und **Überblick** (Verteilung der Klassen, Risiko je
-Kanton, riskanteste aktive Firmen). Jeden Morgen um 05:30 lädt Munggi die neuen
-SHAB-Meldungen, bewertet alle Firmen neu und meldet Klassenwechsel; sonntags wird das Modell
-mit der kompletten Auswertung neu trainiert.
+Es gibt zwei Oberflächen:
 
-**Öffentliche Fassung:** Mit `MUNGGI_PUBLIC=1` zeigt die App das Konkursbarometer mit den
-echten Durchschnittswerten aus `public/`, das Produkt an erfundenen Beispielfirmen und die Güte
-des Modells. Echte Firmenbewertungen erscheinen dort nie.
+* **Website** (`web/`, React und TypeScript): die öffentliche Fassung auf GitHub Pages mit
+  Firma prüfen, Portfolio, Konkursbarometer, Rückblick und Methode. Sie zeigt nur erfundene
+  Beispielfirmen und echte Durchschnittswerte aus `public/`.
+* **Interne App** (`streamlit run src/munggi/app/streamlit_app.py`): für den Einsatz mit den
+  eigenen Daten. **Firma prüfen** (Suche nach Name oder UID), **Watchlist** (Kunden- oder
+  Lieferantenliste mit offenen Forderungen einfügen oder als CSV hochladen, Alarm bei
+  Verschlechterung, erwarteter Verlust) und **Überblick** (Verteilung der Klassen, Risiko je
+  Kanton, riskanteste aktive Firmen). Ohne Daten startet sie im Vorführmodus.
+
+Ein täglicher Lauf (`.github/workflows/daily.yml`) lädt die neuen SHAB-Meldungen, bewertet alle
+Firmen mit dem gespeicherten Modell neu und aktualisiert die Durchschnittswerte der Website.
+Neu trainiert wird bei Bedarf mit `munggi train --full`, samt kompletter Auswertung.
 
 Die Ratingklassen haben feste Schwellen, damit eine Klasse immer dasselbe bedeutet:
 
@@ -115,8 +147,9 @@ SHAB-API ─► Download ─► XML → Parquet ─► Firmen × Quartal ─► 
  HR KK SB    ingest/       parse/           features/          models/
 ```
 
-1. **Daten:** alle Handelsregister-Mutationen seit 2023 (813'000), Konkurspublikationen seit
-   2021 (220'000) und Betreibungen seit Ende 2023 (23'000), öffentlich und ohne Schlüssel.
+1. **Daten:** alle Handelsregister-Meldungen seit 2019 (2,25 Millionen), Konkurspublikationen
+   (220'000, vollständig ab Ende 2021) und Betreibungen seit Ende 2023 (23'000), öffentlich und
+   ohne Schlüssel. Das Training beginnt deshalb mit dem dritten Quartal 2021.
 2. **Zeitachse je Firma:** Für jedes Quartalsende entsteht aus allem, was bis dahin
    veröffentlicht war, ein Merkmalsvektor. Zielgrösse ist ein Konkurs in den folgenden
    365 Tagen.
@@ -186,14 +219,20 @@ src/munggi/
 │   ├── notify.py       E-Mail-Alarm für die Watchlist
 │   └── report.py       Backtest, Ablation, Nutzen, Barometer, REPORT.md
 └── app/                Streamlit-App: Firma prüfen, Watchlist, Überblick, Firmenbericht als PDF
+
+web/                    öffentliche Website (Vite, React, TypeScript)
+public/                 veröffentlichte Durchschnittswerte und Rückblick (keine Firmenlisten)
+scripts/                Läufe, Export für die Website, check_public.py (Sperre für echte Firmen)
+tests/                  Tests inkl. Ende-zu-Ende gegen eine simulierte API
+.github/workflows/      CI, täglicher Lauf, Veröffentlichung der Website
 ```
 
 ## Schnellstart
 
 ```bash
 pip install -e ".[dev]"
-munggi listing --since 2023-01-01    # Katalog aller Meldungen
-munggi select --rubric KK --since 2021-01-01
+munggi listing --since 2019-01-01    # Katalog aller Meldungen
+munggi select --rubric HR --rubric KK --rubric SB --since 2019-01-01
 munggi details                       # Volltexte (fortsetzbar)
 munggi parse                         # → Parquet
 munggi embed                         # Zweckbeschreibungen einbetten (Textmodell)
@@ -209,6 +248,16 @@ Für den grossen Erst-Download und lange Läufe siehe [`scripts/runpod.md`](scri
 ## Entwicklung
 
 ```bash
-pytest          # Tests inkl. Ende-zu-Ende gegen eine simulierte API
+pytest                              # Tests inkl. Ende-zu-Ende gegen eine simulierte API
 ruff check .
+python scripts/check_public.py      # Sperre: keine echte Firma in den öffentlichen Daten
+
+python scripts/export_web.py        # Daten für die Website
+cd web && npm ci && npm run dev     # Website lokal
 ```
+
+## Lizenz und Quellen
+
+Code unter der [MIT-Lizenz](LICENSE). Daten: Schweizerisches Handelsamtsblatt (SHAB), öffentlich
+zugänglich. Munggi ist ein privates Projekt und steht in keiner Verbindung zum SHAB oder zu
+einer Behörde. Das Bild des Murmeltiers ist mit KI erzeugt.

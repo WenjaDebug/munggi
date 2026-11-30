@@ -12,12 +12,9 @@ Ein **CPU-Pod** reicht (kein GPU nötig, kostet nur Rappen pro Stunde).
 
 ## 2. Einrichten (einmal)
 
-Solange das Repo privat ist, braucht der Clone einen GitHub-Token
-(Fine-grained, nur dieses Repo, *Contents: Read-only*):
-
 ```bash
 cd /workspace
-git clone https://<TOKEN>@github.com/WenjaDebug/munggi.git && cd munggi
+git clone https://github.com/WenjaDebug/munggi.git && cd munggi
 bash scripts/runpod_setup.sh
 ```
 

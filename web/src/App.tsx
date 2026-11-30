@@ -5,7 +5,7 @@ import { RATING_COLOR, classRange, data, day, int, pct, type Firm } from "./data
 import { FirmaView } from "./Firma";
 import hero from "./hero.jpg";
 import { InfoView } from "./Info";
-import { MethodeView } from "./Methode";
+import { MethodeView, REPO } from "./Methode";
 import { PortfolioView, type Position } from "./Portfolio";
 import { RueckblickView, retroData } from "./Rueckblick";
 import { Logo } from "./ui";
@@ -169,12 +169,15 @@ export function App() {
             <Logo dark />
           </a>
           <div className="menu-links">
-            {TABS.map((x) => (
-              <a key={x.key} href={`#${x.key}`} className={x.key === "info" ? "menu-info" : undefined} aria-current={active(x.key) ? "page" : undefined}>
+            {TABS.filter((x) => x.key !== "info").map((x) => (
+              <a key={x.key} href={`#${x.key}`} aria-current={active(x.key) ? "page" : undefined}>
                 {x.label}
               </a>
             ))}
           </div>
+          <a href="#info" className="menu-info" aria-current={view === "info" ? "page" : undefined}>
+            Über Munggi
+          </a>
         </div>
       </nav>
 
@@ -254,10 +257,15 @@ export function App() {
 
       <footer className="foot">
         <div className="wrap foot-in">
-          <span>Munggi, Frühwarnung für Firmenkonkurse in der Schweiz. Stand {day(data.asOf)}.</span>
           <span>
-            Daten: Schweizerisches Handelsamtsblatt. Statistische Schätzung, keine Bonitätsauskunft. Einzelne
-            Firmen in dieser öffentlichen Fassung sind erfunden (<a href="#keine-namen">warum</a>).
+            Munggi, Frühwarnung für Firmenkonkurse in der Schweiz. Datenstand {day(data.asOf)}.
+            <br />
+            Statistische Schätzung aus Meldungen des Schweizerischen Handelsamtsblatts, keine Bonitätsauskunft.
+          </span>
+          <span className="foot-links">
+            <a href="#info">Über Munggi</a>
+            <a href="#keine-namen">Warum keine echten Firmen</a>
+            <a href={REPO}>Code auf GitHub</a>
           </span>
         </div>
       </footer>

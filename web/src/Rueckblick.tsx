@@ -227,6 +227,7 @@ export function RueckblickView({ retro }: { retro: Retro }) {
       {s.byLead && (
         <Section title="Wie früh Munggi warnt" aside={s.auc ? `ROC-AUC über alle Fälle ${s.auc.toFixed(2)}, Zufall 0.50` : undefined}>
           <DataTable
+            wide
             columns={leadCols(Math.max(...s.byLead.map((l) => l.top25)))}
             rows={[...s.byLead].reverse()}
             rowKey={(l) => `${l.from}`}
@@ -256,7 +257,7 @@ export function RueckblickView({ retro }: { retro: Retro }) {
       </Section>
 
       <Section title="Zufällige Auswahl von Fällen" aside="anklicken für die Akte">
-        <DataTable columns={cols} rows={retro.firms} rowKey={(f) => f.uid} onRow={(f) => setSel(f.uid)} selected={firm?.uid} />
+        <DataTable wide columns={cols} rows={retro.firms} rowKey={(f) => f.uid} onRow={(f) => setSel(f.uid)} selected={firm?.uid} />
         <p className="note">
           {retro.firms.length} zufällig gezogene Fälle, Treffer und verpasste Fälle im echten Verhältnis. Firmen, deren Name
           einen Personennamen oder Initialen enthält, sind ausgelassen. Alle Angaben stammen aus öffentlichen Meldungen im

@@ -44,6 +44,12 @@ function CalibrationChart() {
   );
 }
 
+/** Verlust an ROC-AUC, wenn die Gruppe fehlt. Unter einem halben Tausendstel gilt als kein Unterschied. */
+function Diff({ d }: { d: number }) {
+  if (Math.abs(d) < 0.0005) return <span className="num muted">0.000</span>;
+  return <span className={d < 0 ? "num neg" : "num muted"}>{d < 0 ? "−" : "+"}{Math.abs(d).toFixed(3)}</span>;
+}
+
 export function MethodeView() {
   const t = data.model.test;
   const bt = data.model.backtest;
@@ -74,15 +80,29 @@ export function MethodeView() {
           { label: "Trefferquote im riskantesten Prozent", value: pct(t.precision_top1, 0), note: `${t.lift_top1.toFixed(0)}-mal die Basisrate` },
           { label: "ROC-AUC", value: t.roc_auc.toFixed(3), note: `Gini ${data.model.gini.toFixed(2)}` },
           { label: "PR-AUC", value: t.pr_auc.toFixed(3), note: `Basisrate ${pct(t.base_rate)}` },
-          { label: "Rückblick ein Jahr früher", value: Number(bt.roc_auc).toFixed(3), note: "ROC-AUC im Test 2024" },
+          { label: "Gegenprobe ein Jahr früher", value: Number(bt.roc_auc).toFixed(3), note: "ROC-AUC im Test ab 2024" },
         ]}
       />
 
       <div className="split">
+        <div>
         <Section title="Konkursrate je Ratingklasse" aside="Test ab 2025">
           <CalibrationChart />
-          <DataTable columns={classCols} rows={data.model.ratingTest} rowKey={(r) => r.rating} />
+          <DataTable wide columns={classCols} rows={data.model.ratingTest} rowKey={(r) => r.rating} />
         </Section>
+          <Section title="Stabilität über die Testquartale">
+            <DataTable
+              columns={[
+                { key: "q", label: "Quartal", cell: (q) => quarter(q.snapshot) },
+                { key: "n", label: "Firmen", align: "right", cell: (q) => <span className="num">{int(q.n)}</span> },
+                { key: "auc", label: "ROC-AUC", align: "right", cell: (q) => <span className="num">{q.roc_auc.toFixed(3)}</span> },
+                { key: "pr", label: "PR-AUC", align: "right", cell: (q) => <span className="num">{q.pr_auc.toFixed(3)}</span> },
+              ]}
+              rows={data.model.quarters}
+              rowKey={(q) => q.snapshot}
+            />
+          </Section>
+        </div>
         <div>
           <Section title="Vorhersagehorizont">
             <DataTable
@@ -96,24 +116,12 @@ export function MethodeView() {
               rowKey={(h) => String(h.months)}
             />
           </Section>
-          <Section title="Stabilität über die Testquartale">
-            <DataTable
-              columns={[
-                { key: "q", label: "Quartal", cell: (q) => quarter(q.snapshot) },
-                { key: "n", label: "Firmen", align: "right", cell: (q) => <span className="num">{int(q.n)}</span> },
-                { key: "auc", label: "ROC-AUC", align: "right", cell: (q) => <span className="num">{q.roc_auc.toFixed(3)}</span> },
-                { key: "pr", label: "PR-AUC", align: "right", cell: (q) => <span className="num">{q.pr_auc.toFixed(3)}</span> },
-              ]}
-              rows={data.model.quarters}
-              rowKey={(q) => q.snapshot}
-            />
-          </Section>
-          <Section title="Was die Merkmalsgruppen beitragen" aside="ROC-AUC ohne die Gruppe">
+          <Section title="Was die Merkmalsgruppen beitragen" aside="ROC-AUC, wenn die Gruppe fehlt">
             <DataTable
               columns={[
                 { key: "w", label: "Ohne", cell: (a) => a.without },
                 { key: "auc", label: "ROC-AUC", align: "right", cell: (a) => <span className="num">{a.roc_auc.toFixed(3)}</span> },
-                { key: "d", label: "Differenz", align: "right", cell: (a) => <span className="num neg">{(a.roc_auc - t.roc_auc).toFixed(3).replace("-", "−")}</span> },
+                { key: "d", label: "Differenz", align: "right", cell: (a) => <Diff d={a.roc_auc - t.roc_auc} /> },
               ]}
               rows={[...data.model.ablation].sort((a, b) => a.roc_auc - b.roc_auc)}
               rowKey={(a) => a.without}

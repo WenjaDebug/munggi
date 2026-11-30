@@ -156,7 +156,7 @@ export function PortfolioView({
       />
 
       {rows.length ? (
-        <DataTable columns={columns} rows={rows} rowKey={(r) => r.uid} initialSort={{ key: "loss", desc: true }} caption="Portfolio" />
+        <DataTable wide columns={columns} rows={rows} rowKey={(r) => r.uid} initialSort={{ key: "loss", desc: true }} caption="Portfolio" />
       ) : (
         <p className="empty">
           Das Portfolio ist leer. Über «Firma hinzufügen» lassen sich Beispielfirmen eintragen.

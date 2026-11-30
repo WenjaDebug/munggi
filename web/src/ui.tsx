@@ -56,6 +56,7 @@ export function DataTable<T>({
   onRow,
   selected,
   caption,
+  wide,
 }: {
   columns: Column<T>[];
   rows: T[];
@@ -64,6 +65,8 @@ export function DataTable<T>({
   onRow?: (row: T) => void;
   selected?: string;
   caption?: string;
+  /** Viele Spalten: auf schmalen Bildschirmen seitlich scrollen statt quetschen */
+  wide?: boolean;
 }) {
   const [sort, setSort] = useState(initialSort);
   const sorted = useMemo(() => {
@@ -79,7 +82,7 @@ export function DataTable<T>({
   }, [rows, columns, sort]);
   return (
     <div className="table-wrap">
-      <table className="table">
+      <table className={wide ? "table table-wide" : "table"}>
         {caption && <caption className="sr">{caption}</caption>}
         <thead>
           <tr>
@@ -270,7 +273,7 @@ export function useWidth<E extends HTMLElement>(initial: number) {
   useEffect(() => {
     const el = ref.current;
     if (!el) return;
-    const ro = new ResizeObserver(([e]) => setWidth(Math.round(e.contentRect.width)));
+    const ro = new ResizeObserver(([e]) => setWidth(Math.max(240, Math.round(e.contentRect.width))));
     ro.observe(el);
     return () => ro.disconnect();
   }, []);

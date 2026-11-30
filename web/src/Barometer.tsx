@@ -59,6 +59,7 @@ export function BarometerView() {
       <div className="split">
         <Section title="Risiko je Kanton" aside="Spaltenkopf anklicken, um zu sortieren">
           <DataTable
+            wide
             columns={cantonCols}
             rows={data.cantons}
             rowKey={(c) => c.code}

@@ -224,7 +224,7 @@ def sentence(feature: str, value, label: str | None = None) -> str:
     if feature == "share_persons_bankrupt":
         if v <= 0:
             return "Keine Person der Firma war bei einem früheren Firmenkonkurs dabei"
-        return f"{v:.0%} der Personen waren schon bei einer Firma, die in Konkurs ging"
+        return f"{v * 100:.0f} % der Personen waren schon bei einer Firma, die in Konkurs ging"
     if feature == "persons_bankrupt":
         if n == 0:
             return "Keine Person mit früherem Firmenkonkurs"
@@ -261,7 +261,7 @@ def sentence(feature: str, value, label: str | None = None) -> str:
     if feature in ("aud_rate", "co_rate", "aud_bankrupt", "co_bankrupt", "aud_firms", "co_firms"):
         who = "der Revisionsstelle" if feature.startswith("aud") else "des Domizilgebers"
         if feature.endswith("_rate"):
-            return f"{v:.0%} der Kunden {who} gingen in Konkurs"
+            return f"{v * 100:.0f} % der Kunden {who} gingen in Konkurs"
         if feature.endswith("_bankrupt"):
             return f"{_count(n, 'Kunde', 'Kunden')} {who} in Konkurs"
         return f"{_count(n, 'Kunde', 'Kunden')} {who} bekannt"
@@ -276,7 +276,7 @@ def sentence(feature: str, value, label: str | None = None) -> str:
         note = {20_000: " (Mindestkapital GmbH)", 100_000: " (Mindestkapital AG)"}
         return f"Kapital {_chf(cap)}{note.get(int(round(cap)), '')}"
     if feature == "paid_ratio":
-        return f"Kapital zu {v:.0%} einbezahlt"
+        return f"Kapital zu {v * 100:.0f} % einbezahlt"
     if feature == "known_years":
         if v < 1:
             return "Erst seit weniger als einem Jahr im Handelsamtsblatt"

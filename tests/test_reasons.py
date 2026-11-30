@@ -16,7 +16,7 @@ def test_firm_facts():
     assert sentence("log_capital", np.log1p(20_000)) == "Kapital CHF 20'000 (Mindestkapital GmbH)"
     assert sentence("no_address", 1.0) == "Keine eigene Geschäftsadresse"
     assert sentence("addr_bankrupt", 6) == "An derselben Adresse gingen bereits 6 Firmen in Konkurs"
-    assert sentence("share_persons_bankrupt", 0.5).startswith("50% der Personen")
+    assert sentence("share_persons_bankrupt", 0.5).startswith("50 % der Personen")
     assert sentence("legal_form", "107") == "Rechtsform GmbH"
     assert sentence("sector", "bau") == "Branche Bau und Handwerk"
     assert sentence("known_years", 0.4) == "Erst seit weniger als einem Jahr im Handelsamtsblatt"

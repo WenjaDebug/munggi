@@ -22,11 +22,13 @@ menschliche Prüfung, Aussagen über einzelne Verwaltungsräte oder Geschäftsf�
 
 | Quelle | Inhalt | Zeitraum |
 | --- | --- | --- |
-| SHAB, Rubrik HR (HR02) | Handelsregister-Mutationen mit strukturierten Feldern und Volltext | 2023 bis heute |
-| SHAB, Rubrik KK | Konkurspublikationen (vorläufige Anzeige, Schuldenruf, Einstellung, …) | ab 2021 |
+| SHAB, Rubrik HR (HR01, HR02, HR03) | Neueintragungen, Mutationen und Löschungen im Handelsregister, mit strukturierten Feldern und Volltext | 2019 bis heute |
+| SHAB, Rubrik KK | Konkurspublikationen (vorläufige Anzeige, Schuldenruf, Einstellung, …) | ab 2019, vollständig ab Ende 2021 |
 | SHAB, Rubrik SB | Betreibungen: Zahlungsbefehle, Pfändungen, Konkursandrohungen | ab Ende 2023 |
 
 Alle Daten sind öffentlich und über die API des Amtsblattportals ohne Schlüssel abrufbar.
+Weil die Konkurspublikationen erst ab Ende 2021 vollständig sind, beginnt das Training mit dem
+dritten Quartal 2021.
 
 ## Zielgrösse (Label)
 
@@ -73,7 +75,7 @@ waren. Ereigniszähler laufen über Fenster von 3, 12 und 24 Monaten.
 * **Stand 30.11.2026:** ROC-AUC 0.797, PR-AUC 0.154 (Basisrate 2.2 %, 1'707'880 Firmen-Zeitpunkte), Trefferquote im
   riskantesten 1 % 30 %, im riskantesten 10 % liegen 45 % aller Konkurse; Backtest ROC-AUC 0.804.
   Das Panel beginnt im 3. Quartal 2021 und umfasst damit auch ältere und ruhigere Firmen; der Test ist
-  dadurch grösser und schwieriger als im Lauf vom 29.11. (ROC-AUC 0.802, PR-AUC 0.183).
+  dadurch grösser und schwieriger als in früheren Läufen mit kürzerem Zeitraum.
 * **Ablation** nach Merkmalsgruppen, Auswertung getrennt für aktive Firmen und Firmen in
   Liquidation, Kalibrierung je Ratingklasse, Nutzenrechnung in CHF.
 
@@ -92,7 +94,7 @@ waren. Ereigniszähler laufen über Fenster von 3, 12 und 24 Monaten.
 ## Grenzen
 
 * Keine Bilanz-, Zahlungs- oder Bonitätsdaten; das Modell sieht nur, was im SHAB steht.
-* Bewertet werden Firmen mit mindestens einer Handelsregister-Mutation seit 2023.
+* Bewertet werden Firmen mit mindestens einer Handelsregister-Meldung seit 2019.
 * Betreibungsdaten liegen erst ab Ende 2023 vor und tragen deshalb im Training noch wenig bei.
 * Konkurswellen oder Gesetzesänderungen können die Basisrate verschieben; deshalb wird bei
   jedem Lauf neu kalibriert und der Backtest mitgeliefert.
