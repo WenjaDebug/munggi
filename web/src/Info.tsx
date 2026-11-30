@@ -50,8 +50,8 @@ export function InfoView() {
       <div id="keine-namen">
         <Section title="Warum hier keine echten Firmen stehen">
           <p className="prose">
-            Munggi bewertet täglich alle rund {int(data.firms)} aktiven Firmen der Schweiz. Veröffentlicht wird davon
-            keine einzige Einzelbewertung, auch nicht für grosse Firmen. Eine Risikoklasse neben einem Firmennamen
+            Munggi bewertet täglich alle rund {int(data.firms)} aktiven Firmen der Schweiz. In dieser öffentlichen
+            Fassung wird davon aktuell keine einzige Einzelbewertung gezeigt, auch nicht für grosse Firmen. Eine Risikoklasse neben einem Firmennamen
             kann Kunden, Lieferanten und Banken verunsichern, auch wenn sie nur eine statistische Schätzung ist und
             die Firma am Ende gesund bleibt. Das wäre unfair gegenüber den vielen Firmen, die trotz hoher Klasse nicht
             in Konkurs gehen, und rechtlich heikel.
@@ -62,6 +62,8 @@ export function InfoView() {
             miteinander zu verknüpfen. Die einzige Ausnahme ist der <a href="#rueckblick">Rückblick</a>: Er zeigt
             Firmen, deren Konkurs schon im Amtsblatt stand und die inzwischen gelöscht sind, also rechtlich nicht
             mehr existieren. Wer seine eigene, bestehende Firma sucht, findet sie hier nicht, und das ist so gewollt.
+            Einzelbewertungen sind für den internen Einsatz gedacht, etwa in der Kreditprüfung eines Unternehmens,
+            und nicht für die Öffentlichkeit.
           </p>
         </Section>
       </div>

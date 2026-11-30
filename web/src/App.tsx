@@ -190,6 +190,10 @@ export function App() {
                   für jede Firma, wie wahrscheinlich ein Konkurs in den nächsten zwölf Monaten ist. Mit Klasse von
                   A bis G und den Gründen dafür.
                 </p>
+                <p className="lead lead-punch">
+                  Konkurse kommen selten aus heiterem Himmel. Die ersten Spuren stehen oft Monate vorher im Amtsblatt,
+                  und Munggi liest sie, bevor es teuer wird.
+                </p>
                 <dl className="hero-stats">
                   <div>
                     <dt>{int(data.firms)}</dt>
