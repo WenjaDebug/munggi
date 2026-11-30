@@ -1,0 +1,123 @@
+feature,label,gain,gain_share
+purpose_group,Zweck-Gruppe (Textmodell),115767.03418779373,0.13998682317460276
+share_persons_bankrupt,Anteil Personen mit früherem Firmenkonkurs,61461.63621759415,0.07432011419811672
+canton,Kanton,48057.43783187866,0.058111604043364094
+sector,Branche,46008.87565565109,0.05563445920556376
+persons_active,Aktive Personen (seit Datenbeginn eingetragen),44274.69703626633,0.05353747056412382
+log_capital,Kapital,40600.85850286484,0.049095022947187796
+r8_liq_731b,Auflösungen Art. 731b OR 24 Mt.,38599.607650756836,0.04667508750418752
+addr_bankrupt,Konkurse an derselben Adresse,37624.86675977707,0.04549641965885521
+no_address,Ohne eigene Geschäftsadresse,31086.64226770401,0.03759032374589459
+r4_liq_731b,Auflösungen Art. 731b OR 12 Mt.,31014.139589309692,0.037502652677085774
+gap_prev_days,Tage seit vorheriger Meldung,25139.456039905548,0.030398918068983535
+known_years,Jahre im SHAB nachweisbar,21939.403879642487,0.02652937835890013
+legal_form,Rechtsform,18461.422527313232,0.022323763487715878
+age_years,Alter seit Gründung,17637.915863513947,0.021327969801394314
+r8_ev,HR-Meldungen 24 Mt.,14141.5211353302,0.017100089265309214
+r8_people_out,ausgeschiedene Personen 24 Mt.,12843.630630493164,0.01553066520711066
+addr_firms,Firmen an derselben Adresse,11345.61796951294,0.01371925114647417
+r4_people_out,ausgeschiedene Personen 12 Mt.,9948.32675409317,0.012029630610984826
+purpose_pc2,Inhalt der Zweckbeschreibung (Textmodell),9418.586514949799,0.011389062648734535
+seat_rate,Konkursquote der Sitzgemeinde,8513.8939743042,0.010295098070620718
+purpose_pc0,Inhalt der Zweckbeschreibung (Textmodell),8158.749378681183,0.009865653159487831
+purpose_pc6,Inhalt der Zweckbeschreibung (Textmodell),8064.963350772858,0.00975224602077031
+purpose_pc3,Inhalt der Zweckbeschreibung (Textmodell),7521.685990333557,0.00909530881646038
+r8_persons_out,Meldungen mit Austritten 24 Mt.,7516.375554084778,0.009088887376148347
+max_mandates,Höchste Mandatszahl einer Person,7467.179253578186,0.009029398646319705
+purpose_pc7,Inhalt der Zweckbeschreibung (Textmodell),7248.986953735352,0.00876555801923228
+purpose_len,Länge Zweckbeschreibung,7107.076993942261,0.008593958871101344
+purpose_pc1,Inhalt der Zweckbeschreibung (Textmodell),6892.346914291382,0.00833430480030953
+purpose_pc5,Inhalt der Zweckbeschreibung (Textmodell),6455.421756267548,0.007805969896803235
+persons_known,Bekannte Personen der Firma,6371.132118701935,0.007704045902013767
+purpose_pc4,Inhalt der Zweckbeschreibung (Textmodell),6332.660153388977,0.0076575251610858435
+seat_bankrupt,Konkurse in der Sitzgemeinde,5687.181448936462,0.006877004921476103
+seat_firms,Firmen in der Sitzgemeinde,5497.867768287659,0.006648084651353889
+r4_persons_in,Meldungen mit Eintritten 12 Mt.,5468.232276916504,0.006612249075886553
+r8_management,Änderungen der Leitung 24 Mt.,5449.875378608704,0.006590051704281786
+r8_in_liquidation,«in Liquidation» 24 Mt.,5327.530689239502,0.006442111105153231
+r4_persons_out,Meldungen mit Austritten 12 Mt.,5044.360897064209,0.0060996989504000145
+r8_net_bankrupt,Konkurse verbundener Firmen 24 Mt.,4737.735673904419,0.005728924219955478
+q_since_event,Quartale seit letzter Meldung,4660.997004985809,0.005636130942906177
+opting_out,Ohne Revision (Opting-out),3847.4233894348145,0.004652348412251456
+r8_wake,Lange stille Firma wird umgebaut 24 Mt.,3742.1839570999146,0.004525091685769519
+r8_canton_move,Wechsel in anderen Kanton 24 Mt.,3537.8500471115112,0.004278008782360926
+co_rate,Konkursquote beim selben Domizilgeber,3330.671208381653,0.004027485758546136
+r8_liquidator,Liquidator genannt 24 Mt.,3108.4348645210266,0.0037587550271315114
+r8_cap_other,andere Kapitaländerungen 24 Mt.,2832.3037967681885,0.0034248541785373743
+aud_rate,Konkursquote bei Kunden der Revisionsstelle,2633.8163509368896,0.0031848408865246276
+paid_ratio,Liberierungsquote,2619.836545944214,0.0031679363462705293
+r8_persons_in,Meldungen mit Eintritten 24 Mt.,2556.621898174286,0.0030914964704328294
+r4_management,Änderungen der Leitung 12 Mt.,2483.9338555336,0.0030036012570550425
+r8_seat,Sitzverlegungen 24 Mt.,2259.625717163086,0.0027323652879987646
+peer_wave,Konkurswelle in Branche und Kanton,2259.125952720642,0.002731760967113081
+r4_seat,Sitzverlegungen 12 Mt.,2189.6977310180664,0.0026478075665358524
+persons_bankrupt,Personen mit früherem Firmenkonkurs,1893.4758911132812,0.002289612726233216
+co_firms,Firmen beim selben Domizilgeber,1721.1820077896118,0.0020812729898988525
+r8_address,Adressänderungen 24 Mt.,1678.6240577697754,0.0020298114294822985
+r4_purpose,Zweckänderungen 12 Mt.,1548.1053190231323,0.0018719866762605827
+r8_distress,Hinweise auf Überschuldung/Sanierung 24 Mt.,1061.9703998565674,0.001284146766170314
+aud_firms,Kunden der Revisionsstelle,1050.1124820709229,0.0012698080362207734
+r4_auditor_out,Rücktritte der Revisionsstelle 12 Mt.,896.9322052001953,0.0010845806916439512
+r8_shell,Sitzverlegung mit Namens- oder Personenwechsel 24 Mt.,896.1377425193787,0.0010836200182743813
+persons_731b,Personen mit früherer Zwangsauflösung (Art. 731b OR),882.634801864624,0.001067292107837391
+r8_co_address,c/o- oder Domiziladresse 24 Mt.,810.5317211151123,0.000980104237075731
+r8_auditor,Meldungen zur Revisionsstelle 24 Mt.,808.9301218986511,0.0009781675649662286
+r4_cap_other,andere Kapitaländerungen 12 Mt.,796.2047986984253,0.0009627799584583174
+r8_cap_up,Kapitalerhöhungen 24 Mt.,781.521993637085,0.0009450253424724331
+r8_purpose,Zweckänderungen 24 Mt.,728.3776721954346,0.0008807626205276139
+r8_purpose_shift,Stärke der Zweckänderung 24 Mt.,714.8769655227661,0.0008644374114473394
+r4_ev,HR-Meldungen 12 Mt.,706.692907333374,0.0008545411545841754
+r4_opting_out_new,Verzicht auf Revision 12 Mt.,549.7935924530029,0.0006648167066662494
+r4_distress,Hinweise auf Überschuldung/Sanierung 12 Mt.,522.1239004135132,0.0006313581982575044
+r8_cap_paid,Liberierungen 24 Mt.,512.5746779441833,0.0006198111691170623
+r4_address,Adressänderungen 12 Mt.,473.18191051483154,0.0005721769837275884
+co_bankrupt,Konkurse beim selben Domizilgeber,454.8027353286743,0.000549952674666461
+r4_net_bankrupt,Konkurse verbundener Firmen 12 Mt.,445.200665473938,0.0005383417418625274
+r4_name,Namensänderungen 12 Mt.,354.7949595451355,0.000429022127184476
+r8_in_kind,Sacheinlage oder Sachübernahme 24 Mt.,343.97020053863525,0.0004159327046594718
+r4_purpose_shift,Stärke der Zweckänderung 12 Mt.,342.80699396133423,0.00041452614194846695
+r1_persons_out,Austritte von Personen im Quartal,342.15043926239014,0.00041373222848950725
+r8_net_dissolved,Auflösungen verbundener Firmen 24 Mt.,331.23210430145264,0.0004005296528490319
+r8_cap_down,Kapitalherabsetzungen 24 Mt.,296.4435076713562,0.00035846288350388294
+r4_wake,Lange stille Firma wird umgebaut 12 Mt.,270.10299587249756,0.00032661163506009976
+r4_co_address,c/o- oder Domiziladresse 12 Mt.,266.8085193634033,0.00032262791634633066
+r8_opting_out_new,Verzicht auf Revision 24 Mt.,243.69314193725586,0.00029467653731109325
+r8_legal_status,Rechtsformwechsel 24 Mt.,231.540678024292,0.00027998163881209394
+aud_bankrupt,Konkurse bei Kunden der Revisionsstelle,222.12239837646484,0.00026859294723059746
+r4_in_liquidation,«in Liquidation» 12 Mt.,220.44529724121094,0.00026656497733645754
+r4_cap_nominal,Kapitaländerungen 12 Mt.,201.0161008834839,0.00024307097065281265
+r8_offset,Liberierung durch Verrechnung 24 Mt.,169.4043083190918,0.00020484562915563568
+r8_name,Namensänderungen 24 Mt.,165.51784801483154,0.0002001460768590376
+r4_in_kind,Sacheinlage oder Sachübernahme 12 Mt.,141.97019958496094,0.00017167199077696045
+r4_auditor,Meldungen zur Revisionsstelle 12 Mt.,134.65050220489502,0.0001628209289006346
+r8_cap_nominal,Kapitaländerungen 24 Mt.,89.54225158691406,0.00010827551580201726
+r4_cap_up,Kapitalerhöhungen 12 Mt.,78.03329038619995,9.435874815023265e-05
+r1_ev,HR-Meldungen im Quartal,70.68786096572876,8.547657079603864e-05
+r4_mantle,"Mantel-Muster (Name, Zweck und Personen neu) 12 Mt.",69.9375991821289,8.456934565744622e-05
+r4_net_dissolved,Auflösungen verbundener Firmen 12 Mt.,49.75010013580322,6.015839068082281e-05
+r8_auditor_out,Rücktritte der Revisionsstelle 24 Mt.,42.04689979553223,5.084359263423215e-05
+r4_canton_move,Wechsel in anderen Kanton 12 Mt.,40.255099296569824,4.8676926956285106e-05
+r4_cap_paid,Liberierungen 12 Mt.,13.734199523925781,1.6607551309310712e-05
+r8_mantle,"Mantel-Muster (Name, Zweck und Personen neu) 24 Mt.",12.342599868774414,1.4924813073661479e-05
+r4_liquidator,Liquidator genannt 12 Mt.,8.77853012084961,1.0615099128883698e-05
+r4_legal_status,Rechtsformwechsel 12 Mt.,0.0,0.0
+r8_liq_normal,Liquidationsbeschlüsse 24 Mt.,0.0,0.0
+r4_suspension,Einstellungen 12 Mt.,0.0,0.0
+r4_reentry,Wiedereintragungen 12 Mt.,0.0,0.0
+r4_liq_normal,Liquidationsbeschlüsse 12 Mt.,0.0,0.0
+r4_shell,Sitzverlegung mit Namens- oder Personenwechsel 12 Mt.,0.0,0.0
+r4_offset,Liberierung durch Verrechnung 12 Mt.,0.0,0.0
+r8_suspension,Einstellungen 24 Mt.,0.0,0.0
+r8_reentry,Wiedereintragungen 24 Mt.,0.0,0.0
+r8_sb_seize,Pfändungen 24 Mt.,0.0,0.0
+r4_sb_seize,Pfändungen 12 Mt.,0.0,0.0
+r4_sb,Betreibungs-Meldungen 12 Mt.,0.0,0.0
+r8_sb,Betreibungs-Meldungen 24 Mt.,0.0,0.0
+r4_cap_down,Kapitalherabsetzungen 12 Mt.,0.0,0.0
+r1_sb,Betreibungs-Meldungen im Quartal,0.0,0.0
+r4_sb_pay,Zahlungsbefehle 12 Mt.,0.0,0.0
+r8_sb_pay,Zahlungsbefehle 24 Mt.,0.0,0.0
+r8_sb_threat,Konkursandrohungen 24 Mt.,0.0,0.0
+r4_sb_threat,Konkursandrohungen 12 Mt.,0.0,0.0
+r8_net_threat,Konkursandrohungen bei verbundenen Firmen 24 Mt.,0.0,0.0
+r4_net_threat,Konkursandrohungen bei verbundenen Firmen 12 Mt.,0.0,0.0

@@ -1,0 +1,796 @@
+{
+  "config": {
+    "train_start": "2021-09-30",
+    "train_end": "2024-03-31",
+    "valid_frac": 0.15,
+    "test_start": "2025-03-31",
+    "test_end": null,
+    "neg_frac": 0.25,
+    "max_rounds": 1200,
+    "seed": 0,
+    "lgb_params": {
+      "objective": "binary",
+      "learning_rate": 0.08,
+      "num_leaves": 31,
+      "min_child_samples": 500,
+      "feature_fraction": 0.8,
+      "bagging_fraction": 0.8,
+      "bagging_freq": 1,
+      "lambda_l2": 5.0,
+      "max_bin": 63,
+      "num_threads": 2,
+      "verbose": -1
+    }
+  },
+  "best_iteration": 414,
+  "valid_pr_auc_subsampled": 0.18177154522588942,
+  "rows": {
+    "train": 4127391,
+    "valid": 729396,
+    "test": 1707880
+  },
+  "test_lightgbm": {
+    "n": 1707880,
+    "positives": 38380,
+    "base_rate": 0.022472304845773707,
+    "roc_auc": 0.7966884539326397,
+    "pr_auc": 0.1539961169578935,
+    "brier": 0.02051011787206598,
+    "mean_pred": 0.01605091845166945,
+    "precision_top1": 0.2971659444899871,
+    "lift_top1": 13.223652247930152,
+    "recall_top1": 0.1322303282959875,
+    "precision_top5": 0.14353467456729982,
+    "lift_top5": 6.387180823345493,
+    "recall_top5": 0.31935904116727465,
+    "precision_top10": 0.1014239876337916,
+    "lift_top10": 4.513288170922356,
+    "recall_top10": 0.45132881709223555
+  },
+  "test_baseline_logit": {
+    "n": 1707880,
+    "positives": 38380,
+    "base_rate": 0.022472304845773707,
+    "roc_auc": 0.7592738869950266,
+    "pr_auc": 0.12471847537955663,
+    "brier": 0.020903057099934466,
+    "mean_pred": 0.018895066380652702,
+    "precision_top1": 0.26203302494437286,
+    "lift_top1": 11.660264790046783,
+    "recall_top1": 0.11659718603439291,
+    "precision_top5": 0.1275148136871443,
+    "lift_top5": 5.6743095362167795,
+    "recall_top5": 0.283715476810839,
+    "precision_top10": 0.09008244138932478,
+    "lift_top10": 4.008598228243877,
+    "recall_top10": 0.4008598228243877
+  },
+  "top_features": [
+    {
+      "label": "Zweck-Gruppe (Textmodell)",
+      "gain_share": 0.13998682317460276
+    },
+    {
+      "label": "Anteil Personen mit früherem Firmenkonkurs",
+      "gain_share": 0.07432011419811672
+    },
+    {
+      "label": "Kanton",
+      "gain_share": 0.058111604043364094
+    },
+    {
+      "label": "Branche",
+      "gain_share": 0.05563445920556376
+    },
+    {
+      "label": "Aktive Personen (seit Datenbeginn eingetragen)",
+      "gain_share": 0.05353747056412382
+    },
+    {
+      "label": "Kapital",
+      "gain_share": 0.049095022947187796
+    },
+    {
+      "label": "Auflösungen Art. 731b OR 24 Mt.",
+      "gain_share": 0.04667508750418752
+    },
+    {
+      "label": "Konkurse an derselben Adresse",
+      "gain_share": 0.04549641965885521
+    },
+    {
+      "label": "Ohne eigene Geschäftsadresse",
+      "gain_share": 0.03759032374589459
+    },
+    {
+      "label": "Auflösungen Art. 731b OR 12 Mt.",
+      "gain_share": 0.037502652677085774
+    },
+    {
+      "label": "Tage seit vorheriger Meldung",
+      "gain_share": 0.030398918068983535
+    },
+    {
+      "label": "Jahre im SHAB nachweisbar",
+      "gain_share": 0.02652937835890013
+    },
+    {
+      "label": "Rechtsform",
+      "gain_share": 0.022323763487715878
+    },
+    {
+      "label": "Alter seit Gründung",
+      "gain_share": 0.021327969801394314
+    },
+    {
+      "label": "HR-Meldungen 24 Mt.",
+      "gain_share": 0.017100089265309214
+    }
+  ],
+  "search": [
+    {
+      "params": {},
+      "valid_pr_auc": 0.18177154522588942,
+      "iterations": 414
+    },
+    {
+      "params": {
+        "num_leaves": 63,
+        "min_child_samples": 300
+      },
+      "valid_pr_auc": 0.1813150434647004,
+      "iterations": 182
+    },
+    {
+      "params": {
+        "num_leaves": 15,
+        "min_child_samples": 1000,
+        "feature_fraction": 0.6,
+        "lambda_l2": 20.0
+      },
+      "valid_pr_auc": 0.17882664860356448,
+      "iterations": 373
+    }
+  ],
+  "per_snapshot": [
+    {
+      "snapshot": "2025-03-31",
+      "n": 560061,
+      "base_rate": 0.021531583166833613,
+      "roc_auc": 0.800604004313437,
+      "pr_auc": 0.15720788145846043
+    },
+    {
+      "snapshot": "2025-06-30",
+      "n": 569469,
+      "base_rate": 0.022649169665073954,
+      "roc_auc": 0.7955892336671788,
+      "pr_auc": 0.15411165972027246
+    },
+    {
+      "snapshot": "2025-09-30",
+      "n": 578350,
+      "base_rate": 0.023209129419901445,
+      "roc_auc": 0.7939672878043836,
+      "pr_auc": 0.15108499223897454
+    }
+  ],
+  "rating_test": [
+    {
+      "rating": "A",
+      "label": "sehr tief",
+      "firms": 649595,
+      "share_firms": 0.3803516640513385,
+      "predicted": 0.002563433173040494,
+      "observed": 0.00449202964924299,
+      "share_bankruptcies": 0.07602918186555498
+    },
+    {
+      "rating": "B",
+      "label": "tief",
+      "firms": 392231,
+      "share_firms": 0.22965957795629668,
+      "predicted": 0.007192961203943634,
+      "observed": 0.01224278550140096,
+      "share_bankruptcies": 0.12511724856696196
+    },
+    {
+      "rating": "C",
+      "label": "eher tief",
+      "firms": 325324,
+      "share_firms": 0.19048410895379067,
+      "predicted": 0.014175766080098831,
+      "observed": 0.021560044755382327,
+      "share_bankruptcies": 0.18275143303804064
+    },
+    {
+      "rating": "D",
+      "label": "mittel",
+      "firms": 203444,
+      "share_firms": 0.11912078131953065,
+      "predicted": 0.02772946111745724,
+      "observed": 0.03987829574723265,
+      "share_bankruptcies": 0.21138613861386138
+    },
+    {
+      "rating": "E",
+      "label": "erhöht",
+      "firms": 91267,
+      "share_firms": 0.053438766189662035,
+      "predicted": 0.0545036141500344,
+      "observed": 0.07372872999002926,
+      "share_bankruptcies": 0.1753256904637832
+    },
+    {
+      "rating": "F",
+      "label": "hoch",
+      "firms": 31472,
+      "share_firms": 0.01842752418202684,
+      "predicted": 0.10848518102446687,
+      "observed": 0.13303889171326894,
+      "share_bankruptcies": 0.10909327774882752
+    },
+    {
+      "rating": "G",
+      "label": "sehr hoch",
+      "firms": 14547,
+      "share_firms": 0.008517577347354616,
+      "predicted": 0.294549425005617,
+      "observed": 0.3173850278407919,
+      "share_bankruptcies": 0.12029702970297029
+    }
+  ],
+  "test_active": {
+    "n": 1661000,
+    "positives": 36908,
+    "base_rate": 0.022220349187236605,
+    "roc_auc": 0.7953587422233386,
+    "pr_auc": 0.13917631719560541,
+    "brier": 0.0204642917488671,
+    "mean_pred": 0.015814847066367554,
+    "precision_top1": 0.2779048765803733,
+    "lift_top1": 12.506773599219681,
+    "recall_top1": 0.1250677359921968,
+    "precision_top5": 0.13928958458759783,
+    "lift_top5": 6.268559661861927,
+    "recall_top5": 0.31342798309309633,
+    "precision_top10": 0.09929560505719447,
+    "lift_top10": 4.468678877208194,
+    "recall_top10": 0.4468678877208193
+  },
+  "dissolving": {
+    "share_of_rows": 0.027449235309272315,
+    "share_of_bankruptcies": 0.03835330901511204,
+    "bankruptcy_rate": 0.031399317406143344
+  },
+  "economics": {
+    "assumptions": {
+      "portfolio_firms": 10000,
+      "exposure_chf": 10000,
+      "loss_given_default": 0.9,
+      "mitigation": 0.5,
+      "review_cost_chf": 50
+    },
+    "basis": "aktive Firmen",
+    "rows": [
+      {
+        "top_share_pct": 1,
+        "flagged": 100,
+        "bankruptcies_in_portfolio": 222.2,
+        "caught": 27.8,
+        "caught_random": 2.2,
+        "avoided_loss_chf": 125057,
+        "review_cost_chf": 5000,
+        "net_benefit_chf": 120057,
+        "net_benefit_vs_random_chf": 115058
+      },
+      {
+        "top_share_pct": 5,
+        "flagged": 500,
+        "bankruptcies_in_portfolio": 222.2,
+        "caught": 69.6,
+        "caught_random": 11.1,
+        "avoided_loss_chf": 313402,
+        "review_cost_chf": 25000,
+        "net_benefit_chf": 288402,
+        "net_benefit_vs_random_chf": 263406
+      },
+      {
+        "top_share_pct": 10,
+        "flagged": 1000,
+        "bankruptcies_in_portfolio": 222.2,
+        "caught": 99.3,
+        "caught_random": 22.2,
+        "avoided_loss_chf": 446830,
+        "review_cost_chf": 50000,
+        "net_benefit_chf": 396830,
+        "net_benefit_vs_random_chf": 346839
+      }
+    ]
+  },
+  "validation": {
+    "discrimination": {
+      "roc_auc": 0.7966884539326397,
+      "gini": 0.5933769078652793,
+      "ks": 0.4357321381166348,
+      "roc_auc_ci": [
+        0.7935365905720008,
+        0.8001125437385118
+      ],
+      "gini_ci": [
+        0.5870731811440015,
+        0.6002250874770236
+      ],
+      "bootstrap_samples": 200
+    },
+    "calibration": [
+      {
+        "rating": "A",
+        "n": 678041,
+        "bankruptcies": 3220,
+        "predicted": 0.002538921111154102,
+        "observed": 0.004748975356947441,
+        "ci_low": 0.0045881158650457905,
+        "ci_high": 0.004915446738268615,
+        "light": "rot"
+      },
+      {
+        "rating": "B",
+        "n": 390607,
+        "bankruptcies": 5023,
+        "predicted": 0.007181484058752531,
+        "observed": 0.012859472564495772,
+        "ci_low": 0.012510897394851167,
+        "ci_high": 0.013217629644578557,
+        "light": "rot"
+      },
+      {
+        "rating": "C",
+        "n": 317815,
+        "bankruptcies": 7051,
+        "predicted": 0.014162885218955343,
+        "observed": 0.02218586284473672,
+        "ci_low": 0.021679531985507237,
+        "ci_high": 0.02270374475474755,
+        "light": "rot"
+      },
+      {
+        "rating": "D",
+        "n": 193759,
+        "bankruptcies": 8075,
+        "predicted": 0.027705322922282484,
+        "observed": 0.04167548346141341,
+        "ci_low": 0.040794672630303265,
+        "ci_high": 0.04257446805017694,
+        "light": "rot"
+      },
+      {
+        "rating": "E",
+        "n": 84959,
+        "bankruptcies": 6545,
+        "predicted": 0.054430319638465244,
+        "observed": 0.0770371591002719,
+        "ci_low": 0.07526316693337806,
+        "ci_high": 0.07884939984781583,
+        "light": "gelb"
+      },
+      {
+        "rating": "F",
+        "n": 29191,
+        "bankruptcies": 4034,
+        "predicted": 0.10847635101455785,
+        "observed": 0.13819327875029974,
+        "ci_low": 0.13428191156134214,
+        "ci_high": 0.14219986253398295,
+        "light": "gelb"
+      },
+      {
+        "rating": "G",
+        "n": 13508,
+        "bankruptcies": 4432,
+        "predicted": 0.29518597929061685,
+        "observed": 0.32810186556114895,
+        "ci_low": 0.3202336930266726,
+        "ci_high": 0.33606778404215265,
+        "light": "gelb"
+      }
+    ],
+    "calibration_target_rate": 0.01532555828261587,
+    "stability": {
+      "psi": 0.0008998922249092955,
+      "from": "2025-03-31",
+      "to": "2025-09-30",
+      "pairs": 1114066,
+      "same_class": 0.8827573949837801,
+      "within_one": 0.9893650824996005,
+      "worse_by_two": 0.008667350049278948,
+      "better_by_two": 0.0019675674511204903,
+      "migration": {
+        "A": {
+          "A": 0.9371255811353452,
+          "B": 0.055164767592445936,
+          "C": 0.005261662303299079,
+          "D": 0.001602489448724996,
+          "E": 0.0005776415454706381,
+          "F": 0.00014441038636765953,
+          "G": 0.00012344758834654767
+        },
+        "B": {
+          "A": 0.0476831288844637,
+          "B": 0.8567444791026548,
+          "C": 0.08527734779125212,
+          "D": 0.006958003064788382,
+          "E": 0.0023219272385012098,
+          "F": 0.0005989561050740138,
+          "G": 0.0004161578132657109
+        },
+        "C": {
+          "A": 0.0028479380833660545,
+          "B": 0.060322356313954426,
+          "C": 0.851973450783183,
+          "D": 0.07541358967929947,
+          "E": 0.006514303556137969,
+          "F": 0.0018544713100988263,
+          "G": 0.0010738902739602897
+        },
+        "D": {
+          "A": 0.0008646613664710338,
+          "B": 0.004040187623864653,
+          "C": 0.07508780521398456,
+          "D": 0.8453250897181817,
+          "E": 0.06552296708930498,
+          "F": 0.006641823593777499,
+          "G": 0.002517465394415665
+        },
+        "E": {
+          "A": 0.000347668880158537,
+          "B": 0.0012689914125786602,
+          "C": 0.007109828599242082,
+          "D": 0.09807739109272329,
+          "E": 0.8279212877655321,
+          "F": 0.05647880958175434,
+          "G": 0.008796022668010986
+        },
+        "F": {
+          "A": 0.00015279616990934093,
+          "B": 0.0006621167362738107,
+          "C": 0.0014770296424569623,
+          "D": 0.011154120403381889,
+          "E": 0.13232148314148925,
+          "F": 0.7868493429764694,
+          "G": 0.06738311093001935
+        },
+        "G": {
+          "A": 0.00011916110581506196,
+          "B": 0.0008341277407054338,
+          "C": 0.002621544327931363,
+          "D": 0.003574833174451859,
+          "E": 0.014656816015252622,
+          "F": 0.12130600571973307,
+          "G": 0.8568875119161106
+        }
+      }
+    },
+    "lead_time": [
+      {
+        "until_bankruptcy": "0 bis 3 Monate",
+        "bankruptcies": 8893,
+        "share_warn_class": 0.4591251546159901,
+        "share_top10": 0.5043292477229282,
+        "median_p": 0.03491168180333029,
+        "all_firms_warn_class": 0.08038386771904349
+      },
+      {
+        "until_bankruptcy": "3 bis 6 Monate",
+        "bankruptcies": 9710,
+        "share_warn_class": 0.4219361483007209,
+        "share_top10": 0.46920700308959834,
+        "median_p": 0.03095242704873189,
+        "all_firms_warn_class": 0.08038386771904349
+      },
+      {
+        "until_bankruptcy": "6 bis 12 Monate",
+        "bankruptcies": 19777,
+        "share_warn_class": 0.3717955200485412,
+        "share_top10": 0.41952773423673967,
+        "median_p": 0.026609261576406116,
+        "all_firms_warn_class": 0.08038386771904349
+      }
+    ],
+    "slices": [
+      {
+        "dimension": "Sprachregion",
+        "group": "Deutschschweiz",
+        "n": 1143141,
+        "observed": 0.021758470739829994,
+        "predicted": 0.015858017484264315,
+        "roc_auc": 0.8146526692317688
+      },
+      {
+        "dimension": "Sprachregion",
+        "group": "Romandie",
+        "n": 464216,
+        "observed": 0.023512761300773777,
+        "predicted": 0.01606986841111935,
+        "roc_auc": 0.7558891233656334
+      },
+      {
+        "dimension": "Sprachregion",
+        "group": "Tessin",
+        "n": 100523,
+        "observed": 0.02578514369845707,
+        "predicted": 0.01815706461129936,
+        "roc_auc": 0.7674824920821677
+      },
+      {
+        "dimension": "Rechtsform",
+        "group": "Aktiengesellschaft",
+        "n": 614385,
+        "observed": 0.016676839441067084,
+        "predicted": 0.011527873070427528,
+        "roc_auc": 0.809287517641047
+      },
+      {
+        "dimension": "Rechtsform",
+        "group": "Einzelunternehmen",
+        "n": 317647,
+        "observed": 0.01985852219602263,
+        "predicted": 0.013930345469980057,
+        "roc_auc": 0.7247683448334825
+      },
+      {
+        "dimension": "Rechtsform",
+        "group": "Genossenschaft",
+        "n": 19500,
+        "observed": 0.004205128205128205,
+        "predicted": 0.0017561727429373278,
+        "roc_auc": 0.7416854866869814
+      },
+      {
+        "dimension": "Rechtsform",
+        "group": "GmbH",
+        "n": 609288,
+        "observed": 0.033850986725489425,
+        "predicted": 0.024733591192797066,
+        "roc_auc": 0.7760663357987558
+      },
+      {
+        "dimension": "Rechtsform",
+        "group": "Kollektivgesellschaft",
+        "n": 22693,
+        "observed": 0.011192878861322876,
+        "predicted": 0.008717090024612704,
+        "roc_auc": 0.7152686566169069
+      },
+      {
+        "dimension": "Rechtsform",
+        "group": "Stiftung",
+        "n": 49684,
+        "observed": 0.003139843812897512,
+        "predicted": 0.00166940933098358,
+        "roc_auc": 0.8559165833157313
+      },
+      {
+        "dimension": "Rechtsform",
+        "group": "Verein",
+        "n": 31603,
+        "observed": 0.011074897952726008,
+        "predicted": 0.005666648984426815,
+        "roc_auc": 0.7449672488583954
+      },
+      {
+        "dimension": "Rechtsform",
+        "group": "Zweigniederlassung",
+        "n": 32262,
+        "observed": 0.0036575537784390303,
+        "predicted": 0.005448100480949473,
+        "roc_auc": 0.6600129923817397
+      },
+      {
+        "dimension": "Rechtsform",
+        "group": "Zweigniederlassung einer ausländischen Firma",
+        "n": 7754,
+        "observed": 0.028114521537271085,
+        "predicted": 0.020120711305335298,
+        "roc_auc": 0.8035250370089015
+      },
+      {
+        "dimension": "Alter",
+        "group": "2 bis 5 Jahre",
+        "n": 375876,
+        "observed": 0.029376709340314357,
+        "predicted": 0.022956028923648533,
+        "roc_auc": 0.784236183132664
+      },
+      {
+        "dimension": "Alter",
+        "group": "5 bis 10 Jahre",
+        "n": 148013,
+        "observed": 0.028159688675994676,
+        "predicted": 0.018456752275210316,
+        "roc_auc": 0.7719067625774678
+      },
+      {
+        "dimension": "Alter",
+        "group": "bis 2 Jahre",
+        "n": 296635,
+        "observed": 0.02203718374433226,
+        "predicted": 0.017419817132939816,
+        "roc_auc": 0.8018132640597018
+      }
+    ]
+  },
+  "horizons": [
+    {
+      "months": 3,
+      "best_iteration": 484,
+      "n": 1707880,
+      "positives": 8893,
+      "base_rate": 0.005207040307281542,
+      "roc_auc": 0.8175464454042496,
+      "pr_auc": 0.07730133138671616,
+      "brier": 0.004983379833917355,
+      "mean_pred": 0.004184076983518703,
+      "precision_top1": 0.09444899871179295,
+      "lift_top1": 18.138710887203075,
+      "recall_top1": 0.1813786123917688,
+      "precision_top5": 0.039405578846288966,
+      "lift_top5": 7.567749915664006,
+      "recall_top5": 0.37838749578320025,
+      "precision_top10": 0.02638944188116261,
+      "lift_top10": 5.068031035646014,
+      "recall_top10": 0.5068031035646013
+    },
+    {
+      "months": 6,
+      "best_iteration": 243,
+      "n": 1707880,
+      "positives": 18603,
+      "base_rate": 0.01089245146028995,
+      "roc_auc": 0.8104857234757801,
+      "pr_auc": 0.11264194621684906,
+      "brier": 0.010198760968220647,
+      "mean_pred": 0.008115817021878092,
+      "precision_top1": 0.1801733224030917,
+      "lift_top1": 16.541117769488377,
+      "recall_top1": 0.16540342955437295,
+      "precision_top5": 0.07715998782115839,
+      "lift_top5": 7.083803687577272,
+      "recall_top5": 0.3541901843788636,
+      "precision_top10": 0.052977960980865164,
+      "lift_top10": 4.863731656184487,
+      "recall_top10": 0.4863731656184486
+    }
+  ],
+  "loss": {},
+  "backtest": {
+    "train_end": "2023-09-30",
+    "test_start": "2024-09-30",
+    "test_end": "2024-12-31",
+    "roc_auc": 0.8043755951469991,
+    "pr_auc": 0.15558817890167553,
+    "lift_top1": 15.332067620887555,
+    "recall_top10": 0.4741919443063153,
+    "base_rate": 0.018555118204683897,
+    "n": 1083798,
+    "positives": 20110
+  },
+  "ablation": [
+    {
+      "without": "Personen-Netzwerk",
+      "n_features_dropped": 14,
+      "roc_auc": 0.7780443135049779,
+      "pr_auc": 0.13113844975732314,
+      "lift_top1": 11.608151874784006,
+      "recall_top10": 0.4079207920792079,
+      "base_rate": 0.022472304845773707,
+      "n": 1707880,
+      "positives": 38380
+    },
+    {
+      "without": "Adresse und Gemeinde",
+      "n_features_dropped": 6,
+      "roc_auc": 0.7850163277456983,
+      "pr_auc": 0.1400685471889398,
+      "lift_top1": 12.392451249488829,
+      "recall_top10": 0.42946847316310577,
+      "base_rate": 0.022472304845773707,
+      "n": 1707880,
+      "positives": 38380
+    },
+    {
+      "without": "Betreibungen (SB)",
+      "n_features_dropped": 9,
+      "roc_auc": 0.7966884539326397,
+      "pr_auc": 0.1539961169578935,
+      "lift_top1": 13.223652247930152,
+      "recall_top10": 0.45132881709223555,
+      "base_rate": 0.022472304845773707,
+      "n": 1707880,
+      "positives": 38380
+    },
+    {
+      "without": "Meldungstexte",
+      "n_features_dropped": 29,
+      "roc_auc": 0.7953096527201309,
+      "pr_auc": 0.14886369639042177,
+      "lift_top1": 12.934425568221728,
+      "recall_top10": 0.4449973944762897,
+      "base_rate": 0.022472304845773707,
+      "n": 1707880,
+      "positives": 38380
+    },
+    {
+      "without": "Kapital",
+      "n_features_dropped": 6,
+      "roc_auc": 0.7955776288438887,
+      "pr_auc": 0.15186822004858413,
+      "lift_top1": 13.163722395377956,
+      "recall_top10": 0.4498176133402814,
+      "base_rate": 0.022472304845773707,
+      "n": 1707880,
+      "positives": 38380
+    },
+    {
+      "without": "Zweck und Branche",
+      "n_features_dropped": 11,
+      "roc_auc": 0.7876182051663814,
+      "pr_auc": 0.15157777897003677,
+      "lift_top1": 13.142877229272843,
+      "recall_top10": 0.44155810317873895,
+      "base_rate": 0.022472304845773707,
+      "n": 1707880,
+      "positives": 38380
+    },
+    {
+      "without": "Vorgeschichte",
+      "n_features_dropped": 2,
+      "roc_auc": 0.796727098476623,
+      "pr_auc": 0.1532452270846497,
+      "lift_top1": 13.18196191571993,
+      "recall_top10": 0.44804585721730067,
+      "base_rate": 0.022472304845773707,
+      "n": 1707880,
+      "positives": 38380
+    },
+    {
+      "without": "Mantel-Muster und Alter",
+      "n_features_dropped": 7,
+      "roc_auc": 0.7973089128107023,
+      "pr_auc": 0.15478504826004985,
+      "lift_top1": 13.37477970219221,
+      "recall_top10": 0.45312662845231894,
+      "base_rate": 0.022472304845773707,
+      "n": 1707880,
+      "positives": 38380
+    },
+    {
+      "without": "Dienstleister-Risiko",
+      "n_features_dropped": 6,
+      "roc_auc": 0.7963313540014805,
+      "pr_auc": 0.15197740963081963,
+      "lift_top1": 13.1532998123254,
+      "recall_top10": 0.4505992704533611,
+      "base_rate": 0.022472304845773707,
+      "n": 1707880,
+      "positives": 38380
+    },
+    {
+      "without": "Konkurswelle im Umfeld",
+      "n_features_dropped": 1,
+      "roc_auc": 0.7975427180333298,
+      "pr_auc": 0.15387029191436033,
+      "lift_top1": 13.296610329298042,
+      "recall_top10": 0.4508858780614904,
+      "base_rate": 0.022472304845773707,
+      "n": 1707880,
+      "positives": 38380
+    }
+  ],
+  "calibration_today": {
+    "calibration_shift": 0.14195157540804826,
+    "calibration_snapshot": "2025-09-30",
+    "calibration_rate": 0.023209129419901445
+  },
+  "scored_firms": 619330
+}
