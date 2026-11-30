@@ -22,7 +22,9 @@ from munggi.models.scoring import RATING_CLASSES
 ROOT = Path(__file__).parents[1]
 PUBLIC = ROOT / "public"
 OUT = ROOT / "web" / "src" / "data" / "munggi.json"
-TODAY = pd.Timestamp("2026-11-30")
+# Datenstand: vom Tageslauf in public/stand.json geschrieben
+_STAND = PUBLIC / "stand.json"
+TODAY = pd.Timestamp(json.loads(_STAND.read_text())["asOf"] if _STAND.exists() else "2026-11-30")
 PER_CLASS = 6
 
 # Begründung -> Meldungen (Rubrik, Art, Zahl, frühester und spätester Abstand in Tagen)

@@ -367,6 +367,9 @@ def score() -> None:
     loss_path = s.models_dir / "model_final_noassets.txt"
     loss = lgb.Booster(model_file=str(loss_path)) if loss_path.exists() else None
     scores = _score_and_save(s, panel, booster, short, cfg["neg_frac"], loss)
+    from munggi.models.report import latest_barometer
+
+    latest_barometer(scores, s.models_dir)  # nur Durchschnittswerte für die öffentliche Seite
     _print_top(s, scores)
 
 

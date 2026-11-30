@@ -1,0 +1,65 @@
+name: Tageslauf
+
+# Jeden Morgen: Datenstand aus dem privaten Speicher holen, neue SHAB-Meldungen laden, alle
+# Firmen neu bewerten, Durchschnittswerte in public/ committen, Website neu bauen und den neuen
+# Datenstand zurücklegen. Einzelne Firmen verlassen den Runner nie; das Log zeigt nur Schritte.
+#
+# Einmalig nötig: Secret DATA_TOKEN (fein granularer Token, Contents read/write auf dem privaten
+# Daten-Repo) und Variable DATA_REPO (Standard: WenjaDebug/munggi-archiv).
+
+on:
+  schedule:
+    - cron: "30 4 * * *"  # 05:30 Schweizer Winterzeit
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: daily
+  cancel-in-progress: false
+
+jobs:
+  daily:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    env:
+      DATA_TOKEN: ${{ secrets.DATA_TOKEN }}
+      DATA_REPO: ${{ vars.DATA_REPO || 'WenjaDebug/munggi-archiv' }}
+      FR_DATA_DIR: /mnt/munggi-data
+      DATA_WORK: /mnt/work
+    steps:
+      - uses: actions/checkout@v4
+      - name: Platz und Auslagerungsspeicher
+        run: |
+          sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /opt/hostedtoolcache/CodeQL
+          sudo mkdir -p /mnt/work /mnt/munggi-data && sudo chown -R "$USER" /mnt/work /mnt/munggi-data
+          sudo swapoff -a || true
+          sudo fallocate -l 12G /mnt/swapfile && sudo chmod 600 /mnt/swapfile
+          sudo mkswap /mnt/swapfile >/dev/null && sudo swapon /mnt/swapfile
+          df -h / /mnt; free -g
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - name: Installieren
+        run: |
+          pip install torch --index-url https://download.pytorch.org/whl/cpu
+          pip install -e ".[model,text]"
+      - name: Datenstand holen
+        run: bash scripts/datastore.sh pull "$FR_DATA_DIR"
+      - name: Tageslauf
+        run: bash scripts/daily_actions.sh
+      - name: Öffentliche Werte committen
+        run: |
+          git add public
+          if git diff --cached --quiet; then echo "Keine Änderung"; exit 0; fi
+          git -c user.name=WenjaDebug -c user.email=343926189+WenjaDebug@users.noreply.github.com \
+            commit -q -m "Tageswerte $(cat public/stand.json | python -c 'import json,sys; print(json.load(sys.stdin)["asOf"])')"
+          for i in 1 2 3; do git pull -q --rebase origin main && git push -q origin main && break; sleep $((i * 10)); done
+          gh workflow run website.yml --ref main
+        env:
+          GH_TOKEN: ${{ github.token }}
+      - name: Datenstand zurücklegen
+        run: bash scripts/datastore.sh push "$FR_DATA_DIR"
