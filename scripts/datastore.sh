@@ -24,7 +24,14 @@ WORK=${DATA_WORK:-$(mktemp -d)}
 api() { curl -fsSL "${AUTH[@]}" "$@"; }
 
 release_id() {
-  local id
+  local id code
+  code=$(curl -s -o /dev/null -w '%{http_code}' "${AUTH[@]}" "$API")
+  case $code in
+    200) ;;
+    401) echo "DATA_TOKEN ungültig oder gelöscht (401)" >&2; exit 1 ;;
+    403|404) echo "DATA_TOKEN hat keinen Zugriff auf $DATA_REPO ($code)" >&2; exit 1 ;;
+    *) echo "GitHub antwortet mit $code" >&2; exit 1 ;;
+  esac
   id=$(api "$API/releases/tags/$TAG" 2>/dev/null | python3 -c 'import json,sys; print(json.load(sys.stdin)["id"])' 2>/dev/null || true)
   if [ -z "$id" ]; then
     id=$(api -X POST "$API/releases" -d "{\"tag_name\":\"$TAG\",\"name\":\"Datenstand\",\"body\":\"Interner Datenstand für den Tageslauf. Nicht veröffentlichen.\"}" \
