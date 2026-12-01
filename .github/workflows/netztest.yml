@@ -1,0 +1,13 @@
+name: Netztest
+on: workflow_dispatch
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          curl -sS https://api.ipify.org; echo
+          getent ahosts amtsblattportal.ch || true
+          for u in https://amtsblattportal.ch https://www.amtsblattportal.ch "https://amtsblattportal.ch/api/v1/publications?pageRequest.size=1"; do
+            curl -4 -s -o /dev/null -w "$u %{http_code} %{time_connect}s\n" --max-time 20 "$u" || echo "$u fehlgeschlagen"
+          done
+          curl -s -o /dev/null -w "shab.ch %{http_code}\n" --max-time 20 https://www.shab.ch || echo "shab.ch fehlgeschlagen"
