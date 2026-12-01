@@ -6,8 +6,19 @@ jobs:
     steps:
       - run: |
           curl -sS https://api.ipify.org; echo
-          getent ahosts amtsblattportal.ch || true
-          for u in https://amtsblattportal.ch https://www.amtsblattportal.ch "https://amtsblattportal.ch/api/v1/publications?pageRequest.size=1"; do
-            curl -4 -s -o /dev/null -w "$u %{http_code} %{time_connect}s\n" --max-time 20 "$u" || echo "$u fehlgeschlagen"
+          U="https://amtsblattportal.ch/api/v1/publications?publicationStates=PUBLISHED&rubrics=KK&publicationDate.start=2026-11-27&publicationDate.end=2026-11-30&pageRequest.page=0&pageRequest.size=1"
+          for i in 1 2 3; do
+            curl -4 -s -o /dev/null -w "curl %{http_code} %{time_connect}s\n" --max-time 30 "$U" || echo "curl fehlgeschlagen"
+            curl -4 -s -o /dev/null -A "munggi/0.1 (research project; polite crawler)" -w "curl-UA %{http_code} %{time_connect}s\n" --max-time 30 "$U" || echo "curl-UA fehlgeschlagen"
           done
-          curl -s -o /dev/null -w "shab.ch %{http_code}\n" --max-time 20 https://www.shab.ch || echo "shab.ch fehlgeschlagen"
+          pip -q install httpx
+          python - "$U" <<'PY'
+          import sys, httpx, time
+          for ua in [None, "munggi/0.1 (research project; polite crawler)"]:
+              t=time.time()
+              try:
+                  r=httpx.get(sys.argv[1], headers={"User-Agent": ua} if ua else None, timeout=30)
+                  print("httpx", ua, r.status_code, round(time.time()-t,2))
+              except Exception as e:
+                  print("httpx", ua, repr(e), round(time.time()-t,2))
+          PY
