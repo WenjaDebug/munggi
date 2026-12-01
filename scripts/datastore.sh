@@ -18,14 +18,14 @@ DIR=${2:?Datenverzeichnis}
 : "${DATA_REPO:?DATA_REPO fehlt}"
 TAG=${DATA_TAG:-daten}
 API=https://api.github.com/repos/$DATA_REPO
-AUTH=(-H "Authorization: Bearer $DATA_TOKEN" -H "Accept: application/vnd.github+json")
+AUTH=(-H "Authorization: Bearer $DATA_TOKEN")  # Accept je Aufruf, sonst gehen zwei mit
 WORK=${DATA_WORK:-$(mktemp -d)}
 
-api() { curl -fsSL "${AUTH[@]}" "$@"; }
+api() { curl -fsSL "${AUTH[@]}" -H "Accept: application/vnd.github+json" "$@"; }
 
 release_id() {
   local id code
-  code=$(curl -s -o /dev/null -w '%{http_code}' "${AUTH[@]}" "$API")
+  code=$(curl -s -o /dev/null -w '%{http_code}' "${AUTH[@]}" -H "Accept: application/vnd.github+json" "$API")
   case $code in
     200) ;;
     401) echo "DATA_TOKEN ungültig oder gelöscht (401)" >&2; exit 1 ;;
