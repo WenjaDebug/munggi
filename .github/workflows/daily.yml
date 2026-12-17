@@ -9,7 +9,8 @@ name: Tageslauf
 
 on:
   schedule:
-    - cron: "30 4 * * *"  # 05:30 Schweizer Winterzeit
+    # Ungerade Minute: GitHub verzögert Läufe zur vollen und halben Stunde oft um Stunden
+    - cron: "17 3 * * *"  # 04:17 Schweizer Winterzeit
   workflow_dispatch:
 
 permissions:
