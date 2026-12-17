@@ -81,11 +81,14 @@ function Scale() {
               <i style={{ background: RATING_COLOR[c.code] }} />
               <span style={share < 0.035 ? { color: RATING_COLOR[c.code] } : undefined}>
                 <b>{c.code}</b>
-                <em>
-                  {" "}
-                  {share >= 0.14 ? `${c.label}, ` : ""}
-                  {pct(share, 0)}
-                </em>
+                {/* Schmale Klassen nur mit Buchstaben, sonst überlappen die Beschriftungen */}
+                {share >= 0.06 && (
+                  <em>
+                    {" "}
+                    {share >= 0.14 ? `${c.label}, ` : ""}
+                    {pct(share, 0)}
+                  </em>
+                )}
               </span>
             </div>
           );
