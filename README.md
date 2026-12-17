@@ -59,7 +59,7 @@ März 2025, deren 12-Monats-Fenster vollständig beobachtet ist.
 | nur aktive Firmen (ohne Liquidation) | AUC 0.795 | PR-AUC 0.139 |
 | Backtest, anderer Zeitraum (ab 2024-09) | AUC 0.804 | PR-AUC 0.156 |
 
-**Ratingklassen im Test:** Die Klassen trennen das Risiko um den Faktor 71. Weil die Konkurse seit 2024 zunehmen, liegen die tatsächlichen Raten etwas über den vorhergesagten; für das heutige Rating wird darum auf die jüngste gemessene Rate kalibriert.
+**Ratingklassen im Test:** Die Klassen trennen das Risiko um den Faktor 71. Weil die Konkurse seit 2023 zunehmen, liegen die tatsächlichen Raten etwas über den vorhergesagten; für das heutige Rating wird darum auf die jüngste gemessene Rate kalibriert.
 
 | Klasse | A | B | C | D | E | F | G |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -243,7 +243,10 @@ streamlit run src/munggi/app/streamlit_app.py   # App (ohne Daten: Vorführmodus
 uvicorn munggi.app.api:app           # Schnittstelle für ERP/CRM: /firms/{uid}, /search, /portfolio
 ```
 
-Für den grossen Erst-Download und lange Läufe siehe [`scripts/runpod.md`](scripts/runpod.md).
+Der Erst-Download (rund 2,5 Millionen Volltexte) und das Training liefen einmalig auf einem
+gemieteten Cloud-Rechner mit 32 GB Arbeitsspeicher (`scripts/train_full.sh`). Der tägliche
+Betrieb braucht keinen eigenen Server: GitHub Actions holt den Datenstand aus einem privaten
+Speicher (`scripts/datastore.sh`), bewertet neu und legt ihn wieder ab.
 
 ## Entwicklung
 

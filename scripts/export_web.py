@@ -198,7 +198,7 @@ def main() -> None:
     rows, means = firms()
     data = aggregates()
     data["firmsDemo"] = rows
-    # Rückblick: echte, gelöschte Konkursfirmen (scripts/export_retro.py, auf dem Pod erzeugt)
+    # Rückblick: echte, gelöschte Konkursfirmen (aus scripts/export_retro.py)
     retro = PUBLIC / "retro.json"
     if retro.exists():
         data["retro"] = json.loads(retro.read_text())

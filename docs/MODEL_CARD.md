@@ -51,6 +51,7 @@ waren. Ereigniszähler laufen über Fenster von 3, 12 und 24 Monaten.
 | Ort | Firmen und Konkurse an derselben Adresse (mit Hausnummer), Konkursquote der Sitzgemeinde, Kanton |
 | Betreibungen | Zahlungsbefehle, Pfändungen, Konkursandrohungen |
 | Kapital | Kapitalhöhe, Liberierungsquote, Herabsetzungen und Erhöhungen |
+| Zweck (Textmodell) | mehrsprachige Satz-Einbettung des Firmenzwecks: Zweck-Profil und eine von 48 Zweck-Gruppen, de/fr/it vergleichbar |
 | Stammdaten | Rechtsform, Branche (aus dem Zweck), Länge der Zweckbeschreibung, Revisionsverzicht |
 | Vorgeschichte | Jahre im SHAB nachweisbar, Tage seit der vorherigen Meldung |
 

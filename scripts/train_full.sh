@@ -1,14 +1,20 @@
 #!/usr/bin/env bash
-# Langer Lauf: Panel neu bauen, ausführliche Auswertung, Endmodell, Barometer.
+# Vollständiges Training: Panel neu bauen, Modelle trainieren, ausführliche Auswertung, Barometer.
 # Schiebt Kennzahlen, Grafiken und Aggregat-Tabellen (keine Firmenlisten) auf den Branch 'results',
 # auch wenn ein Schritt scheitert (dann mit Log zur Fehlersuche).
+#
+#   FR_DATA_DIR=/pfad/zu/munggi-data bash scripts/train_full.sh   # PARSE=1: XML neu parsen
+#
+# Braucht rund 20 GB Arbeitsspeicher (Panel mit 11 Millionen Zeilen) und läuft deshalb nicht auf
+# einem kostenlosen GitHub-Runner.
 set -uo pipefail
-cd /workspace/munggi
-source .venv/bin/activate
-export FR_DATA_DIR=/workspace/munggi-data
-# Systemspeicher statt Arrow-Pool: gibt Freigegebenes zurück (Pod hat nur 8 GB)
+cd "$(dirname "$0")/.."
+[ -f .venv/bin/activate ] && source .venv/bin/activate
+: "${FR_DATA_DIR:?FR_DATA_DIR fehlt}"
+# Systemspeicher statt Arrow-Pool: gibt freigegebenen Speicher sofort zurück
 export ARROW_DEFAULT_MEMORY_POOL=system
-LOG=/workspace/long.log
+LOG=${LOG:-$FR_DATA_DIR/train.log}
+exec > >(tee -a "$LOG") 2>&1
 
 publish() {
   # Nur veröffentlichen, wenn der lokale Stand auf GitHub aufbaut (sonst könnte alte Geschichte
@@ -29,7 +35,7 @@ publish() {
   ID=(-c user.name=WenjaDebug -c user.email=343926189+WenjaDebug@users.noreply.github.com)
   git checkout -q -B results
   git add -f reports
-  git "${ID[@]}" commit -q -m "Auswertung langer Lauf $(date +%F) ($1)"
+  git "${ID[@]}" commit -q -m "Auswertung Training $(date +%F) ($1)"
   for i in 1 2 3 4; do git push -q -f origin results && break; sleep $((i * 15)); done
   git checkout -q main
   # Aggregate für die öffentliche App (keine Firmen): public/ auf main aktualisieren
@@ -52,9 +58,9 @@ publish() {
   fi
 }
 
-# Neuesten Code holen (bei Nachlade-Blöcken läuft das Skript mehrmals über Stunden)
+# Neuesten Code holen
 git pull -q --ff-only origin main || echo "git pull fehlgeschlagen, laufe mit lokalem Stand"
-echo "== $(date +%T) Start langer Lauf, Stand $(git log --oneline -1)"
+echo "== $(date +%T) Start Training, Stand $(git log --oneline -1)"
 # Nur installieren, wenn etwas fehlt (pip kann ohne Netz minutenlang hängen)
 if ! python -c "import lightgbm, sklearn, matplotlib, munggi" 2>/dev/null; then
   timeout 600 pip install -q -e ".[model]" || { publish "pip fehlgeschlagen"; exit 1; }

@@ -678,14 +678,15 @@ def write_markdown(res: dict, out_dir: Path) -> Path:
     if eco:
         asm = eco["assumptions"]
         L.append("## Wirtschaftlicher Nutzen (Beispielrechnung)\n")
-        text = (
-            f"Ein Lieferant mit {asm['portfolio_firms']:,} Geschäftskunden prüft die riskantesten "
+        firms = f"{asm['portfolio_firms']:,}".replace(",", "'")
+        exposure = f"{asm['exposure_chf']:,}".replace(",", "'")
+        L.append(
+            f"Ein Lieferant mit {firms} Geschäftskunden prüft die riskantesten "
             f"Kunden genauer (Vorkasse, Limiten). Annahmen: offene Forderung CHF "
-            f"{asm['exposure_chf']:,} je Kunde, {_pct(asm['loss_given_default'], 0)} Ausfall im "
+            f"{exposure} je Kunde, {_pct(asm['loss_given_default'], 0)} Ausfall im "
             f"Konkurs, {_pct(asm['mitigation'], 0)} davon vermeidbar, CHF "
             f"{asm['review_cost_chf']} Prüfaufwand je Kunde. Grundlage: {eco.get('basis', '')}.\n"
         )
-        L.append(text.replace(",", "'"))
         L.append(
             _table(
                 [
@@ -731,9 +732,10 @@ def write_markdown(res: dict, out_dir: Path) -> Path:
 
     L.append("## Grenzen\n")
     L.append(
-        "- Grundlage sind nur öffentliche SHAB-Meldungen (Handelsregister ab 2023, Konkurse ab "
-        "2021, Betreibungen ab Ende 2023). Bilanzen, Zahlungsverhalten und Bonitätsdaten fehlen.\n"
-        "- Bewertet werden Firmen mit mindestens einer Handelsregister-Mutation seit 2023.\n"
+        "- Grundlage sind nur öffentliche SHAB-Meldungen (Handelsregister ab 2019, Konkurse "
+        "vollständig ab Ende 2021, Betreibungen ab Ende 2023). Bilanzen, Zahlungsverhalten und "
+        "Bonitätsdaten fehlen.\n"
+        "- Bewertet werden Firmen mit mindestens einer Handelsregister-Meldung seit 2019.\n"
         "- Die Wahrscheinlichkeiten sind Schätzungen für Gruppen ähnlicher Firmen, kein Urteil "
         "über eine einzelne Firma. Auch in Klasse G überlebt ein Teil der Firmen.\n"
         "- Personen fliessen nur anonymisiert (Hash) und nur als Firmenmerkmal ein. Herkunft oder "
