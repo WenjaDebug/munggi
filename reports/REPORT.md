@@ -121,7 +121,7 @@ Ablation: Das Modell wird ohne jeweils eine Merkmalsgruppe neu trainiert. Je gr�
 
 ## Wirtschaftlicher Nutzen (Beispielrechnung)
 
-Ein Lieferant mit 10'000 Geschäftskunden prüft die riskantesten Kunden genauer (Vorkasse' Limiten). Annahmen: offene Forderung CHF 10'000 je Kunde' 90 % Ausfall im Konkurs' 50 % davon vermeidbar' CHF 50 Prüfaufwand je Kunde. Grundlage: aktive Firmen.
+Ein Lieferant mit 10'000 Geschäftskunden prüft die riskantesten Kunden genauer (Vorkasse, Limiten). Annahmen: offene Forderung CHF 10'000 je Kunde, 90 % Ausfall im Konkurs, 50 % davon vermeidbar, CHF 50 Prüfaufwand je Kunde. Grundlage: aktive Firmen.
 
 | geprüft | Kunden | erkannte Konkurse | bei Zufallsauswahl | Nettonutzen |
 |---|---|---|---|---|
@@ -172,7 +172,7 @@ Ein Lieferant mit 10'000 Geschäftskunden prüft die riskantesten Kunden genauer
 
 ## Grenzen
 
-- Grundlage sind nur öffentliche SHAB-Meldungen (Handelsregister ab 2023, Konkurse ab 2021, Betreibungen ab Ende 2023). Bilanzen, Zahlungsverhalten und Bonitätsdaten fehlen.
-- Bewertet werden Firmen mit mindestens einer Handelsregister-Mutation seit 2023.
+- Grundlage sind nur öffentliche SHAB-Meldungen (Handelsregister ab 2019, Konkurse vollständig ab Ende 2021, Betreibungen ab Ende 2023). Bilanzen, Zahlungsverhalten und Bonitätsdaten fehlen.
+- Bewertet werden Firmen mit mindestens einer Handelsregister-Meldung seit 2019.
 - Die Wahrscheinlichkeiten sind Schätzungen für Gruppen ähnlicher Firmen, kein Urteil über eine einzelne Firma. Auch in Klasse G überlebt ein Teil der Firmen.
 - Personen fliessen nur anonymisiert (Hash) und nur als Firmenmerkmal ein. Herkunft oder Nationalität von Personen werden bewusst nicht verwendet.
